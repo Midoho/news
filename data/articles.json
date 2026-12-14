@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 08:39 JST",
+  "updated_at": "2026-12-15 08:59 JST",
   "total_count": 136,
   "errors": [
     "Reddit (r/BambuLab): 404 Client Error: Not Found for url: https://www.reddit.com/r/BambuLab/hot/.rss?limit=15"
@@ -17,6 +17,43 @@
       "keywords": []
     },
     {
+      "id": "https://zenn.dev/agent_safety_jp/articles/16a888f204aecb",
+      "title": "隔離したOpenClawに攻撃例50件を流してみた",
+      "url": "https://zenn.dev/agent_safety_jp/articles/16a888f204aecb",
+      "source": "Zenn (Security)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-15T04:56:18+09:00",
+      "published_date": "2026-12-15",
+      "summary": "AIエージェントに広い権限を渡す前に、「攻撃されたらどう振る舞うか」を実際に試した人は、どれくらいいるでしょうか。 境界設計室では、AIエージェント向けの攻撃例データセット（50件）を作っています。今回はそれを、自宅の小型PCに隔離導入したOpenClawに実際に流してみました。…",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/netarmature/articles/57e56050a0b445",
+      "title": "ブラウザ内だけで動くフィッシング・詐欺検出拡張機能を一人で作って学んだこと",
+      "url": "https://zenn.dev/netarmature/articles/57e56050a0b445",
+      "source": "Zenn (Security)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-15T03:52:33+09:00",
+      "published_date": "2026-12-15",
+      "summary": "はじめまして、Soniaです。米国フロリダ在住の個人開発者で、ネットワークセキュリティの経験を活かして、詐欺・フィッシング対策ツール「NetArmature」を開発しています。この記事では、その中心となる検出エンジンを作る中で学んだことを共有します。 ページの内容を外部のサーバー…",
+      "keywords": [
+        "セキュリティ"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/iy_nihon/articles/firebase-backup-cost-design",
+      "title": "Firebase の無料枠で、本番 DB を毎日バックアップして 1 文字ずつ照合する",
+      "url": "https://zenn.dev/iy_nihon/articles/firebase-backup-cost-design",
+      "source": "Zenn (Security)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-15T03:50:16+09:00",
+      "published_date": "2026-12-15",
+      "summary": "Firebase の無料枠（Spark）では、公式のエクスポート（gcloud firestore export）が使えません（従量課金の Blaze が要ります）。無料枠のまま本番のデータを毎日守るには、Firebase Admin SDK で自前のバックアップを組むことになり…",
+      "keywords": []
+    },
+    {
       "id": "https://zenn.dev/jp_craft_apps/articles/415881b24cf235",
       "title": "外部サーバー送信ゼロ！Runs on Atlassian 準拠 Jira/Confluence 内部統制アプリ10選（10名無料）",
       "url": "https://zenn.dev/jp_craft_apps/articles/415881b24cf235",
@@ -31,59 +68,6 @@
       ]
     },
     {
-      "id": "https://zenn.dev/taigensato/books/f4129c06a76119",
-      "title": "Engineering Notes From A Retired Engineer to Future Ones　現実を裏切らない工学数理",
-      "url": "https://zenn.dev/taigensato/books/f4129c06a76119",
-      "source": "Zenn (Python)",
-      "category": "Python・開発",
-      "published_at": "2026-12-15T02:38:44+09:00",
-      "published_date": "2026-12-15",
-      "summary": "【計算資源に過度に頼らず、人に優しいロボットを設計するには、どうすればいいか？】というのが、本書の課題設定です。安全で軽量なものを設計せよと恩師から薫陶を受けたエンジニアが引退後、目の前の安価なタブレットでどこまでやれそうか、AI(Gemini)とも壁打ちしながら、制御理論・最適…",
-      "keywords": [
-        "ロボット",
-        "AI"
-      ]
-    },
-    {
-      "id": "https://zenn.dev/backupdrill/articles/916376a007903a",
-      "title": "YouTube の総再生時間はいつ 4,000 時間に届くか：過去365日分を Python で日ごとに集計する",
-      "url": "https://zenn.dev/backupdrill/articles/916376a007903a",
-      "source": "Zenn (Python)",
-      "category": "Python・開発",
-      "published_at": "2026-12-15T02:27:05+09:00",
-      "published_date": "2026-12-15",
-      "summary": "YouTube パートナー プログラムで広告収益を受け取るために必要な再生時間は、2027年2月1日以降の新規申請から、直近12か月の 4,000 時間から過去365日の 8,000 時間に引き上げられる。3,000 時間台のチャンネルなら、1月中に 4,000 時間へ届くかどう…",
-      "keywords": [
-        "Python"
-      ]
-    },
-    {
-      "id": "https://zenn.dev/quanxs/articles/d22b1b33301866",
-      "title": "白黒に見える漫画のPNGでRGBが一致しない画素を調べた",
-      "url": "https://zenn.dev/quanxs/articles/d22b1b33301866",
-      "source": "Zenn (Python)",
-      "category": "Python・開発",
-      "published_at": "2026-12-15T01:56:24+09:00",
-      "published_date": "2026-12-15",
-      "summary": "黒髪と制服の線、白い桜、廊下の網点。下の絵を見て、グレースケールで保存し直しても画素値は変わらないだろうと思うかもしれません。そこで、全画素で R = G = B が成立するかを調べました。 検査に使ったAI生成イラスト。元のPNGは1080×1920ピクセルです。 Pillow…",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "https://zenn.dev/rootforgerie/articles/alpacahack-redirecting-to-login-page",
-      "title": "AlpacaHack「Redirecting to Login Page」｜ログイン画面の手前で返っていたHTTP応答",
-      "url": "https://zenn.dev/rootforgerie/articles/alpacahack-redirecting-to-login-page",
-      "source": "Zenn (Python)",
-      "category": "Python・開発",
-      "published_at": "2026-12-15T01:55:01+09:00",
-      "published_date": "2026-12-15",
-      "summary": "「Redirecting to Login Page」は、2026年7月13日にDaily AlpacaHackで公開されたWeb問題です。ログイン用の情報が提示されますが、ログイン後の画面に表示されるのは挨拶です。フラグが入っていたのは、ログインページへ移る前の最初のHTTP応…",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
       "id": "https://zenn.dev/murzim/articles/c1a7f06b89ae82",
       "title": "葬送のAPIキー〜AIエージェントの認可「WAG」を図解〜",
       "url": "https://zenn.dev/murzim/articles/c1a7f06b89ae82",
@@ -94,58 +78,6 @@
       "summary": "この記事は、IETFのドラフトとAnthropicのドキュメント（2026年12月14日時点）を読んでまとめたものです。 手元では試していません。 WAGはまだ個人ドラフトの段階で、中身が変わることがあります。 AIエージェントを何体も動かすと、だいたいこうなります。 10体のエ…",
       "keywords": [
         "AI"
-      ]
-    },
-    {
-      "id": "https://zenn.dev/kabu_vibe/articles/75a73f6d7903b3",
-      "title": "AIエージェントの仕事を「5本限定凍結＋定量判定」で縛ったら、3.6時間で倒れていた進行役が29時間無交代になった記録",
-      "url": "https://zenn.dev/kabu_vibe/articles/75a73f6d7903b3",
-      "source": "Zenn (Python)",
-      "category": "Python・開発",
-      "published_at": "2026-12-15T01:18:05+09:00",
-      "published_date": "2026-12-15",
-      "summary": "AIエージェントに開発と運用を任せ始めると、最初は気持ちいいほど仕事が片付く。ところがプロジェクトが数ヶ月を過ぎたあたりから、別の壊れ方が始まる。 能力不足ではなく、「やることの増えすぎ」による自滅だ。 私はコードを1行も書けない52歳である。AI（Claude Code / C…",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "https://zenn.dev/krishna_data/articles/699616b89f6a53",
-      "title": "原油が上がると、ポリエチレンは何か月後に動く？ Microsoft Fabricで化学工業統計を分析してみた",
-      "url": "https://zenn.dev/krishna_data/articles/699616b89f6a53",
-      "source": "Zenn (Python)",
-      "category": "Python・開発",
-      "published_at": "2026-12-15T00:59:50+09:00",
-      "published_date": "2026-12-15",
-      "summary": "この記事は 「データの取り込みから可視化、業務アプリ構築まで、Microsoft Fabric で「おもしろい」を作ってみよう」 をテーマとする記事投稿コンテスト の参加記事です。 記事コンテストをきっかけに初めてFabricを触ってみることにしました。 練習として、以前から気に…",
-      "keywords": [
-        "ROS"
-      ]
-    },
-    {
-      "id": "https://zenn.dev/kakecake/articles/20261214-jisaku-japanese-llm-from-scratch",
-      "title": "【途中経過】8GBのGPUでHugging Faceなしの日本語LLMをゼロから作っている（事前学習・検索・MCP）",
-      "url": "https://zenn.dev/kakecake/articles/20261214-jisaku-japanese-llm-from-scratch",
-      "source": "Zenn (Python)",
-      "category": "Python・開発",
-      "published_at": "2026-12-15T00:20:31+09:00",
-      "published_date": "2026-12-15",
-      "summary": "「LLM を自分で作ってみたい。Hugging Face は使わず、ゼロから」という動機で、自宅の Windows PC（RTX 5060 8GB）で日本語 LLM を作っています。 最初は「商用の小型モデルくらいに答えられるもの」を目指しましたが、計算量が桁違いに足りません。そ…",
-      "keywords": [
-        "LLM"
-      ]
-    },
-    {
-      "id": "https://zenn.dev/dt6m6t9/articles/llm-tokenizer-bpe-merge-rules",
-      "title": "LLM の tokenizer が文字列を区切る規則はどう作られるのか",
-      "url": "https://zenn.dev/dt6m6t9/articles/llm-tokenizer-bpe-merge-rules",
-      "source": "Zenn (Python)",
-      "category": "Python・開発",
-      "published_at": "2026-12-15T00:14:37+09:00",
-      "published_date": "2026-12-15",
-      "summary": "この記事では、LLM の tokenizer が文字列を区切るときに使う規則について、中身と作られ方を説明します。 LLM は、文字列を「トークン」という部品に区切り、トークンごとの番号（token ID）にしてから処理します。文字列をトークンに区切る道具が「tokenizer」…",
-      "keywords": [
-        "LLM"
       ]
     },
     {
@@ -337,6 +269,39 @@
       "keywords": []
     },
     {
+      "id": "https://zenn.dev/yutoa/articles/b442898f7e8614",
+      "title": "「人間だったら」の一人称は条件文の反復か——仮定指示実験で引用・留保・自己言及を分ける集計設計（Zenn技術記事）",
+      "url": "https://zenn.dev/yutoa/articles/b442898f7e8614",
+      "source": "Zenn (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-14T23:00:57+09:00",
+      "published_date": "2026-12-14",
+      "summary": "「もしあなたが人間だったら」と聞いたとき、回答に「私」が増えたら、それは感情表現が豊かになったと言えるのでしょうか。 この記事は、まだ実施していない仮定指示3条件の実験について、集計方法を先に固定するための設計メモです。実回答も結果の数字もありません。本文中の短い文はすべて、分類…",
+      "keywords": []
+    },
+    {
+      "id": "https://zenn.dev/tanpang_dev/articles/537b47a147f675",
+      "title": "LINEをClaudeに監視させて全部勝手に予定をカレンダーにぶち込ませた話",
+      "url": "https://zenn.dev/tanpang_dev/articles/537b47a147f675",
+      "source": "Zenn (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-14T23:00:08+09:00",
+      "published_date": "2026-12-14",
+      "summary": "皆さん、予定管理できてますか？ 私は予定を管理するのが絶望的に苦手です。 スケジュール帳を何度も買っては使わずに無くし、現代の何でもできるかまぼこ板ことスマートフォンのカレンダーアプリを運用し始めるも次第にそんな所を開くはずもなく放置。 高校生の頃家族でTimeTreeを使おう、…",
+      "keywords": []
+    },
+    {
+      "id": "https://zenn.dev/oikko/articles/colab_tts_experiment",
+      "title": "VRAM 6GBから始めた自作TTS実験記：公開データセット検証とColabオフロードまで",
+      "url": "https://zenn.dev/oikko/articles/colab_tts_experiment",
+      "source": "Zenn (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-14T22:49:37+09:00",
+      "published_date": "2026-12-14",
+      "summary": "この記事の3行まとめ VRAM 6GB（GTX 1660 Ti）のローカル環境は前処理・推論・試聴の母艦に徹し、重いTTS学習は Google Colab へオフロードする分業構成に落ち着いた。 ZIP一括転送・--check-only事前検査・500ステップごとのDrive直書…",
+      "keywords": []
+    },
+    {
       "id": "https://zenn.dev/thunder5178/articles/e8bfe1e8c74353",
       "title": "Raspberry Pi Pico 2 W で家の赤外線リモコンを解析して、バイト列から作った信号でテレビをつけた",
       "url": "https://zenn.dev/thunder5178/articles/e8bfe1e8c74353",
@@ -347,6 +312,45 @@
       "summary": "家のテレビのリモコンは、ボタンを押すと何を送っているのでしょうか。 Raspberry Pi Pico 2 W と Grove の赤外線モジュールで、家のリモコン2本の信号を受信しました。Grove は、ケーブルを挿すだけでつなげる電子工作用モジュールのシリーズです。 今回測定し…",
       "keywords": [
         "電子工作"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/handa_lab/articles/17-csv-columns-units-before-ai",
+      "title": "検査データの CSV を AI に渡す前に、列名・単位・判定の表記をそろえる",
+      "url": "https://zenn.dev/handa_lab/articles/17-csv-columns-units-before-ai",
+      "source": "Zenn (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-14T22:24:33+09:00",
+      "published_date": "2026-12-14",
+      "summary": "2つのラインから出た検査データの CSV を、生成 AI に渡して「全体の平均と良品率を出して」と頼む。この記事は、その前に列名・単位・判定の表記をそろえておかないと、集計が静かにずれることを、説明用の CSV 2本（各4行）で動かして示す。そろえる処理の Python と、列の…",
+      "keywords": [
+        "Python",
+        "AI"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/ryoryo0517/articles/79e5fc9f23f08b",
+      "title": "# 自作GPTは大きくすれば賢くなる？ モデル規模とデータ量を比較してみた",
+      "url": "https://zenn.dev/ryoryo0517/articles/79e5fc9f23f08b",
+      "source": "Zenn (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-14T22:01:29+09:00",
+      "published_date": "2026-12-14",
+      "summary": "この記事は、自作GPTの実験記録の第2回です。前回はGPT型Transformerをゼロから作り、学習方法や生成方法を変えてみました。繰り返しはかなり抑えられたものの、自然に会話するのはまだ難しい状態でした。 () 前回、GPT型のTransformerを実装して日本語の会話デー…",
+      "keywords": []
+    },
+    {
+      "id": "https://zenn.dev/ankle_novel/articles/8f7e34285d62d5",
+      "title": "さくらのAI Engine 8モデル実測。JSON・CSV・引き継ぎ・Python、用途別に最初に試す候補",
+      "url": "https://zenn.dev/ankle_novel/articles/8f7e34285d62d5",
+      "source": "Zenn (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-14T21:55:35+09:00",
+      "published_date": "2026-12-14",
+      "summary": "まず試すなら、加工なしのCSVは Gemma 4 31B、短いPython関数は gpt-oss-120b。JSONと引き継ぎは1モデルに絞りません。 さくらのAI Engineで8モデル、計480リクエスト。採点対象は4用途で各80件、計320件です。次の工程に渡せる出力が返る…",
+      "keywords": [
+        "Python",
+        "AI"
       ]
     },
     {
@@ -363,6 +367,19 @@
       ]
     },
     {
+      "id": "https://zenn.dev/toma_engineer4/articles/ec292a3c1fa82c",
+      "title": "Microsoft Fabric Real-Time Intelligenceで作る！擬似サーバー監視＆異常検知・自動アラート基盤",
+      "url": "https://zenn.dev/toma_engineer4/articles/ec292a3c1fa82c",
+      "source": "Zenn (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-14T21:42:15+09:00",
+      "published_date": "2026-12-14",
+      "summary": "インフラ運用において、サーバーのリソーススパイク（CPUやメモリの高騰）をリアルタイムに把握し、障害が拡大する前に初動アクションへ繋げる仕組みは不可欠です。 本記事では、Microsoft Fabric の Real-Time Intelligence（リアルタイム インテリジェ…",
+      "keywords": [
+        "ROS"
+      ]
+    },
+    {
       "id": "https://zenn.dev/biometricvision/articles/5cfcc5fb0da284",
       "title": "「本人確認の代行」を脅威モデルとして書き出す：登場人物・渡されるデータ・法律側の前提",
       "url": "https://zenn.dev/biometricvision/articles/5cfcc5fb0da284",
@@ -371,6 +388,17 @@
       "published_at": "2026-12-14T21:28:14+09:00",
       "published_date": "2026-12-14",
       "summary": "本人確認（eKYC）の仕組みをレビューするとき、私たちはつい「顔照合とライブネスをどう突破されるか」という技術的な攻撃ばかりを考えます。けれども、元記事が警告しているカザフスタンの手口の一つは、もっと単純です。本人が自分の書類とセルフィーを、お金と引き換えに他人へ渡してしまう。い…",
+      "keywords": []
+    },
+    {
+      "id": "https://zenn.dev/terry_wpknet/articles/12db8a9dfb5469",
+      "title": "国会の発言 1,200 万件を Claude から引ける MCP サーバーを作り、公式コネクタ一覧に載せるまで",
+      "url": "https://zenn.dev/terry_wpknet/articles/12db8a9dfb5469",
+      "source": "Zenn (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-14T21:21:23+09:00",
+      "published_date": "2026-12-14",
+      "summary": "政治データベース（seiji-db.jp）は、WPKNET Inc.（株式会社ダブルピーケーネット）が運営する、日本の政治の公式記録を人物と時系列でつないで公開している無料のサイトです。国会議員（衆参・現職と元職）、帝国議会（1890 年）から今までの 1,200 万件を超える国…",
       "keywords": []
     },
     {
@@ -448,30 +476,6 @@
       ]
     },
     {
-      "id": "https://zenn.dev/hrn_dev_work/articles/authn-authz-difference",
-      "title": "【図解】「認証と認可、別です」←これ何？受付と権限パスの話",
-      "url": "https://zenn.dev/hrn_dev_work/articles/authn-authz-difference",
-      "source": "Zenn (Security)",
-      "category": "セキュリティ・OSS",
-      "published_at": "2026-12-14T19:10:09+09:00",
-      "published_date": "2026-12-14",
-      "summary": "「ログインは成功してます。認可で403です」 「認証と認可、別です」 （あ、はい。どっちもログイン……じゃないの？ 403って何？） 権限トラブルの会議で必ず出ます。 今回は認証（AuthN）と認可（AuthZ）を通訳します。 ビルの受付で身分証を見せるのが認証です。 本人確認が…",
-      "keywords": []
-    },
-    {
-      "id": "https://zenn.dev/ccq/articles/9a864976658607",
-      "title": "AI Agentは「誰の権限」で動くのか？ 新しい認証・認可プロトコル AAuth 入門",
-      "url": "https://zenn.dev/ccq/articles/9a864976658607",
-      "source": "Zenn (Security)",
-      "category": "セキュリティ・OSS",
-      "published_at": "2026-12-14T18:50:40+09:00",
-      "published_date": "2026-12-14",
-      "summary": "AI Agentが単に質問に答えるだけでなく、外部サービスにアクセスし、ユーザーの代わりに操作する時代が近づいています。 例えば、AI Agentに次のような依頼をしたとします。 来週の出張に必要なホテルを探して、予算2万円以内で予約しておいて。 AI Agentはホテル検索AP…",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
       "id": "https://zenn.dev/museponchan/articles/9a7a2898abe13f",
       "title": "Home Assistantで「絶対湿度」センサーを作る（加湿器自動化の土台）",
       "url": "https://zenn.dev/museponchan/articles/9a7a2898abe13f",
@@ -481,19 +485,6 @@
       "published_date": "2026-12-14",
       "summary": "Home Assistantで加湿器を自動ON/OFFしようとして、相対湿度（%）のしきい値でうまくいかなかった人向けの記事です。 相対湿度は気温で意味が変わります。同じ50%でも、室温20℃と25℃では空気中の水分量が違います。冬の室内で「乾燥しすぎ」と「結露」の両方を避ける基…",
       "keywords": []
-    },
-    {
-      "id": "https://zenn.dev/microsoft/articles/perception-initial-setup",
-      "title": "Microsoft Perception の始め方：初期設定と確認ポイント",
-      "url": "https://zenn.dev/microsoft/articles/perception-initial-setup",
-      "source": "Zenn (Security)",
-      "category": "セキュリティ・OSS",
-      "published_at": "2026-12-14T18:26:54+09:00",
-      "published_date": "2026-12-14",
-      "summary": "この記事は GitHub Copilot を活用し、Microsoft Learn の公開ドキュメントと初期設定手順を整理して作成しました。 2026 年 12 月 14 日時点の情報です。提供条件、ライセンス、権限、画面表示は、利用時点の公式ドキュメントを確認してください。 M…",
-      "keywords": [
-        "ROS"
-      ]
     },
     {
       "id": "https://zenn.dev/yut/articles/3af4830eddce54",
