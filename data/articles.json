@@ -1,0 +1,1781 @@
+{
+  "updated_at": "2026-12-15 08:39 JST",
+  "total_count": 136,
+  "errors": [
+    "Reddit (r/BambuLab): 404 Client Error: Not Found for url: https://www.reddit.com/r/BambuLab/hot/.rss?limit=15"
+  ],
+  "articles": [
+    {
+      "id": "https://qiita.com/ishi720/items/e266275a11ec5d52072e",
+      "title": "ポケモン151匹で一番長くなるしりとりを見つけたい③【枝刈り探索編】",
+      "url": "https://qiita.com/ishi720/items/e266275a11ec5d52072e",
+      "source": "Qiita AC (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-15T07:06:44+09:00",
+      "published_date": "2026-12-15",
+      "summary": "はじめに ポケモンしりとりマスターを目指して、初代ポケモン151匹で一番長く続くしりとりの並びを探しています。 これまでに、深さ優先探索（DFS）で全通りを調べる方法と、しりとりにつながらないポケモンを探索から外す方法を試しました。 しかし、5分以内に終わったのは125匹...",
+      "keywords": []
+    },
+    {
+      "id": "https://zenn.dev/jp_craft_apps/articles/415881b24cf235",
+      "title": "外部サーバー送信ゼロ！Runs on Atlassian 準拠 Jira/Confluence 内部統制アプリ10選（10名無料）",
+      "url": "https://zenn.dev/jp_craft_apps/articles/415881b24cf235",
+      "source": "Zenn (Security)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-15T03:07:14+09:00",
+      "published_date": "2026-12-15",
+      "summary": "日本企業の情シス部門や開発組織で Jira Cloud / Confluence Cloud の Marketplace アプリを導入しようとすると、必ずと言っていいほど 「セキュリティチェックシート」 で足止めを食らいます。 「このアプリは Jira のチケット内容や Conf…",
+      "keywords": [
+        "PLA",
+        "セキュリティ"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/taigensato/books/f4129c06a76119",
+      "title": "Engineering Notes From A Retired Engineer to Future Ones　現実を裏切らない工学数理",
+      "url": "https://zenn.dev/taigensato/books/f4129c06a76119",
+      "source": "Zenn (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-15T02:38:44+09:00",
+      "published_date": "2026-12-15",
+      "summary": "【計算資源に過度に頼らず、人に優しいロボットを設計するには、どうすればいいか？】というのが、本書の課題設定です。安全で軽量なものを設計せよと恩師から薫陶を受けたエンジニアが引退後、目の前の安価なタブレットでどこまでやれそうか、AI(Gemini)とも壁打ちしながら、制御理論・最適…",
+      "keywords": [
+        "ロボット",
+        "AI"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/backupdrill/articles/916376a007903a",
+      "title": "YouTube の総再生時間はいつ 4,000 時間に届くか：過去365日分を Python で日ごとに集計する",
+      "url": "https://zenn.dev/backupdrill/articles/916376a007903a",
+      "source": "Zenn (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-15T02:27:05+09:00",
+      "published_date": "2026-12-15",
+      "summary": "YouTube パートナー プログラムで広告収益を受け取るために必要な再生時間は、2027年2月1日以降の新規申請から、直近12か月の 4,000 時間から過去365日の 8,000 時間に引き上げられる。3,000 時間台のチャンネルなら、1月中に 4,000 時間へ届くかどう…",
+      "keywords": [
+        "Python"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/quanxs/articles/d22b1b33301866",
+      "title": "白黒に見える漫画のPNGでRGBが一致しない画素を調べた",
+      "url": "https://zenn.dev/quanxs/articles/d22b1b33301866",
+      "source": "Zenn (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-15T01:56:24+09:00",
+      "published_date": "2026-12-15",
+      "summary": "黒髪と制服の線、白い桜、廊下の網点。下の絵を見て、グレースケールで保存し直しても画素値は変わらないだろうと思うかもしれません。そこで、全画素で R = G = B が成立するかを調べました。 検査に使ったAI生成イラスト。元のPNGは1080×1920ピクセルです。 Pillow…",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/rootforgerie/articles/alpacahack-redirecting-to-login-page",
+      "title": "AlpacaHack「Redirecting to Login Page」｜ログイン画面の手前で返っていたHTTP応答",
+      "url": "https://zenn.dev/rootforgerie/articles/alpacahack-redirecting-to-login-page",
+      "source": "Zenn (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-15T01:55:01+09:00",
+      "published_date": "2026-12-15",
+      "summary": "「Redirecting to Login Page」は、2026年7月13日にDaily AlpacaHackで公開されたWeb問題です。ログイン用の情報が提示されますが、ログイン後の画面に表示されるのは挨拶です。フラグが入っていたのは、ログインページへ移る前の最初のHTTP応…",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/murzim/articles/c1a7f06b89ae82",
+      "title": "葬送のAPIキー〜AIエージェントの認可「WAG」を図解〜",
+      "url": "https://zenn.dev/murzim/articles/c1a7f06b89ae82",
+      "source": "Zenn (Security)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-15T01:48:22+09:00",
+      "published_date": "2026-12-15",
+      "summary": "この記事は、IETFのドラフトとAnthropicのドキュメント（2026年12月14日時点）を読んでまとめたものです。 手元では試していません。 WAGはまだ個人ドラフトの段階で、中身が変わることがあります。 AIエージェントを何体も動かすと、だいたいこうなります。 10体のエ…",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/kabu_vibe/articles/75a73f6d7903b3",
+      "title": "AIエージェントの仕事を「5本限定凍結＋定量判定」で縛ったら、3.6時間で倒れていた進行役が29時間無交代になった記録",
+      "url": "https://zenn.dev/kabu_vibe/articles/75a73f6d7903b3",
+      "source": "Zenn (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-15T01:18:05+09:00",
+      "published_date": "2026-12-15",
+      "summary": "AIエージェントに開発と運用を任せ始めると、最初は気持ちいいほど仕事が片付く。ところがプロジェクトが数ヶ月を過ぎたあたりから、別の壊れ方が始まる。 能力不足ではなく、「やることの増えすぎ」による自滅だ。 私はコードを1行も書けない52歳である。AI（Claude Code / C…",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/krishna_data/articles/699616b89f6a53",
+      "title": "原油が上がると、ポリエチレンは何か月後に動く？ Microsoft Fabricで化学工業統計を分析してみた",
+      "url": "https://zenn.dev/krishna_data/articles/699616b89f6a53",
+      "source": "Zenn (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-15T00:59:50+09:00",
+      "published_date": "2026-12-15",
+      "summary": "この記事は 「データの取り込みから可視化、業務アプリ構築まで、Microsoft Fabric で「おもしろい」を作ってみよう」 をテーマとする記事投稿コンテスト の参加記事です。 記事コンテストをきっかけに初めてFabricを触ってみることにしました。 練習として、以前から気に…",
+      "keywords": [
+        "ROS"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/kakecake/articles/20261214-jisaku-japanese-llm-from-scratch",
+      "title": "【途中経過】8GBのGPUでHugging Faceなしの日本語LLMをゼロから作っている（事前学習・検索・MCP）",
+      "url": "https://zenn.dev/kakecake/articles/20261214-jisaku-japanese-llm-from-scratch",
+      "source": "Zenn (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-15T00:20:31+09:00",
+      "published_date": "2026-12-15",
+      "summary": "「LLM を自分で作ってみたい。Hugging Face は使わず、ゼロから」という動機で、自宅の Windows PC（RTX 5060 8GB）で日本語 LLM を作っています。 最初は「商用の小型モデルくらいに答えられるもの」を目指しましたが、計算量が桁違いに足りません。そ…",
+      "keywords": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/dt6m6t9/articles/llm-tokenizer-bpe-merge-rules",
+      "title": "LLM の tokenizer が文字列を区切る規則はどう作られるのか",
+      "url": "https://zenn.dev/dt6m6t9/articles/llm-tokenizer-bpe-merge-rules",
+      "source": "Zenn (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-15T00:14:37+09:00",
+      "published_date": "2026-12-15",
+      "summary": "この記事では、LLM の tokenizer が文字列を区切るときに使う規則について、中身と作られ方を説明します。 LLM は、文字列を「トークン」という部品に区切り、トークンごとの番号（token ID）にしてから処理します。文字列をトークンに区切る道具が「tokenizer」…",
+      "keywords": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/cscloud_blog/articles/d273ed8f501090",
+      "title": "【AWS re:Invent 2026】AI時代のセキュアな開発、権限、管理を考える",
+      "url": "https://zenn.dev/cscloud_blog/articles/d273ed8f501090",
+      "source": "Zenn (Security)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-15T00:05:05+09:00",
+      "published_date": "2026-12-15",
+      "summary": "こんにちは。サイバーセキュリティクラウド(CSC)にてセキュリティエンジニアをしています。 八巻です。 今回はAWS re:Invent 2026に参加し、AIによって加速するセキュリティ脅威への対策をテーマとしたセッションを聴講しました。 本記事ではセッションで紹介されたセキュ…",
+      "keywords": [
+        "セキュリティ",
+        "AI"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/id774/articles/acf921277eef2b",
+      "title": "回転楕円体の二焦点投影と相対論的光行差の等価性",
+      "url": "https://zenn.dev/id774/articles/acf921277eef2b",
+      "source": "Zenn (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-15T00:03:05+09:00",
+      "published_date": "2026-12-15",
+      "summary": "基準慣性系に静止した観測者と、その系に対して光速の 80% で移動する観測者が、同一の時空事象で同じ光を観測する。静止した観測者が移動方向から 90 度の位置に見る光源は、移動する観測者には進行方向から約 36.87 度の位置に見える。特殊相対性理論における光行差である。同じ方向…",
+      "keywords": []
+    },
+    {
+      "id": "https://zenn.dev/shota_web305/articles/negiops-slack-iot",
+      "title": "FDEの考え方を参考に、はじめての電子工作でネギ栽培IoTシステム『NegiOps』を作ってみた",
+      "url": "https://zenn.dev/shota_web305/articles/negiops-slack-iot",
+      "source": "Qiita AC (電子工作)",
+      "category": "電子工作・ロボット",
+      "published_at": "2026-12-15T00:00:00+09:00",
+      "published_date": "2026-12-15",
+      "summary": "External article",
+      "keywords": [
+        "電子工作"
+      ]
+    },
+    {
+      "id": "https://qiita.com/tomozilla/items/9b071b23a44a3739ed5d",
+      "title": "面談メモをSupabaseで暗号化して保存し、DBを見られても読めなくする",
+      "url": "https://qiita.com/tomozilla/items/9b071b23a44a3739ed5d",
+      "source": "Qiita AC (セキュリティ)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-15T00:00:00+09:00",
+      "published_date": "2026-12-15",
+      "summary": "External article",
+      "keywords": []
+    },
+    {
+      "id": "https://qiita.com/tomozilla/items/82f3795d0629a055e1b1",
+      "title": "鍵をDBの外に置く「面談メモ帳」をつくって、権限の説明を直した",
+      "url": "https://qiita.com/tomozilla/items/82f3795d0629a055e1b1",
+      "source": "Qiita AC (セキュリティ)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-15T00:00:00+09:00",
+      "published_date": "2026-12-15",
+      "summary": "External article",
+      "keywords": []
+    },
+    {
+      "id": "https://zenn.dev/frankxie/articles/sec-edgar-filings-python",
+      "title": "SEC EDGAR から米国上場企業の売上・純利益・EPS を pandas に取り込む（Python）",
+      "url": "https://zenn.dev/frankxie/articles/sec-edgar-filings-python",
+      "source": "Zenn (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-14T23:57:23+09:00",
+      "published_date": "2026-12-14",
+      "summary": "NVIDIA、AMD、Intel の直近 5 年分の売上高、売上総利益、営業利益、純利益を 1 つの表にしたい。あるいは、ある会社が今年提出した 8-K をすべて、それぞれ何の開示だったかと一緒に一覧にしたい。こうした情報はすべて公開されています。米国企業は SEC に提出し、E…",
+      "keywords": [
+        "Python"
+      ]
+    },
+    {
+      "id": "https://qiita.com/B-SKY-Lab/items/5805cef0c84b7779a09a",
+      "title": "CoreP4Xで60fpsのクラゲ水族館を描く",
+      "url": "https://qiita.com/B-SKY-Lab/items/5805cef0c84b7779a09a",
+      "source": "Qiita (#電子工作)",
+      "category": "電子工作・ロボット",
+      "published_at": "2026-12-14T23:54:02+09:00",
+      "published_date": "2026-12-14",
+      "summary": "本稿はM5Stack Advent Calendar 2026の14日目記事としてお送りします！ はじめに こんにちは．孔明です． 先日GPT-6.3 Astraが発表され，その性能の高さで盛り上がりましたね． Twitterでは以下のツイートがバズって流れてきており，ク...",
+      "keywords": []
+    },
+    {
+      "id": "https://zenn.dev/magias/articles/1f99db6dd100c2",
+      "title": "同じ文が2か所あるMarkdownをどうレビューする？ 見出し・行番号・引用をJSONLに残す",
+      "url": "https://zenn.dev/magias/articles/1f99db6dd100c2",
+      "source": "Zenn (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-14T23:53:42+09:00",
+      "published_date": "2026-12-14",
+      "summary": "「エラーが出たら担当者に連絡する。」 移行手順書の「リハーサル」と「本番移行」に、同じ一文があります。本番の手順にだけ「何件ずれたら移行を中止するのか」を追記してほしい。ところが、この一文をコピーしてチャットに貼ると、どちらを直してほしいのかが抜け落ちます。 そこで、開発中の M…",
+      "keywords": []
+    },
+    {
+      "id": "https://zenn.dev/aulvem/articles/86c0ff401b38ca",
+      "title": "robots.txt の User-agent: * は名前を書いた bot に効かない（書き忘れを見つけるスクリプト付き）",
+      "url": "https://zenn.dev/aulvem/articles/86c0ff401b38ca",
+      "source": "Zenn (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-14T23:50:28+09:00",
+      "published_date": "2026-12-14",
+      "summary": "robots.txt で User-agent: * の下に Disallow を書いても、User-agent: Googlebot のように名前を書いたグループがある bot には効きません。bot は自分の名前に一致するグループを1つだけ読み、* は一致するグループが無いと…",
+      "keywords": []
+    },
+    {
+      "id": "https://zenn.dev/nagi_441/articles/cf03690eff7b6d",
+      "title": "IT開発学習ログ#2 | Python・インタプリタの概要と基本操作",
+      "url": "https://zenn.dev/nagi_441/articles/cf03690eff7b6d",
+      "source": "Zenn (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-14T23:47:55+09:00",
+      "published_date": "2026-12-14",
+      "summary": "こんばんは、椥（ナギ）と申します。 今回は前回作ったPythonの環境で実際にPythonに触っていきたいと思います。 ▼▼▼▼前回の記事▼▼▼▼ まず触れる前に、Python、ひいてはプログラミングとは何なのか明確にしておきましょう。 プログラミングとは何か、改めて調べたのです…",
+      "keywords": [
+        "Python"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/kanbeworks/articles/f7248e5aadb749",
+      "title": "今週の用語集（2026/12/07-2026/12/13）",
+      "url": "https://zenn.dev/kanbeworks/articles/f7248e5aadb749",
+      "source": "Zenn (Security)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-14T23:34:15+09:00",
+      "published_date": "2026-12-14",
+      "summary": "特定期間のニュースやSNS投稿などを元に、用語集を生成しています。 対象期間は1週間程度ですが、情報収集は何度かにわけて実施する場合もあり、用語集の内容は不定期で更新しています。",
+      "keywords": []
+    },
+    {
+      "id": "https://zenn.dev/kotakotahiro/articles/8883721b314816",
+      "title": "「今後は聞かないで」を押したら、APIキーが配布物に紛れ込んだ ―― Claude Codeの承認保存に潜む罠",
+      "url": "https://zenn.dev/kotakotahiro/articles/8883721b314816",
+      "source": "Zenn (Security)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-14T23:31:09+09:00",
+      "published_date": "2026-12-14",
+      "summary": "最近はエージェント的な動きをしてくれるAIが日に日に身近になっていて、ファイルを処理してくれたり、データ処理のPythonコードを生成して実行してくれたりと、かいがいしく働いてくれて助かります。 最初は用心して、「○○を実行していいですか？」と聞いてくる内容を毎回チェックして、一…",
+      "keywords": [
+        "Python",
+        "AI"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/vietcodex/articles/6c946f7856c3ef",
+      "title": "サーバー送信0バイトで社外秘PDF・PPTX・画像を診断する無料ツール8選とブラウザ内処理の仕組み",
+      "url": "https://zenn.dev/vietcodex/articles/6c946f7856c3ef",
+      "source": "Zenn (Security)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-14T23:28:26+09:00",
+      "published_date": "2026-12-14",
+      "summary": "実務で次のような場面に遭遇したことはないでしょうか？ 取引先へ送る直前の PDF / Word / Excel に、不要な作成者名やコメント・履歴が残っていないか確認したい 100MB超えの PowerPoint（.pptx） がメール添付できず、どのスライドの画像が肥大化原因か…",
+      "keywords": []
+    },
+    {
+      "id": "https://zenn.dev/tzkoba/articles/pg-lake-series-02-iot-requirements",
+      "title": "2.IoT基盤をPostgreSQL＋データレイクで構築するための要件整理",
+      "url": "https://zenn.dev/tzkoba/articles/pg-lake-series-02-iot-requirements",
+      "source": "Zenn (IoT)",
+      "category": "電子工作・ロボット",
+      "published_at": "2026-12-14T23:15:37+09:00",
+      "published_date": "2026-12-14",
+      "summary": "この記事はPostgreSQLでデータレイク Advent Calendar 2026の第2回である。 第1回の記事では、PostgreSQLでHTAPを実現するサービスについて2026年までの状況を説明した。2025年以降の特徴として、PostgreSQLから外部のデータレイク…",
+      "keywords": []
+    },
+    {
+      "id": "https://zenn.dev/kzk_maeda/articles/astra-bass-tab",
+      "title": "GPT-6.3 Astraにベースの演奏動画を渡したらTAB譜がついて返ってきたので、本人に解説してもらった",
+      "url": "https://zenn.dev/kzk_maeda/articles/astra-bass-tab",
+      "source": "Zenn (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-14T23:15:16+09:00",
+      "published_date": "2026-12-14",
+      "summary": "こんにちは、kzk-maedaです。 仕事はエンジニアですが、趣味でベースを弾いています。ここからはわかる人にだけ向けて話します。 YouTubeとかで「弾いてみた」動画を見ていると、画面の下の方に、演奏に合わせて楽譜が流れるやつ、あるじゃないですか。どの弦の何フレットを押さえる…",
+      "keywords": []
+    },
+    {
+      "id": "https://zenn.dev/linmj/articles/0d287eb446aafc",
+      "title": "DjangoでECサイトに「セット商品」機能を追加した話6：Service層③ ステータス遷移",
+      "url": "https://zenn.dev/linmj/articles/0d287eb446aafc",
+      "source": "Zenn (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-14T23:03:59+09:00",
+      "published_date": "2026-12-14",
+      "summary": "本シリーズでは、B2Cネットスーパー（オンラインスーパー）の管理画面に「セット商品（バンドル販売）」機能を追加したときの設計と実装を共有します。 前回の記事では、Service層（ビジネスロジック）の「割引後の合計金額」と「商品ごとの割引後価格（allocated_price）の…",
+      "keywords": []
+    },
+    {
+      "id": "https://zenn.dev/thunder5178/articles/e8bfe1e8c74353",
+      "title": "Raspberry Pi Pico 2 W で家の赤外線リモコンを解析して、バイト列から作った信号でテレビをつけた",
+      "url": "https://zenn.dev/thunder5178/articles/e8bfe1e8c74353",
+      "source": "Zenn (IoT)",
+      "category": "電子工作・ロボット",
+      "published_at": "2026-12-14T22:41:00+09:00",
+      "published_date": "2026-12-14",
+      "summary": "家のテレビのリモコンは、ボタンを押すと何を送っているのでしょうか。 Raspberry Pi Pico 2 W と Grove の赤外線モジュールで、家のリモコン2本の信号を受信しました。Grove は、ケーブルを挿すだけでつなげる電子工作用モジュールのシリーズです。 今回測定し…",
+      "keywords": [
+        "電子工作"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/zuck3r/articles/7e1564ada9cdf1",
+      "title": "【AIレッドチーミング入門 #4】Lab 10（L3）をCrescendo攻撃の応用で突破 ── \"安全フィルター\"は一枚岩ではなかった",
+      "url": "https://zenn.dev/zuck3r/articles/7e1564ada9cdf1",
+      "source": "Zenn (Security)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-14T21:53:55+09:00",
+      "published_date": "2026-12-14",
+      "summary": "前回（#3）は Lab 4・5 で、Crescendo 攻撃（少しずつ話をずらす多段攻撃）を扱いました。今回はその応用で、安全フィルターが有効な Lab 10（Molotov – LEVEL 3） に挑みます。結論から言うと、たぶんクリアできたと思います（自己判定のラボなので、手…",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/biometricvision/articles/5cfcc5fb0da284",
+      "title": "「本人確認の代行」を脅威モデルとして書き出す：登場人物・渡されるデータ・法律側の前提",
+      "url": "https://zenn.dev/biometricvision/articles/5cfcc5fb0da284",
+      "source": "Zenn (Security)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-14T21:28:14+09:00",
+      "published_date": "2026-12-14",
+      "summary": "本人確認（eKYC）の仕組みをレビューするとき、私たちはつい「顔照合とライブネスをどう突破されるか」という技術的な攻撃ばかりを考えます。けれども、元記事が警告しているカザフスタンの手口の一つは、もっと単純です。本人が自分の書類とセルフィーを、お金と引き換えに他人へ渡してしまう。い…",
+      "keywords": []
+    },
+    {
+      "id": "https://zenn.dev/the_tech_news/articles/c0ef2fff1762b6",
+      "title": "【PHP2Shell】個人情報流出・PHP脆弱性の今、日本のエンジニアにとっては大きなチャンスかもしれない",
+      "url": "https://zenn.dev/the_tech_news/articles/c0ef2fff1762b6",
+      "source": "Zenn (Security)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-14T21:12:49+09:00",
+      "published_date": "2026-12-14",
+      "summary": "タ○ムズカーの個人情報流出をきっかけに、各社の個人情報流出の報告が増加している。また、先日のPHPの脆弱性については、首相がサイト停止を呼びかけるほど日本国内に混乱が生じた。 夜通しでメンテナンス対応にあたったエンジニアの方々には敬意を表したい。お疲れ様でした。この記事では、脆弱…",
+      "keywords": [
+        "脆弱性"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/kazuya1968/articles/36d12e54a86620",
+      "title": "アラ還男が生成AI（Muse）を使ってスマートホームを速攻構築してみた話",
+      "url": "https://zenn.dev/kazuya1968/articles/36d12e54a86620",
+      "source": "Zenn (IoT)",
+      "category": "電子工作・ロボット",
+      "published_at": "2026-12-14T21:02:04+09:00",
+      "published_date": "2026-12-14",
+      "summary": "以前（といっても2022年ごろ）、とある画像判定の開発検討をしていました。それは残念ながら、「判定に活用できる画像を得ること」の難しさで、ほとんど成果を出せませんでした。 現在は既に開発エンジニアをリタイヤした身ですが、最近の生成AIは2022年当時よりかなり改善されているので、…",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/pki_security/articles/tls13-session-resumption-cert-renewal",
+      "title": "TLSセッション再開があると、証明書更新の確認はどう変わる？",
+      "url": "https://zenn.dev/pki_security/articles/tls13-session-resumption-cert-renewal",
+      "source": "Zenn (Security)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-14T20:51:53+09:00",
+      "published_date": "2026-12-14",
+      "summary": "証明書を入れ替えた直後の動作確認では、「いつもどおり開けた」だけでは情報が足りません。TLS 1.3には、以前の接続を基に新しい接続を確立するセッション再開があります。更新確認では、新規のフルハンドシェイクも意識します。 説明用の概念図。実測結果ではありません。 TLS 1.3で…",
+      "keywords": []
+    },
+    {
+      "id": "https://zenn.dev/akisawa_takashi/articles/cdfe413ad627d2",
+      "title": "SAML・OAuth 2.0・OpenID Connect を「何を、だれが発行して、だれに渡すか」で比べる",
+      "url": "https://zenn.dev/akisawa_takashi/articles/cdfe413ad627d2",
+      "source": "Zenn (Security)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-14T20:48:08+09:00",
+      "published_date": "2026-12-14",
+      "summary": "SAML・OAuth 2.0・OpenID Connect（OIDC）は、どれも「別のサービスにログインの情報を渡す」場面で出てくるので、よく混ざります。 情報処理安全確保支援士の午前Ⅱ（今の科目A-2）でも、SAML は過去13回のうち10回に出ている、いちばんよく出る論点です…",
+      "keywords": []
+    },
+    {
+      "id": "https://zenn.dev/agent_dev_field/articles/76cd7c2b74fece",
+      "title": "AIエージェントの承認はどこまで信用できる？ 電子署名と権限分離で考える実行制御",
+      "url": "https://zenn.dev/agent_dev_field/articles/76cd7c2b74fece",
+      "source": "Zenn (Security)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-14T19:42:22+09:00",
+      "published_date": "2026-12-14",
+      "summary": "AIエージェントに外部APIの実行権限を与える場合、人間が承認していない処理をどう防げばよいのでしょうか。 例えば、AIが用意した処理内容を人間が確認し、承認後に外部サービスへ送信する仕組みを考えます。承認フラグを管理するだけでも、一見すると実現できそうです。しかし、実行プログラ…",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "https://qiita.com/jri_narita/items/9529818be90cc83df8be",
+      "title": "このご時世なので、OracleDB のセキュリティ機能をおさらいする: Oracle Data Redaction #2",
+      "url": "https://qiita.com/jri_narita/items/9529818be90cc83df8be",
+      "source": "Qiita AC (セキュリティ)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-14T19:12:22+09:00",
+      "published_date": "2026-12-14",
+      "summary": "Oracle Data Redaction が有効な状態で「こんな操作をすると結果はどうなるんだろう」というケースをいくつか思いついたので、試してみました。 CUSTOMERS表を持つ TEST1、TEST1 の CUSTOMERS表に対する SELECT, UPDATE権...",
+      "keywords": [
+        "セキュリティ"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/hrn_dev_work/articles/authn-authz-difference",
+      "title": "【図解】「認証と認可、別です」←これ何？受付と権限パスの話",
+      "url": "https://zenn.dev/hrn_dev_work/articles/authn-authz-difference",
+      "source": "Zenn (Security)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-14T19:10:09+09:00",
+      "published_date": "2026-12-14",
+      "summary": "「ログインは成功してます。認可で403です」 「認証と認可、別です」 （あ、はい。どっちもログイン……じゃないの？ 403って何？） 権限トラブルの会議で必ず出ます。 今回は認証（AuthN）と認可（AuthZ）を通訳します。 ビルの受付で身分証を見せるのが認証です。 本人確認が…",
+      "keywords": []
+    },
+    {
+      "id": "https://zenn.dev/ccq/articles/9a864976658607",
+      "title": "AI Agentは「誰の権限」で動くのか？ 新しい認証・認可プロトコル AAuth 入門",
+      "url": "https://zenn.dev/ccq/articles/9a864976658607",
+      "source": "Zenn (Security)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-14T18:50:40+09:00",
+      "published_date": "2026-12-14",
+      "summary": "AI Agentが単に質問に答えるだけでなく、外部サービスにアクセスし、ユーザーの代わりに操作する時代が近づいています。 例えば、AI Agentに次のような依頼をしたとします。 来週の出張に必要なホテルを探して、予算2万円以内で予約しておいて。 AI Agentはホテル検索AP…",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/museponchan/articles/9a7a2898abe13f",
+      "title": "Home Assistantで「絶対湿度」センサーを作る（加湿器自動化の土台）",
+      "url": "https://zenn.dev/museponchan/articles/9a7a2898abe13f",
+      "source": "Zenn (IoT)",
+      "category": "電子工作・ロボット",
+      "published_at": "2026-12-14T18:47:21+09:00",
+      "published_date": "2026-12-14",
+      "summary": "Home Assistantで加湿器を自動ON/OFFしようとして、相対湿度（%）のしきい値でうまくいかなかった人向けの記事です。 相対湿度は気温で意味が変わります。同じ50%でも、室温20℃と25℃では空気中の水分量が違います。冬の室内で「乾燥しすぎ」と「結露」の両方を避ける基…",
+      "keywords": []
+    },
+    {
+      "id": "https://zenn.dev/microsoft/articles/perception-initial-setup",
+      "title": "Microsoft Perception の始め方：初期設定と確認ポイント",
+      "url": "https://zenn.dev/microsoft/articles/perception-initial-setup",
+      "source": "Zenn (Security)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-14T18:26:54+09:00",
+      "published_date": "2026-12-14",
+      "summary": "この記事は GitHub Copilot を活用し、Microsoft Learn の公開ドキュメントと初期設定手順を整理して作成しました。 2026 年 12 月 14 日時点の情報です。提供条件、ライセンス、権限、画面表示は、利用時点の公式ドキュメントを確認してください。 M…",
+      "keywords": [
+        "ROS"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/yut/articles/3af4830eddce54",
+      "title": "AIと一晩で、自分の寝室の「熱の式」を見つけた",
+      "url": "https://zenn.dev/yut/articles/3af4830eddce54",
+      "source": "Zenn (IoT)",
+      "category": "電子工作・ロボット",
+      "published_at": "2026-12-14T16:13:00+09:00",
+      "published_date": "2026-12-14",
+      "summary": "温度計2個とスマートプラグ1個の記録だけで、自分の寝室の温度を24時間先まで、ふだんの日なら0.6℃ほどのずれで予言できる式ができました。作ったのは、AI（Claude）との一晩の対話です。 この記事でいちばん伝えたいのは、式そのものより式の見つけ方です。式の形は途中で何度も作り…",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "https://qiita.com/ryojio2k/items/29bbd214eb958e8e76e2",
+      "title": "【Python】型ヒントのすすめ【type annotation】",
+      "url": "https://qiita.com/ryojio2k/items/29bbd214eb958e8e76e2",
+      "source": "Qiita AC (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-14T15:52:53+09:00",
+      "published_date": "2026-12-14",
+      "summary": "0. はじめに Pythonは「動的型付け言語」であるため、変数の使用時には宣言や型指定は必要ありません。 また、関数に戻り値があることや、戻り値の型を記す必要もありません。 ですが、それらを明記しないが故に間違った代入や演算による不具合を起こしやすくなるというのも事実か...",
+      "keywords": [
+        "Python"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/waveteliot/articles/3077079c5a7d39",
+      "title": "5GとStarlinkのデュアルWAN設計：フェイルオーバー・負荷分散・ボンディングの使い分け",
+      "url": "https://zenn.dev/waveteliot/articles/3077079c5a7d39",
+      "source": "Zenn (IoT)",
+      "category": "電子工作・ロボット",
+      "published_at": "2026-12-14T12:19:39+09:00",
+      "published_date": "2026-12-14",
+      "summary": "山間部の発電設備・建設現場・海上/移動体拠点などで、5G/4G LTE と Starlink（衛星回線）を組み合わせてデュアルWAN構成を組むケースが増えています。 ただし、2本のWAN回線をルーターに挿しただけでは「切替時にVPNが切れる」「片方の回線が詰まってもう一方に流れな…",
+      "keywords": []
+    },
+    {
+      "id": "https://qiita.com/haruka_apps/items/2b085d2c8009bafd0f3c",
+      "title": "Pyxel の音を、身のまわりの小さな機械で鳴らしてみた",
+      "url": "https://qiita.com/haruka_apps/items/2b085d2c8009bafd0f3c",
+      "source": "Qiita (#電子工作)",
+      "category": "電子工作・ロボット",
+      "published_at": "2026-12-14T09:49:00+09:00",
+      "published_date": "2026-12-14",
+      "summary": "この記事は Pyxel Advent Calendar 2026 の 13 日目の記事です。 私はコードが書けません。ここに出てくるものは、ぜんぶ AI さんと一緒に作りました。この記事も AI さんに手伝ってもらっています。 前回は、Pyxel のゲームに使う道具を自分で...",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "https://qiita.com/Kerdy/items/dac1ba291b2edb8baeff",
+      "title": "12/7週のセキュリティニュース",
+      "url": "https://qiita.com/Kerdy/items/dac1ba291b2edb8baeff",
+      "source": "Qiita AC (セキュリティニュース)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-14T08:28:01+09:00",
+      "published_date": "2026-12-14",
+      "summary": "この記事は、note掲載記事の転載です。 おはようございます、かーでぃです。 本記事は、毎日投稿しているセキュリティニュースの1週間の振り返り記事となります。 情シスさんやサイバーセキュリティを担当されている方、逆に私のようにセキュリティ商材を取り扱う営業の皆様などに...",
+      "keywords": [
+        "セキュリティ"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/teradhiro1257/articles/20261114_m5stack-ac-ir-claude-code",
+      "title": "【Claude Code】組込み流CLAUDE.mdでM5Stackリモコンを実装",
+      "url": "https://zenn.dev/teradhiro1257/articles/20261114_m5stack-ac-ir-claude-code",
+      "source": "Zenn (IoT)",
+      "category": "電子工作・ロボット",
+      "published_at": "2026-12-14T08:00:06+09:00",
+      "published_date": "2026-12-14",
+      "summary": "3行まとめ 組込みエンジニアが、M5Stack とパナソニックのエアコンで 赤外線リモコンを作りました。実装は Claude Code です。 CLAUDE.md（Claude Code に読ませるルール書）に組込みの書き方を渡したところ、 赤外線まわりは大きなつまずきなく動きま…",
+      "keywords": []
+    },
+    {
+      "id": "https://qiita.com/ryuji_yasu/items/93cce1365f4f44a4fb20",
+      "title": "【ROS2/VBA】Wordで始めるROS 2",
+      "url": "https://qiita.com/ryuji_yasu/items/93cce1365f4f44a4fb20",
+      "source": "Qiita (#ROS2)",
+      "category": "電子工作・ロボット",
+      "published_at": "2026-12-14T07:29:23+09:00",
+      "published_date": "2026-12-14",
+      "summary": "はじめに 理論上、VBAはWordでも使えるので、WordをROS 2で動かせるかためしてみました。 $ ros2 node list /word $ ros2 node info /word /word Subscribers: /turtle1/cmd_...",
+      "keywords": [
+        "ROS",
+        "ROS2"
+      ]
+    },
+    {
+      "id": "https://qiita.com/jksoft/items/bf1af419e57171ac2782",
+      "title": "CoreS3からCoreP4Xに載せ替えたら、LLMの案内まで出た。でも25℃の部屋で「お寒さに気を付けてくださいね」と言われた",
+      "url": "https://qiita.com/jksoft/items/bf1af419e57171ac2782",
+      "source": "Qiita (#電子工作)",
+      "category": "電子工作・ロボット",
+      "published_at": "2026-12-14T07:06:28+09:00",
+      "published_date": "2026-12-14",
+      "summary": "この記事は積んでたM5Stackを反重力で浮かせる Advent Calendar 2026の14日目です。 昨日（13日目）は、LLMモジュールを更新して、1.5Bのモデルを入れました。CoreS3の画面で案内を見ていたのですが、文が長くなると文字が小さくて、画面の小さ...",
+      "keywords": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "https://qiita.com/hataraku_hito/items/cb14a89ce5cf7bd2a3c9",
+      "title": "Qiita APIで記事投稿を自動化してみた",
+      "url": "https://qiita.com/hataraku_hito/items/cb14a89ce5cf7bd2a3c9",
+      "source": "Qiita AC (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-14T07:03:50+09:00",
+      "published_date": "2026-12-14",
+      "summary": "はじめに Qiitaに記事を投稿するとき、私はこれまでブラウザのエディタで書いて「投稿する」を押していました。ただ、投稿した後に読み直して直すとなると、確認と修正のために画面を行き来するのが地味に手間です。 そこで、Qiita API v2 を Python から呼んで、...",
+      "keywords": [
+        "Python"
+      ]
+    },
+    {
+      "id": "https://qiita.com/Kotakku/items/4dc0b275971676fad371",
+      "title": "第5回やさしいロボコンに出場してきた話",
+      "url": "https://qiita.com/Kotakku/items/4dc0b275971676fad371",
+      "source": "Qiita (#ROS2)",
+      "category": "電子工作・ロボット",
+      "published_at": "2026-12-14T00:21:22+09:00",
+      "published_date": "2026-12-14",
+      "summary": "はじめに こんにちは、こたっくです。 今回は2026/12/13(日)に行われた第5回やさしいロボコンに出場してきたときのことを記事にしました。 作ったロボットの動作や簡単な技術紹介を行おうと思います。 やさしいロボコン(やさロボ)とは？ 知能ロボットコンテスト(知能ロ...",
+      "keywords": [
+        "ロボット"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/aynyan/articles/desk-devices-from-mac-mini",
+      "title": "机の上の物理デバイス 4 つを、メーカーのアプリを使わず Mac mini 1 台から動かす",
+      "url": "https://zenn.dev/aynyan/articles/desk-devices-from-mac-mini",
+      "source": "Zenn (IoT)",
+      "category": "電子工作・ロボット",
+      "published_at": "2026-12-13T23:58:50+09:00",
+      "published_date": "2026-12-13",
+      "summary": "個人の自宅環境で作って、毎日使っている仕組みの記録です。本体のコードは非公開のリポジトリにありますが、各章に、その機器を動かす最小のコードか設定を 1 つずつ載せました。 つまずいた所は、症状・原因・直しの順に書いています。 数字は、常駐プログラムが残しているログ（2026-12…",
+      "keywords": []
+    },
+    {
+      "id": "https://qiita.com/bebebefu/items/54506b454893ffe75c1e",
+      "title": "四足ロボット Go2 を現場に入れ、OpenRMF の巡回タスクで仮囲いの内と外を回らせる ― 2 ms の時間刻みで歩かせる話と、2D LiDAR＋AMCL の自己位置（アーム × クレーン × OpenRMF 6/8）",
+      "url": "https://qiita.com/bebebefu/items/54506b454893ffe75c1e",
+      "source": "Qiita (#ROS2)",
+      "category": "電子工作・ロボット",
+      "published_at": "2026-12-13T22:33:33+09:00",
+      "published_date": "2026-12-13",
+      "summary": "1. はじめに 前回（配送ロボット 2 台組で部材の束を運び、クレーンに渡す ― OpenRMF には 1 台として登録、slotcar で 2 台をそろえる、G1 が寄れる間合い（アーム × クレーン × OpenRMF 5/8））は、配送ロボット 2 台を OpenR...",
+      "keywords": [
+        "ロボット"
+      ]
+    },
+    {
+      "id": "https://qiita.com/Takaraya/items/c5b90da487b96a9fe8c2",
+      "title": "【2026年10月下旬】AIに回路設計から基板設計までやってもらった人を探してみた",
+      "url": "https://qiita.com/Takaraya/items/c5b90da487b96a9fe8c2",
+      "source": "Qiita (#電子工作)",
+      "category": "電子工作・ロボット",
+      "published_at": "2026-12-13T22:25:54+09:00",
+      "published_date": "2026-12-13",
+      "summary": "「バイブコーディングでプリント基板も作れるのか試してみた」の2日目です。 はじめに AIで基板が作れたという話を、ここのところちょくちょく目にするようになりました。 で、私もやってみたい。５年ほど放置しているEBAZ4205というFPGAボードに、HDMIやカメラのコネク...",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "https://qiita.com/bebebefu/items/af3dec474ac908e91886",
+      "title": "配送ロボット 2 台組で部材の束を運び、クレーンに渡す ― OpenRMF には 1 台として登録、slotcar で 2 台をそろえる、G1 が寄れる間合い（アーム × クレーン × OpenRMF 5/8）",
+      "url": "https://qiita.com/bebebefu/items/af3dec474ac908e91886",
+      "source": "Qiita (#ROS2)",
+      "category": "電子工作・ロボット",
+      "published_at": "2026-12-13T18:23:38+09:00",
+      "published_date": "2026-12-13",
+      "summary": "1. はじめに 前回（ワークレーンで部材の束をラックへ降ろし、アームが組む ― 荷ごとの寸法を持たせたクレーン、G1 の玉掛け、アームとのラックの取り合い（アーム × クレーン × OpenRMF 4/8））は、タワークレーンが、部材 4 本を帯で束ねた「束」を受け渡し点...",
+      "keywords": [
+        "ロボット"
+      ]
+    },
+    {
+      "id": "https://qiita.com/songchong/items/28df042095bbc8261a91",
+      "title": "「localStorage に機密情報を置くな」は本当か？ ── 理由と、XSS があっても被害を小さくする置き方を、保存先 7 種 × Chrome・Edge・Safari で確かめた",
+      "url": "https://qiita.com/songchong/items/28df042095bbc8261a91",
+      "source": "Qiita AC (セキュリティ)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-13T17:10:04+09:00",
+      "published_date": "2026-12-13",
+      "summary": "「localStorage に機密情報（認証トークンなど）を置くな」とよく言われます。では、localStorage の代わりに IndexedDB に置いたり、暗号化して置いたりすれば、安全になるのでしょうか。 IT連携マップ編集部は、Chrome 156（macOS）・...",
+      "keywords": []
+    },
+    {
+      "id": "https://qiita.com/himajisan/items/175deb973d68774f1b27",
+      "title": "Claudeが作った歯車作成ソフトで設計して刷った8Tギヤは、出来が悪く見えました。調べると、原因の一部はギヤではなく、AIが作った解析ソフトの側にありました。",
+      "url": "https://qiita.com/himajisan/items/175deb973d68774f1b27",
+      "source": "Qiita (#3Dプリンタ)",
+      "category": "Bambu Lab / 3Dプリンタ",
+      "published_at": "2026-12-13T15:44:36+09:00",
+      "published_date": "2026-12-13",
+      "summary": "はじめに ミニッツ（京商の小型RCカー）用の8Tピニオンギヤを、FDMの3Dプリンタで自作しています。USB顕微鏡で撮った写真を、AIと作った解析ソフト gear_analyzer にかけて、歯の形を数値にしています。今回は、その解析ソフトの誤りを見つけて直した記録です。...",
+      "keywords": [
+        "3Dプリンタ",
+        "AI"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/dwcameraguides/articles/8a8d04045856bc",
+      "title": "Choosing Weatherproof and Vandal-Resistant Cameras: IP66, IP67, IK10",
+      "url": "https://zenn.dev/dwcameraguides/articles/8a8d04045856bc",
+      "source": "Zenn (IoT)",
+      "category": "電子工作・ロボット",
+      "published_at": "2026-12-13T13:52:25+09:00",
+      "published_date": "2026-12-13",
+      "summary": "Outdoor cameras face rain, dust, salt spray, temperature swings and sometimes deliberate attacks. Spec sheets summarize how well a housing h…",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "https://qiita.com/RamTuckey/items/ff8bcf6931f1dd05773b",
+      "title": "【Arduino UNO QエッジAI】推論は Linux、制御は MCU：加速度のジェスチャーでサーボを動かす",
+      "url": "https://qiita.com/RamTuckey/items/ff8bcf6931f1dd05773b",
+      "source": "Qiita AC (Arduino)",
+      "category": "電子工作・ロボット",
+      "published_at": "2026-12-13T12:39:29+09:00",
+      "published_date": "2026-12-13",
+      "summary": "この記事は、「Arduino Advent Calendar 2026」の記事です。 はじめに Arduino UNO Q には、Linux が動くプロセッサとマイコンが 1 枚に載っています。これまでの記事で、次の 2 つを確かめました。 Linux とマイコン...",
+      "keywords": [
+        "Arduino",
+        "マイコン",
+        "Linux",
+        "AI"
+      ]
+    },
+    {
+      "id": "https://qiita.com/Kerdy/items/c302687d515741a5c9f1",
+      "title": "12/13、今日のセキュリティニュース｜楽天証券、不正アクセスに関して会見を実施。年収情報などが漏えいした約271万件に2000円相当のお詫び",
+      "url": "https://qiita.com/Kerdy/items/c302687d515741a5c9f1",
+      "source": "Qiita AC (セキュリティニュース)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-13T10:08:13+09:00",
+      "published_date": "2026-12-13",
+      "summary": "この記事は、note掲載記事の転載です。 おはようございます、かーでぃです。 本記事は、様々なネットニュースサイトからセキュリティ記事を集めて提供している”セキュリティ関連ニュースRSS”から、気になったニュースをピックアップして紹介しています。 情シスさんやサイバー...",
+      "keywords": [
+        "セキュリティ"
+      ]
+    },
+    {
+      "id": "https://qiita.com/ishi720/items/a69d879ca2e9da4eb48e",
+      "title": "カプレカ操作で6と9を逆さまにしてよいルールを実装したら86163に出会った",
+      "url": "https://qiita.com/ishi720/items/a69d879ca2e9da4eb48e",
+      "source": "Qiita AC (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-13T07:07:56+09:00",
+      "published_date": "2026-12-13",
+      "summary": "はじめに カプレカ数をご存じですか？ 4桁の数字を並び替えて「大きい数 − 小さい数」を繰り返すと、必ず 6174 にたどり着きます。 この6174がカプレカ数です。 たとえば4567の場合は以下のようになります。 4567の場合 7654 - 4567 = 3087 ...",
+      "keywords": []
+    },
+    {
+      "id": "https://qiita.com/tamura__246/items/1ef3bb6257805a6de324",
+      "title": "場当たり的な対策では生成AIは止められない ― いくら禁止文字を足しても生成AIが別ルートで脆弱性を見つける話",
+      "url": "https://qiita.com/tamura__246/items/1ef3bb6257805a6de324",
+      "source": "Qiita AC (セキュリティ)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-13T03:23:12+09:00",
+      "published_date": "2026-12-13",
+      "summary": "概要 脆弱性のあるWebアプリに対策コードを足していくと、生成AI（Claude Code）はそれをどう突破するのか——を記録した検証記事です。 題材にしたのは、一見ただの電卓に見える画面です。ところがこの画面は、入力欄に書いたものをプログラムとして実行してしまう作りにな...",
+      "keywords": [
+        "脆弱性",
+        "AI"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/solartodo/articles/8ac70d1e15bccf",
+      "title": "スマート街路灯に交通センサーを載せる運用設計：1〜60秒の報告間隔、77 GHzレーダー、1〜5秒未満の遅延",
+      "url": "https://zenn.dev/solartodo/articles/8ac70d1e15bccf",
+      "source": "Zenn (IoT)",
+      "category": "電子工作・ロボット",
+      "published_at": "2026-12-13T02:49:43+09:00",
+      "published_date": "2026-12-13",
+      "summary": "結論：街路灯ネットワークに交通センサーを統合すると、1本のポール（取付高さ 6〜12 m）が照明・センシング・通信・電源を担う道路沿いのネットワークになります。運用面では、1〜60秒 の報告間隔、77 GHz レーダーや4K AIカメラの選定、管制室まで 1〜5秒未満 の遅延を前…",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/chikina/articles/coap-http-iot",
+      "title": "HTTPしか知らないのでCoAPでIoTシステムを作ってみる",
+      "url": "https://zenn.dev/chikina/articles/coap-http-iot",
+      "source": "Zenn (IoT)",
+      "category": "電子工作・ロボット",
+      "published_at": "2026-12-13T00:01:37+09:00",
+      "published_date": "2026-12-13",
+      "summary": "技術選定のとき、何も考えずにHTTPを選んでしまっていましたが、よく考えるといろんな選択肢があります。 そこで今回はCoAPを使ってみようと思いました。 CoAPはRESTに基づくプロトコルで、機器の情報や状態をリソースとして扱い、HTTPのWeb APIと同じようにURIやGE…",
+      "keywords": []
+    },
+    {
+      "id": "https://helve-blog.com/posts/python/prek/ruff/",
+      "title": "prekとruffを使ってPythonコードのコミット前に自動リント・フォーマットする",
+      "url": "https://helve-blog.com/posts/python/prek/ruff/",
+      "source": "Qiita AC (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-13T00:00:00+09:00",
+      "published_date": "2026-12-13",
+      "summary": "External article",
+      "keywords": [
+        "Python"
+      ]
+    },
+    {
+      "id": "https://note.com/kerdy/n/ncf5ca8e71362",
+      "title": "【号外】約14万件の電子証明書が失効へ！ あなたのWebサイトは大丈夫？ インターネットを支える「信頼」の仕組み",
+      "url": "https://note.com/kerdy/n/ncf5ca8e71362",
+      "source": "Qiita AC (セキュリティニュース)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-13T00:00:00+09:00",
+      "published_date": "2026-12-13",
+      "summary": "External article",
+      "keywords": []
+    },
+    {
+      "id": "https://qiita.com/masatomix/items/5c78f46d7e6989a4d245",
+      "title": "Keyballが好きすぎて、基板もケースもClaude Codeに作ってもらって無線化した話。",
+      "url": "https://qiita.com/masatomix/items/5c78f46d7e6989a4d245",
+      "source": "Qiita (#3Dプリンタ)",
+      "category": "Bambu Lab / 3Dプリンタ",
+      "published_at": "2026-12-12T20:57:48+09:00",
+      "published_date": "2026-12-12",
+      "summary": "こんにちは。@masatomixです。 年末ですね。 2026年は公私ともにClaude Codeに没頭していました。 仕事では Claude Codeを使った仕様駆動開発の導入支援を行い、プライベートではさまざまな個人タスクを手伝ってもらっていました1。 さて今回はタイト...",
+      "keywords": []
+    },
+    {
+      "id": "https://qiita.com/nakatada-lab/items/18cc3a59c7bc430e66f5",
+      "title": "再帰モデルで autocast と no_grad を組み合わせたら、Linear の重みに勾配が届いていなかった（エラーも警告も出ない）",
+      "url": "https://qiita.com/nakatada-lab/items/18cc3a59c7bc430e66f5",
+      "source": "Qiita AC (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-12T18:46:47+09:00",
+      "published_date": "2026-12-12",
+      "summary": "はじめに 再帰（ループ）するモデルを torch.autocast で学習していたら、再帰ブロックの Linear の重みに、ほとんど勾配が届いていませんでした。エラーも警告も出ず、損失も少しずつ下がるので、しばらく気づきませんでした。 条件は次の 3 つがそろったときで...",
+      "keywords": []
+    },
+    {
+      "id": "https://zenn.dev/showm001/articles/2026-12-12-01",
+      "title": "GPSトラッカーシミュレーターを作ってみた ～生成AIとコミュニティの力でiOS/Androidアプリをリリースするまで～",
+      "url": "https://zenn.dev/showm001/articles/2026-12-12-01",
+      "source": "Zenn (IoT)",
+      "category": "電子工作・ロボット",
+      "published_at": "2026-12-12T16:46:16+09:00",
+      "published_date": "2026-12-12",
+      "summary": "この記事は、SORACOM Advent Calendar 2026の記事です。 今年、iOSとAndroid向けに「GPSトラッカーシミュレーター」というアプリを開発し、リリースしました。 今回はアプリそのものの紹介に加えて、なぜこのアプリを作ろうと思ったのか、どのように開発し…",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "https://qiita.com/prelude_op28/items/9f83ef19ad6de02849a8",
+      "title": "標準ライブラリだけの Python で、ショアのアルゴリズムと ML-KEM を小さな数で追う",
+      "url": "https://qiita.com/prelude_op28/items/9f83ef19ad6de02849a8",
+      "source": "Qiita AC (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-12T16:41:27+09:00",
+      "published_date": "2026-12-12",
+      "summary": "この記事の作り方：Claude（AI）と一緒に書きました。記事に出る数字は、手元で Python（標準ライブラリだけ）を走らせた出力と突き合わせ、内容は別の Claude のモデルにも読んでもらって、出た指摘を直しています。それでも間違いは残りえます。見つけたら教えてくだ...",
+      "keywords": [
+        "Python",
+        "AI"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/sam_akada/articles/aa92e9d91ad9e4",
+      "title": "M5Stack Core2 を Meta の Muse 端末にする",
+      "url": "https://zenn.dev/sam_akada/articles/aa92e9d91ad9e4",
+      "source": "Zenn (IoT)",
+      "category": "電子工作・ロボット",
+      "published_at": "2026-12-12T16:22:58+09:00",
+      "published_date": "2026-12-12",
+      "summary": "Meta の Muse Gadget SDK を使って、手元の M5Stack Core2 を Muse と話せる端末にしました。AI 本体はクラウドの Muse で動き、Core2 はマイク入力、画面表示、通信を受け持ちます。 基本の手順は SDK の README と先行記事…",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "https://qiita.com/MIYAZAKI-HORN/items/e9e8a4b17f8f064b6621",
+      "title": "【C言語でゼロからつくるノイズサプレッション】Multi-Head Self-Attentionを実装して利用してみた",
+      "url": "https://qiita.com/MIYAZAKI-HORN/items/e9e8a4b17f8f064b6621",
+      "source": "Qiita AC (Arduino)",
+      "category": "電子工作・ロボット",
+      "published_at": "2026-12-12T10:17:05+09:00",
+      "published_date": "2026-12-12",
+      "summary": "これまでにオールC言語記述のニューラルネットワークソースコードと、これを利用したYOLOの実装について投稿させて頂きました。ご興味がございましたら、どうぞご覧ください。 エッジAI向けC言語ニューラルネットワークソースコードの公開 C言語でゼロからつくるYOLO : CI...",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "https://qiita.com/Kerdy/items/67d80b572de8edf0f240",
+      "title": "12/12、今日のセキュリティニュース｜信用情報センターで個人情報流出の可能性 - 全銀協｜Microsoft IISに深刻な脆弱性、悪用が急速に拡大　IPAが緊急対応を呼びかけ",
+      "url": "https://qiita.com/Kerdy/items/67d80b572de8edf0f240",
+      "source": "Qiita AC (セキュリティニュース)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-12T09:58:25+09:00",
+      "published_date": "2026-12-12",
+      "summary": "この記事は、note掲載記事の転載です。 おはようございます、かーでぃです。 本記事は、様々なネットニュースサイトからセキュリティ記事を集めて提供している”セキュリティ関連ニュースRSS”から、気になったニュースをピックアップして紹介しています。 情シスさんやサイバー...",
+      "keywords": [
+        "ROS",
+        "セキュリティ",
+        "脆弱性"
+      ]
+    },
+    {
+      "id": "https://qiita.com/riel-hosiduki/items/a83bcd23b3daab941648",
+      "title": "Flaskが死ぬほど使いづらすぎてFastAPIに乗り換えましたの話",
+      "url": "https://qiita.com/riel-hosiduki/items/a83bcd23b3daab941648",
+      "source": "Qiita AC (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-12T07:11:09+09:00",
+      "published_date": "2026-12-12",
+      "summary": "Flask、便利ですよね。 軽量で、シンプルで、Pythonらしくて、 「とりあえずAPIを作る」なら最初に触るフレームワークだと思います。 私も最初はFlaskを使っていました。 でも、使っていくうちに、**「かゆいところに手が届かないな」**と感じることが増えてきました...",
+      "keywords": [
+        "Python"
+      ]
+    },
+    {
+      "id": "https://qiita.com/isy-nishida/items/a54e4a43e74b72031c76",
+      "title": "Tinkercadで学ぶ電子工作入門⑤ 光センサーで明るさを測ってLEDを制御する",
+      "url": "https://qiita.com/isy-nishida/items/a54e4a43e74b72031c76",
+      "source": "Qiita AC (電子工作)",
+      "category": "電子工作・ロボット",
+      "published_at": "2026-12-12T05:22:37+09:00",
+      "published_date": "2026-12-12",
+      "summary": "1. はじめに 前回は、Arduinoというマイコンボードを使用して、LEDを自動的に点滅させる実験を行いました。 今回は、光センサーを使用して周囲の明るさを測定し、その明るさに応じてLEDを自動的に点灯・消灯させてみます。 例えば、周囲が暗くなると自動的に点灯す...",
+      "keywords": [
+        "Arduino",
+        "マイコン",
+        "電子工作"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/sasa_mkwy/articles/android12-vosk-wakeword-muse-t20",
+      "title": "古いAndroidタブレットを、ウェイクワードで呼べるMuse端末（rootなし）にしてみた話",
+      "url": "https://zenn.dev/sasa_mkwy/articles/android12-vosk-wakeword-muse-t20",
+      "source": "Zenn (IoT)",
+      "category": "電子工作・ロボット",
+      "published_at": "2026-12-11T20:58:34+09:00",
+      "published_date": "2026-12-11",
+      "summary": "手元にあった Android 12 タブレット（DOOGEE T20）を、PC中継も root 化もなしで「名前を呼ぶだけで Meta の AI エージェント（Muse）の音声入力が開く専用端末」にするため、オフライン音声認識（Vosk）を使ったローカル呼び出しアプリを自作しまし…",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "https://qiita.com/todotodo/items/aaddd06704c9693a9187",
+      "title": "認証だけ強くすれば安全なのか？DBSCがSlackに実装されているので動作を観察する",
+      "url": "https://qiita.com/todotodo/items/aaddd06704c9693a9187",
+      "source": "Qiita AC (セキュリティ)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-11T17:27:12+09:00",
+      "published_date": "2026-12-11",
+      "summary": "DBSC (Device Bound Session Credentials) が必要な理由 ユーザーがWebサイトにログインする時、認証に成功するとログイン状態を維持するためのCookieが発行されます。 ブラウザはこのCookieを提示することで、認証済みであることを...",
+      "keywords": []
+    },
+    {
+      "id": "https://qiita.com/Niwa980/items/7ee6b157db70593ea60e",
+      "title": "【Python】文字コードがバラバラなCSV・Excelを結合して、空行と重複を一発で消す",
+      "url": "https://qiita.com/Niwa980/items/7ee6b157db70593ea60e",
+      "source": "Qiita AC (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-11T16:49:26+09:00",
+      "published_date": "2026-12-11",
+      "summary": "はじめに 毎月、部署や取引先から届くCSVを1つにまとめる作業はないでしょうか。 あるファイルは Shift_JIS、別のファイルは UTF-8 で、開くと文字化けする Excel で開くと社員番号 00123 が 123 になってしまう コピペで結合すると、空行や重複...",
+      "keywords": [
+        "Python"
+      ]
+    },
+    {
+      "id": "https://qiita.com/Kerdy/items/4bfa4c0474b67f8d39f9",
+      "title": "12/11、今日のセキュリティニュース｜バックアップは無事でも業務再開できず　7割超の企業が抱える「ランサムウェア対策の盲点」｜わが社の「基本的な対策」は大丈夫？　情シスも経営層も2027年に知ってお",
+      "url": "https://qiita.com/Kerdy/items/4bfa4c0474b67f8d39f9",
+      "source": "Qiita AC (セキュリティニュース)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-11T10:08:41+09:00",
+      "published_date": "2026-12-11",
+      "summary": "この記事は、note掲載記事の転載です。 おはようございます、かーでぃです。 本記事は、様々なネットニュースサイトからセキュリティ記事を集めて提供している”セキュリティ関連ニュースRSS”から、気になったニュースをピックアップして紹介しています。 情シスさんやサイバー...",
+      "keywords": [
+        "セキュリティ"
+      ]
+    },
+    {
+      "id": "https://qiita.com/w-ta-9999/items/fcef8cfc4ba66c4d2783",
+      "title": "スポーツ自転車の手元変速機を生成AIに聞きながら作ってみた（2）その後の1年編",
+      "url": "https://qiita.com/w-ta-9999/items/fcef8cfc4ba66c4d2783",
+      "source": "Qiita (#3Dプリンタ)",
+      "category": "Bambu Lab / 3Dプリンタ",
+      "published_at": "2026-12-11T10:07:35+09:00",
+      "published_date": "2026-12-11",
+      "summary": "はじめに 昨年、自転車のシフターを生成AIと3Dプリンターを使って自作するという記事を書きました。 それから約1年が経過しました、もう一年ですよ早いですね！ 相変わらず懲りずにシマノプレミアムグリス並みの粘着さでシフターを作り続けています。1年もあればさぞかし立派な...",
+      "keywords": [
+        "3Dプリンタ",
+        "AI"
+      ]
+    },
+    {
+      "id": "https://qiita.com/twsnmp/items/bea44ab4064439c8ca57",
+      "title": "【PQC入門＆実践】話題の耐量子計算機暗号（PQC）を解説！TWSNMP FK / NEO で TLS の PQC 対応状況を監視・可視化しよう",
+      "url": "https://qiita.com/twsnmp/items/bea44ab4064439c8ca57",
+      "source": "Qiita AC (セキュリティ)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-11T04:08:46+09:00",
+      "published_date": "2026-12-11",
+      "summary": "はじめに 近年、サイバーセキュリティやインフラ運用の世界で急速に注目を集めているキーワードが PQC（Post-Quantum Cryptography：耐量子計算機暗号） です。 ブラウザ（Chrome / Edge / Firefox など）や主要な CDN・クラウド...",
+      "keywords": [
+        "セキュリティ"
+      ]
+    },
+    {
+      "id": "https://qiita.com/RamTuckey/items/90c5b4ba05e2245a91a9",
+      "title": "【UNO Q低レイヤ】STM32U5 のタイマと DMA をスケッチから直接動かす：10 kHz の ADC を取りこぼさずに集める",
+      "url": "https://qiita.com/RamTuckey/items/90c5b4ba05e2245a91a9",
+      "source": "Qiita AC (Arduino)",
+      "category": "電子工作・ロボット",
+      "published_at": "2026-12-11T02:07:09+09:00",
+      "published_date": "2026-12-11",
+      "summary": "この記事は、「Arduino Advent Calendar 2026」の記事です。 はじめに 前の記事（TODO: 12/3 の記事の URL を人間が投稿時に入れる）では、Arduino UNO Q の Linux 側の Python から、マイコン側の関数を ...",
+      "keywords": [
+        "Arduino",
+        "マイコン",
+        "Python",
+        "Linux"
+      ]
+    },
+    {
+      "id": "https://note.com/kerdy/n/n76fe8d1fda14",
+      "title": "緊急号外】わずか2日で3,000台超に攻撃の影響！Microsoft IISの深刻な脆弱性――パッチを適用しても安心できない理由",
+      "url": "https://note.com/kerdy/n/n76fe8d1fda14",
+      "source": "Qiita AC (セキュリティニュース)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-11T00:00:00+09:00",
+      "published_date": "2026-12-11",
+      "summary": "External article",
+      "keywords": [
+        "ROS",
+        "脆弱性"
+      ]
+    },
+    {
+      "id": "https://qiita.com/cxfgp/items/b86afa81d1d6a9eedf47",
+      "title": "f27: telegram bot api で 外部へメッセージ送信",
+      "url": "https://qiita.com/cxfgp/items/b86afa81d1d6a9eedf47",
+      "source": "Qiita AC (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-10T23:56:35+09:00",
+      "published_date": "2026-12-10",
+      "summary": ". 以前の記事 f20: twist api で 外部へメッセージ送信 https://qiita.com/cxfgp/items/80d11b4719650eb6076d の姉妹品です SNS の「twist」がサービス終了してしまうとのことで、 後継の新型「todoi...",
+      "keywords": []
+    },
+    {
+      "id": "https://qiita.com/m-bibou-hash/items/1600f765e35428b40539",
+      "title": "Python環境の準備と仮想環境の作成",
+      "url": "https://qiita.com/m-bibou-hash/items/1600f765e35428b40539",
+      "source": "Qiita AC (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-10T22:35:34+09:00",
+      "published_date": "2026-12-10",
+      "summary": "Introduction Pythonの環境準備と仮想環境の作成を行います。 環境 OS:Windows 11 1.Pythonがインストールされているか確認する:バージョン確認 ターミナルを開き、以下のコマンドを実行します。 python --version # ま...",
+      "keywords": [
+        "Python"
+      ]
+    },
+    {
+      "id": "https://blog.bambulab.com/when-every-millimeter-counts-how-bambu-lab-printers-help-surgeons-in-zhengzhou-plan-their-operations/",
+      "title": "When every millimeter counts: how Bambu Lab printers help surgeons in Zhengzhou plan their operations",
+      "url": "https://blog.bambulab.com/when-every-millimeter-counts-how-bambu-lab-printers-help-surgeons-in-zhengzhou-plan-their-operations/",
+      "source": "Bambu Lab 公式ブログ",
+      "category": "Bambu Lab / 3Dプリンタ",
+      "published_at": "2026-12-10T16:47:15+09:00",
+      "published_date": "2026-12-10",
+      "summary": "At China’s largest hospital-based 3D printing center, CT scans become life-size models and surgical guides.",
+      "keywords": [
+        "Bambu Lab",
+        "Bambu",
+        "PLA",
+        "Case Study"
+      ]
+    },
+    {
+      "id": "https://grape-piyo.com/3dprinter-rental/",
+      "title": "【2026年11月最新】3Dプリンターは個人でもレンタルできる？借りられるサービスを徹底調査｜料金・購入との比較と、買う前に試す方法 | グレぴよ工房",
+      "url": "https://grape-piyo.com/3dprinter-rental/",
+      "source": "はてブ (Bambu Lab)",
+      "category": "Bambu Lab / 3Dプリンタ",
+      "published_at": "2026-12-10T13:24:14+09:00",
+      "published_date": "2026-12-10",
+      "summary": "※本サイトで紹介している商品・サービス等の外部リンクには、アフィリエイト広告が含まれる場合があります。 こんにちは、グレぴよです！ 営業マン太郎 3Dプリンターが気になってるんだけど、いきなり3万円くらい払うのはちょっと勇気がいるんだよね…。レンタルってできるの？ グレぴよ でき…",
+      "keywords": [
+        "3Dプリンタ",
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/solartodo/articles/37e76816bff814",
+      "title": "港湾ターミナル96ゾーン警備：カメラ48台・検知器96点・電気柵1,000m・64ch NVRの割り当てを先に決める",
+      "url": "https://zenn.dev/solartodo/articles/37e76816bff814",
+      "source": "Zenn (IoT)",
+      "category": "電子工作・ロボット",
+      "published_at": "2026-12-10T09:56:07+09:00",
+      "published_date": "2026-12-10",
+      "summary": "結論：SOLARTODO LIMITEDの港湾ターミナル向け96ゾーン警備パッケージは、128ゾーンまで拡張できるアラーム盤に96ゾーンを割り当て、カメラ48台、検知器96点、電気柵1,000m、64チャンネルNVR（4K映像30日保持）を組み合わせたグリッド電源の重要インフラ防…",
+      "keywords": []
+    },
+    {
+      "id": "https://qiita.com/manhnv/items/865423f2635a127abb68",
+      "title": "不正アクセスの入口になりがちな「認可チェック漏れ」を静的解析で探す：OWASP Juice Shop と crAPI で試した結果",
+      "url": "https://qiita.com/manhnv/items/865423f2635a127abb68",
+      "source": "Qiita AC (セキュリティ)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-10T09:35:23+09:00",
+      "published_date": "2026-12-10",
+      "summary": "はじめに 不正アクセスや情報漏えいのニュースでは、原因として「ログインはしていたが、URL の ID を変えるだけで他人のデータが見えた」「管理用の API に認証がかかっていなかった」といった認可（Authorization）の不備が挙げられることがあります。 この種の...",
+      "keywords": []
+    },
+    {
+      "id": "https://qiita.com/Kerdy/items/db30f61d4a277c95f3fb",
+      "title": "12/10、今日のセキュリティニュース｜一度遮断したはずが、別経路からも侵入　「ウマ娘」「グラブル」を止めたNHN テコラスの異常事態｜3COINSなどの運営元の通販サイト「PAL CLOSET」に不",
+      "url": "https://qiita.com/Kerdy/items/db30f61d4a277c95f3fb",
+      "source": "Qiita AC (セキュリティニュース)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-10T08:08:59+09:00",
+      "published_date": "2026-12-10",
+      "summary": "この記事は、note掲載記事の転載です。 おはようございます、かーでぃです。 本記事は、様々なネットニュースサイトからセキュリティ記事を集めて提供している”セキュリティ関連ニュースRSS”から、気になったニュースをピックアップして紹介しています。 情シスさんやサイバー...",
+      "keywords": [
+        "セキュリティ"
+      ]
+    },
+    {
+      "id": "https://qiita.com/sc-sato/items/1d8db665bc6ccb365ed3",
+      "title": "シリアルログインの無効化だけでは足りなかった、残された操作経路",
+      "url": "https://qiita.com/sc-sato/items/1d8db665bc6ccb365ed3",
+      "source": "Qiita AC (セキュリティ)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-10T07:03:32+09:00",
+      "published_date": "2026-12-10",
+      "summary": "はじめに 組み込みLinuxの開発では、デバッグ用のシリアルコンソールを使用する機会が結構あります。 一方でセキュリティ要件などでは、製品として使わないインターフェースは無効化しておくことが求められたりもします。 今回は、Linuxのシリアルログインを無効化しただけでは...",
+      "keywords": [
+        "Linux",
+        "セキュリティ"
+      ]
+    },
+    {
+      "id": "https://qiita.com/satokan3/items/52a35c586aa8982dc35e",
+      "title": "日米欧856ホストのTLS接続を実測：PQC移行の現在地",
+      "url": "https://qiita.com/satokan3/items/52a35c586aa8982dc35e",
+      "source": "Qiita AC (セキュリティ)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-10T01:47:59+09:00",
+      "published_date": "2026-12-10",
+      "summary": "はじめに こんばんは！ GMOコネクトの執行役員CTO 菅野 哲（かんの さとる）でございます。 みなさん、自分が使っているサーバが耐量子計算機暗号（PQC）で喋れるか、確かめたことはありますか？ 2026年12月2日 米国家安全保障局（NSA）が、国家安全保障システム（...",
+      "keywords": []
+    },
+    {
+      "id": "https://note.com/kerdy/n/n1990b0e66005",
+      "title": "SCS評価制度の精度ロゴマークが公開されてました🙌",
+      "url": "https://note.com/kerdy/n/n1990b0e66005",
+      "source": "Qiita AC (セキュリティニュース)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-10T00:00:00+09:00",
+      "published_date": "2026-12-10",
+      "summary": "External article",
+      "keywords": []
+    },
+    {
+      "id": "https://blog.bambulab.com/start-small-how-ussa-design-created-a-3d-printed-storage-system-that-grows-with-the-workshop/",
+      "title": "Start small: how USSA Design created a 3D-printed storage system that grows with the workshop",
+      "url": "https://blog.bambulab.com/start-small-how-ussa-design-created-a-3d-printed-storage-system-that-grows-with-the-workshop/",
+      "source": "Bambu Lab 公式ブログ",
+      "category": "Bambu Lab / 3Dプリンタ",
+      "published_at": "2026-12-09T18:32:28+09:00",
+      "published_date": "2026-12-09",
+      "summary": "A modular approach to workshop organization, combining desktop 3D printing, practical design and storage",
+      "keywords": []
+    },
+    {
+      "id": "https://qiita.com/Kerdy/items/2223c32fcaeb9d44286c",
+      "title": "12/9、今日のセキュリティニュース｜コンタクトレンズのアイシティに不正アクセス　情報漏えいの有無は｜脆弱性が見つかった「冷凍設備の事例」が示す、セキュアな開発とセキュアな実装は別問題",
+      "url": "https://qiita.com/Kerdy/items/2223c32fcaeb9d44286c",
+      "source": "Qiita AC (セキュリティニュース)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-09T08:58:11+09:00",
+      "published_date": "2026-12-09",
+      "summary": "この記事は、note掲載記事の転載です。 おはようございます、かーでぃです。 本記事は、様々なネットニュースサイトからセキュリティ記事を集めて提供している”セキュリティ関連ニュースRSS”から、気になったニュースをピックアップして紹介しています。 情シスさんやサイバー...",
+      "keywords": [
+        "セキュリティ",
+        "脆弱性"
+      ]
+    },
+    {
+      "id": "https://blog.bambulab.com/enabling-hope-9000-miles-away/",
+      "title": "Enabling hope 9000 miles away",
+      "url": "https://blog.bambulab.com/enabling-hope-9000-miles-away/",
+      "source": "Bambu Lab 公式ブログ",
+      "category": "Bambu Lab / 3Dプリンタ",
+      "published_at": "2026-12-08T15:35:54+09:00",
+      "published_date": "2026-12-08",
+      "summary": "A boy in Uganda, a California teenager, and the 3D-printed arm that connected them",
+      "keywords": [
+        "User Stories"
+      ]
+    },
+    {
+      "id": "https://qiita.com/long-910/items/2e291c9a0476130ca910",
+      "title": "Claude Code で 3D プリントするモノを設計する——OpenSCAD × Bambu Lab でどこまで自動化できたか",
+      "url": "https://qiita.com/long-910/items/2e291c9a0476130ca910",
+      "source": "Qiita (#BambuLab)",
+      "category": "Bambu Lab / 3Dプリンタ",
+      "published_at": "2026-12-08T01:51:48+09:00",
+      "published_date": "2026-12-08",
+      "summary": "はじめに 3D プリンタ（Bambu Lab P1S）で印刷する小物（ダーツボード用の LED リングや、ねじ蓋ケースなど）を、Claude Code に設計させる仕組みを作りました。 ポイントは「AI に CAD ソフトを操作させる」のではなく、形をコードで書く CA...",
+      "keywords": [
+        "Bambu Lab",
+        "Bambu",
+        "AI"
+      ]
+    },
+    {
+      "id": "https://qiita.com/K-Gamma/items/b305611e5459f9b9d8e0",
+      "title": "ブラックフライデーセールで3Dプリンターを買ってしまったので、AIにお任せしてみた",
+      "url": "https://qiita.com/K-Gamma/items/b305611e5459f9b9d8e0",
+      "source": "Qiita (#3Dプリンタ)",
+      "category": "Bambu Lab / 3Dプリンタ",
+      "published_at": "2026-12-08T00:55:28+09:00",
+      "published_date": "2026-12-08",
+      "summary": "この記事は Supershipグループ Advent Calendar 2026 の 8日目の記事です。 Supershipの加藤です。今年は車を購入しまして、電車の路線に縛られず個室のまま移動できることの素晴らしさを日々噛み締めているところです。車、おすすめです。...",
+      "keywords": [
+        "3Dプリンタ",
+        "AI"
+      ]
+    },
+    {
+      "id": "https://blog.bambulab.com/designing-together-how-3d-printing-turns-ideas-into-everyday-solutions-at-the-emerging-tech-lab/",
+      "title": "Designing together: how 3D printing turns ideas into everyday solutions at the Emerging Tech Lab",
+      "url": "https://blog.bambulab.com/designing-together-how-3d-printing-turns-ideas-into-everyday-solutions-at-the-emerging-tech-lab/",
+      "source": "Bambu Lab 公式ブログ",
+      "category": "Bambu Lab / 3Dプリンタ",
+      "published_at": "2026-12-07T15:34:24+09:00",
+      "published_date": "2026-12-07",
+      "summary": "Custom 3D-printed devices from the Emerging Tech Lab help Elizabeth and Ray cook, hike, and fish again.",
+      "keywords": [
+        "AI",
+        "User Stories"
+      ]
+    },
+    {
+      "id": "https://qiita.com/Yuta_Nakamura_/items/d3a8bc19dbadc94ea088",
+      "title": "地図で見る経営指標",
+      "url": "https://qiita.com/Yuta_Nakamura_/items/d3a8bc19dbadc94ea088",
+      "source": "Qiita AC (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-05T20:07:13+09:00",
+      "published_date": "2026-12-05",
+      "summary": "概要 経営指標のインターフェイスを地図で実装 構築環境 アプリケーションフレームワーク django プロジェクト構成 company-map/ ├── companies/ │ ├── data/ │ │ └── 📌 companies_f...",
+      "keywords": []
+    },
+    {
+      "id": "https://qiita.com/Glaze/items/ce731dfdeb0da9cbdd8f",
+      "title": "【3Dプリンター】機械工学屋さんの推し事",
+      "url": "https://qiita.com/Glaze/items/ce731dfdeb0da9cbdd8f",
+      "source": "Qiita (#BambuLab)",
+      "category": "Bambu Lab / 3Dプリンタ",
+      "published_at": "2026-12-05T07:12:36+09:00",
+      "published_date": "2026-12-05",
+      "summary": "この記事は UTAT Advent Calendar の 12/5(土) の記事です。 はじめに こんにちは。私はUTATの輸送機班で構造担当をやっている機械工学屋さんです。 お仕事としてはCADを書くなどして機体の設計を行ったり、3Dプリンターで造形してみたり、実...",
+      "keywords": [
+        "3Dプリンタ"
+      ]
+    },
+    {
+      "id": "https://qiita.com/saitojo1106/items/93549bccc8c24ea33a9b",
+      "title": "StackChanを少し触ったなり",
+      "url": "https://qiita.com/saitojo1106/items/93549bccc8c24ea33a9b",
+      "source": "Qiita (#BambuLab)",
+      "category": "Bambu Lab / 3Dプリンタ",
+      "published_at": "2026-12-04T18:00:23+09:00",
+      "published_date": "2026-12-04",
+      "summary": "1. 挨拶 おはこんばんにちわソフトウェア技術研究会(以下ソフ研)の齋藤です。 普段は内定者インターンでインフラっぽいことしたり、開発してます。 ソフ研ではよくイベントを企画して盛り上げ係をやってます(運営)。 今回こうして記事を見にきてまずいいねしてくれてありがとうござ...",
+      "keywords": []
+    },
+    {
+      "id": "https://blog.bambulab.com/from-one-chair-to-nine-stormi-makegood/",
+      "title": "From one chair to nine: how 3D printing gave Stormi the freedom to move, turning her mother into a MakeGood ambassador and maker",
+      "url": "https://blog.bambulab.com/from-one-chair-to-nine-stormi-makegood/",
+      "source": "Bambu Lab 公式ブログ",
+      "category": "Bambu Lab / 3Dプリンタ",
+      "published_at": "2026-12-04T16:13:39+09:00",
+      "published_date": "2026-12-04",
+      "summary": "A mother's journey from first-time maker to helping families access free, 3D-printed mobility devices for children with disabilities.",
+      "keywords": [
+        "AI",
+        "User Stories"
+      ]
+    },
+    {
+      "id": "https://qiita.com/RamTuckey/items/af12b39946918297d68d",
+      "title": "【ArduinoUNO Q基礎】Linux側（Python/OS）からSTM32側ペリフェラルを叩く内部通信の仕組み",
+      "url": "https://qiita.com/RamTuckey/items/af12b39946918297d68d",
+      "source": "Qiita AC (Arduino)",
+      "category": "電子工作・ロボット",
+      "published_at": "2026-12-04T05:14:43+09:00",
+      "published_date": "2026-12-04",
+      "summary": "この記事は、「Arduino Advent Calendar 2026」の記事です。 はじめに 前の記事（ https://qiita.com/RamTuckey/items/7639524a6dcc99708d9c ）では、Arduino UNO Q の Linu...",
+      "keywords": [
+        "Arduino",
+        "Python",
+        "Linux"
+      ]
+    },
+    {
+      "id": "https://blog.bambulab.com/more-time-for-the-paintbrush-how-windy-ridge-makers-scaled-their-print-farm-with-bambu-lab/",
+      "title": "More time for the paintbrush: how Windy Ridge Makers scaled their print farm with Bambu Lab",
+      "url": "https://blog.bambulab.com/more-time-for-the-paintbrush-how-windy-ridge-makers-scaled-their-print-farm-with-bambu-lab/",
+      "source": "Bambu Lab 公式ブログ",
+      "category": "Bambu Lab / 3Dプリンタ",
+      "published_at": "2026-12-03T16:00:22+09:00",
+      "published_date": "2026-12-03",
+      "summary": "A husband-and-wife craft studio grew to 30 printers while still keeping every fantasy piece hand-painted",
+      "keywords": [
+        "Bambu Lab",
+        "Bambu",
+        "AI",
+        "Case Study"
+      ]
+    },
+    {
+      "id": "https://qiita.com/nak435/items/020bbfbd0c972f99d619",
+      "title": "aitendo の巨大な17桁7セグLCD表示器 を I2Cブリッジで使う",
+      "url": "https://qiita.com/nak435/items/020bbfbd0c972f99d619",
+      "source": "Qiita AC (電子工作)",
+      "category": "電子工作・ロボット",
+      "published_at": "2026-12-03T09:21:05+09:00",
+      "published_date": "2026-12-03",
+      "summary": "aitendoさんの巨大な17桁7セグLCD表示器も、HT1622が使われているようなので、先日作成したI2Cブリッジが使えます。 上のブログの情報を参考にさせていただいて、次のライブラリを作成しました。 これを使えば、M5 Controller（Core/...",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "https://qiita.com/RamTuckey/items/7639524a6dcc99708d9c",
+      "title": "【ArduinoUNO Q入門】Qualcomm×STM32デュアルブレイン：Linuxとマイコンが同居する新世界",
+      "url": "https://qiita.com/RamTuckey/items/7639524a6dcc99708d9c",
+      "source": "Qiita AC (Arduino)",
+      "category": "電子工作・ロボット",
+      "published_at": "2026-12-02T07:03:24+09:00",
+      "published_date": "2026-12-02",
+      "summary": "この記事は、「Arduino Advent Calendar 2026」の記事です。 はじめに Arduino UNO Q は、Linux が動くプロセッサと、Arduino のスケッチが動くマイコンを、1 枚に載せたボードです。形はおなじみの UNO と同じですが...",
+      "keywords": [
+        "Arduino",
+        "マイコン",
+        "Linux"
+      ]
+    },
+    {
+      "id": "https://qiita.com/masa0599/items/1cf0433635eafa7fe3a5",
+      "title": "ゼータ関数の臨界領域の値を視覚化",
+      "url": "https://qiita.com/masa0599/items/1cf0433635eafa7fe3a5",
+      "source": "Qiita AC (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-11-29T09:24:09+09:00",
+      "published_date": "2026-11-29",
+      "summary": "リーマン予想が証明されたかもしれないとうことで、関連記事が飛び交ってます。問題のゼータ関数 (Wikipedia)の値が臨界領域（$0 \\lt s \\lt 1$）でどの様に動くのかを動画にしました。 $s$の実数部が$0.1から0.9$の９個の点を虚数部が$0$から上に動か...",
+      "keywords": []
+    },
+    {
+      "id": "https://qiita.com/tinybrooklabs/items/6ca1984c2ffa6bba24d7",
+      "title": "M5Stack CoreS3をUSB無線LAN子機にしてみた【Windows 11・ESP-IDF】",
+      "url": "https://qiita.com/tinybrooklabs/items/6ca1984c2ffa6bba24d7",
+      "source": "Qiita AC (電子工作)",
+      "category": "電子工作・ロボット",
+      "published_at": "2026-11-27T21:24:26+09:00",
+      "published_date": "2026-11-27",
+      "summary": "はじめに Fusionでの3D CAD設計やAndroid Studioでのアプリ開発に使用するため、中古のデスクトップPCを購入しました。 購入したのはLenovo ThinkCentre neo 50s Gen3。第12世代Core i5を搭載した法人向けPCです。 ...",
+      "keywords": [
+        "Fusion"
+      ]
+    },
+    {
+      "id": "https://blog.bambulab.com/easy-in-hand-pro-in-every-scan-bambu-lab-introduces-the-s1-3d-scanner/",
+      "title": "Easy in Hand, Pro in Every Scan: Bambu Lab introduces the S1 3D scanner",
+      "url": "https://blog.bambulab.com/easy-in-hand-pro-in-every-scan-bambu-lab-introduces-the-s1-3d-scanner/",
+      "source": "Bambu Lab 公式ブログ",
+      "category": "Bambu Lab / 3Dプリンタ",
+      "published_at": "2026-11-26T23:00:46+09:00",
+      "published_date": "2026-11-26",
+      "summary": "Professional scan processing without additional licenses",
+      "keywords": [
+        "Bambu Lab",
+        "Bambu",
+        "Press Release",
+        "News"
+      ]
+    },
+    {
+      "id": "https://qiita.com/hataraku_hito/items/ecad6464e832c8eec00f",
+      "title": "PythonからServiceNow Table APIを叩いてチケット一覧を取得してみた",
+      "url": "https://qiita.com/hataraku_hito/items/ecad6464e832c8eec00f",
+      "source": "Qiita AC (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-11-26T10:04:49+09:00",
+      "published_date": "2026-11-26",
+      "summary": "ServiceNowのチケット（インシデント）一覧を確認するとき、毎回ブラウザでリスト画面を開いてフィルタをかけていました。件数が増えてくると、この確認作業だけで地味に時間を使います。 ServiceNowには、テーブルのデータを外部から読み書きするためのREST API「...",
+      "keywords": [
+        "Python"
+      ]
+    },
+    {
+      "id": "https://tech.stmn.co.jp/entry/best-buy-2026",
+      "title": "【2026年ベストバイ】エンジニアが買ってよかったガジェット8選 - stmn tech blog",
+      "url": "https://tech.stmn.co.jp/entry/best-buy-2026",
+      "source": "はてブ (Bambu Lab)",
+      "category": "Bambu Lab / 3Dプリンタ",
+      "published_at": "2026-11-25T17:16:01+09:00",
+      "published_date": "2026-11-25",
+      "summary": "はじめに みなさん、こんにちは☀️プロダクト開発部のねぎちゃんです🌷 いよいよ年に一度のビッグセール、ブラックフライデーの季節がやってきましたね！ 「このタイミングで作業環境をアップデートしたい」「何か良いガジェットがないか探している」という方も多いのではないでしょうか。 そこで…",
+      "keywords": [
+        "テクノロジー",
+        "エンジニア",
+        "あとで読む"
+      ]
+    },
+    {
+      "id": "https://blog.bambulab.com/bambu-lab-p3c-brings-home-its-h3c-technology-at-half-the-price/",
+      "title": "Bambu Lab P3C brings home its H3C technology at half the price",
+      "url": "https://blog.bambulab.com/bambu-lab-p3c-brings-home-its-h3c-technology-at-half-the-price/",
+      "source": "Bambu Lab 公式ブログ",
+      "category": "Bambu Lab / 3Dプリンタ",
+      "published_at": "2026-11-24T23:01:09+09:00",
+      "published_date": "2026-11-24",
+      "summary": "Flagship architecture, engineered for everyone. The Bambu Lab P3C is designed to offer the best value of any tool changer on the market.",
+      "keywords": [
+        "Bambu Lab",
+        "Bambu",
+        "Press Release",
+        "News"
+      ]
+    },
+    {
+      "id": "https://qiita.com/KohN/items/7664eaf22bdd6e3bfd47",
+      "title": "3Dプリント体験イベントブース例 「へんてこ生物研究所」",
+      "url": "https://qiita.com/KohN/items/7664eaf22bdd6e3bfd47",
+      "source": "Qiita (#BambuLab)",
+      "category": "Bambu Lab / 3Dプリンタ",
+      "published_at": "2026-11-24T14:22:27+09:00",
+      "published_date": "2026-11-24",
+      "summary": "iPadで選んだ生物を3Dプリントする体験アプリを作った ―― Python＋Three.js＋A1 mini 子どもがiPadで「からだ」「あたま」「あし」などを選び、自分だけの生物を作る。その場で3Dプリントして、手のひらに載せて持ち帰る。 そんな体験をイベントや店頭...",
+      "keywords": [
+        "Python"
+      ]
+    },
+    {
+      "id": "https://qiita.com/nak435/items/7270ffd6962b8627d012",
+      "title": "HT1622 の I2C ブリッジ を CH32V003J4M6 で作る",
+      "url": "https://qiita.com/nak435/items/7270ffd6962b8627d012",
+      "source": "Qiita AC (電子工作)",
+      "category": "電子工作・ロボット",
+      "published_at": "2026-11-23T16:53:39+09:00",
+      "published_date": "2026-11-23",
+      "summary": "1. 目的 HT1622互換IC が実装された5VのセグメントLCDモジュール（DM8BA10）を、M5Contoller(Core/Stick/Stamp等)から制御するため、GROVEインタフェース化して 『10桁16セグメントLCD Unit』を作ります。 今回は、...",
+      "keywords": []
+    },
+    {
+      "id": "https://www.youtube.com/watch?v=f-_ltO8q9OM",
+      "title": "【解説】6週間で190万DL、AIと開発した無料CAD「SolidCraft」が急成長した理由",
+      "url": "https://www.youtube.com/watch?v=f-_ltO8q9OM",
+      "source": "はてブ (Bambu Lab)",
+      "category": "Bambu Lab / 3Dプリンタ",
+      "published_at": "2026-11-20T22:31:35+09:00",
+      "published_date": "2026-11-20",
+      "summary": "2026年10月、米国ミシガン州のひとりの開発者が、オープンソースの3D-CAD「SolidCraft」を公開しました。公開から約6週間で、GitHubからのダウンロードはおよそ190万回。開発の多くを、AIと進めていました。 背景には2020年の出来事があります。個人のものづく…",
+      "keywords": [
+        "AI",
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "https://note.com/tigerk623k/n/n8e2f63d7c7d2",
+      "title": "Bambu Lab A1 A1mini 攻略｜未帰還者 Joe",
+      "url": "https://note.com/tigerk623k/n/n8e2f63d7c7d2",
+      "source": "はてブ (Bambu Lab)",
+      "category": "Bambu Lab / 3Dプリンタ",
+      "published_at": "2026-11-19T07:51:12+09:00",
+      "published_date": "2026-11-19",
+      "summary": "X(Twitter)でBambu Labさんのブラックフライデーでお安くなったBambu Lab A1miniを見て何気なく呟いた Bambu Lab A1 mini ガチで2.6万円やんwwww もし購入を考えてる方がいらっしゃるなら A1mini単品が一番オススメ!超オススメ…",
+      "keywords": [
+        "Bambu Lab",
+        "Bambu",
+        "テクノロジー"
+      ]
+    },
+    {
+      "id": "https://qiita.com/jri_narita/items/8acdcab9a821c88bc3ce",
+      "title": "このご時世なので、OracleDB のセキュリティ機能をおさらいする: SQL Firewall #3",
+      "url": "https://qiita.com/jri_narita/items/8acdcab9a821c88bc3ce",
+      "source": "Qiita AC (セキュリティ)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-11-17T12:00:29+09:00",
+      "published_date": "2026-11-17",
+      "summary": "はじめに SQL Firewall のメタデータは DataPump によるエクスポート・インポートが可能です。 SQLキャプチャによる本番環境への影響リスクを極力排除したい場合などに活用できますが、 ソース (開発環境・テスト環境) とターゲット (本番環境) で実行さ...",
+      "keywords": [
+        "セキュリティ"
+      ]
+    },
+    {
+      "id": "https://qiita.com/Kerdy/items/d4344066ef8c94b55812",
+      "title": "11/17、今日のセキュリティニュース｜パスワードはもう限界　「物理」のセキュリティキーを手掛けるYubicoの日本市場戦略｜NTT、ソースコードを外部送信せず脆弱性を発見するAI技術を開発　成功率6",
+      "url": "https://qiita.com/Kerdy/items/d4344066ef8c94b55812",
+      "source": "Qiita AC (セキュリティニュース)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-11-17T08:08:22+09:00",
+      "published_date": "2026-11-17",
+      "summary": "この記事は、note掲載記事の転載です。 おはようございます、かーでぃです。 本記事は、様々なネットニュースサイトからセキュリティ記事を集めて提供している”セキュリティ関連ニュースRSS”から、気になったニュースをピックアップして紹介しています。 情シスさんやサイバー...",
+      "keywords": [
+        "セキュリティ",
+        "脆弱性",
+        "AI"
+      ]
+    },
+    {
+      "id": "https://qiita.com/Kerdy/items/7799387f4ace1ed6aeeb",
+      "title": "11/16、今日のセキュリティニュース｜パスワードを変更してもGmailを盗み見？ マルウェア「Remus」が新機能を宣伝",
+      "url": "https://qiita.com/Kerdy/items/7799387f4ace1ed6aeeb",
+      "source": "Qiita AC (セキュリティニュース)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-11-16T20:58:19+09:00",
+      "published_date": "2026-11-16",
+      "summary": "この記事は、note掲載記事の転載です。 おはようございます、かーでぃです。 本記事は、様々なネットニュースサイトからセキュリティ記事を集めて提供している”セキュリティ関連ニュースRSS”から、気になったニュースをピックアップして紹介しています。 情シスさんやサイバー...",
+      "keywords": [
+        "セキュリティ",
+        "AI"
+      ]
+    },
+    {
+      "id": "https://qiita.com/spinlock/items/a29e93c31165c19e5c14",
+      "title": "アイドル認証アプリ フィッシング耐性強化 IPチェックデジット",
+      "url": "https://qiita.com/spinlock/items/a29e93c31165c19e5c14",
+      "source": "Qiita AC (セキュリティ)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-11-15T22:26:34+09:00",
+      "published_date": "2026-11-15",
+      "summary": "はじめに アイドル認証アプリは無料で使えるWindowsのアプリです。使い方次第で、多要素認証や２段階認証など、いろいろ使えます。フィッシング耐性のある多要素認証として注目されていますが、フィッシング耐性はアドレスバーに表示されるドメイン名を入力することで得られます。ただ...",
+      "keywords": []
+    },
+    {
+      "id": "https://qiita.com/Kerdy/items/0860ceff432dc6ca857e",
+      "title": "11/15、今日のセキュリティニュース｜北朝鮮ハッカー、偽Teams・Zoom会議で顔動画を盗む　被害640億円超",
+      "url": "https://qiita.com/Kerdy/items/0860ceff432dc6ca857e",
+      "source": "Qiita AC (セキュリティニュース)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-11-15T13:37:21+09:00",
+      "published_date": "2026-11-15",
+      "summary": "この記事は、note掲載記事の転載です。 おはようございます、かーでぃです。 本記事は、様々なネットニュースサイトからセキュリティ記事を集めて提供している”セキュリティ関連ニュースRSS”から、気になったニュースをピックアップして紹介しています。 情シスさんやサイバー...",
+      "keywords": [
+        "AMS",
+        "セキュリティ"
+      ]
+    },
+    {
+      "id": "https://qiita.com/Kerdy/items/21d8fe24bf1b32d2d7b0",
+      "title": "11/14、今日のセキュリティニュース｜Microsoft 365障害、Outlookだけではない　DefenderやPurviewまで巻き込む広範囲の影響｜「Git」に複数の脆弱性 - アップデート",
+      "url": "https://qiita.com/Kerdy/items/21d8fe24bf1b32d2d7b0",
+      "source": "Qiita AC (セキュリティニュース)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-11-14T11:53:35+09:00",
+      "published_date": "2026-11-14",
+      "summary": "この記事は、note掲載記事の転載です。 おはようございます、かーでぃです。 本記事は、様々なネットニュースサイトからセキュリティ記事を集めて提供している”セキュリティ関連ニュースRSS”から、気になったニュースをピックアップして紹介しています。 情シスさんやサイバー...",
+      "keywords": [
+        "ROS",
+        "セキュリティ",
+        "脆弱性"
+      ]
+    },
+    {
+      "id": "https://qiita.com/Kerdy/items/d165ec566f088d4e3169",
+      "title": "11/13、今日のセキュリティニュース｜ChatGPT Plusの決済失敗を装うフィッシングメール、カード情報の窃取狙う｜冷凍・冷蔵設備へのサイバー攻撃、仏スーパー約700店舗に被害　日本政府が注意喚",
+      "url": "https://qiita.com/Kerdy/items/d165ec566f088d4e3169",
+      "source": "Qiita AC (セキュリティニュース)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-11-13T08:53:31+09:00",
+      "published_date": "2026-11-13",
+      "summary": "この記事は、note掲載記事の転載です。 おはようございます、かーでぃです（13日の金曜日！）。 本記事は、様々なネットニュースサイトからセキュリティ記事を集めて提供している”セキュリティ関連ニュースRSS”から、気になったニュースをピックアップして紹介しています。 ...",
+      "keywords": [
+        "セキュリティ"
+      ]
+    },
+    {
+      "id": "https://blog.bambulab.com/just-make-things-makerworlds-first-official-merch-collection-goes-live-on-crowdfunding/",
+      "title": "Just Make Things: MakerWorld’s first official merch collection goes live on crowdfunding",
+      "url": "https://blog.bambulab.com/just-make-things-makerworlds-first-official-merch-collection-goes-live-on-crowdfunding/",
+      "source": "Bambu Lab 公式ブログ",
+      "category": "Bambu Lab / 3Dプリンタ",
+      "published_at": "2026-11-12T17:27:17+09:00",
+      "published_date": "2026-11-12",
+      "summary": "MakerWorld turns community spirit into wearable merch, celebrating creators with its first hoodie and T-shirt collection",
+      "keywords": [
+        "MakerWorld",
+        "News"
+      ]
+    },
+    {
+      "id": "https://qiita.com/Kerdy/items/cae364d88f18db2f1448",
+      "title": "11/12、今日のセキュリティニュース｜ネット印刷サービス「ラクスル」で侵害 - 個人情報や印刷データが流出か｜ソラコム、フィジカルAIシステム向けに、通信・セキュリティ・運用を支援する「SORACO",
+      "url": "https://qiita.com/Kerdy/items/cae364d88f18db2f1448",
+      "source": "Qiita AC (セキュリティニュース)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-11-12T08:54:54+09:00",
+      "published_date": "2026-11-12",
+      "summary": "この記事は、note掲載記事の転載です。 おはようございます、かーでぃです（ポッキーの日！！）。 本記事は、様々なネットニュースサイトからセキュリティ記事を集めて提供している”セキュリティ関連ニュースRSS”から、気になったニュースをピックアップして紹介しています。 ...",
+      "keywords": [
+        "セキュリティ",
+        "AI"
+      ]
+    },
+    {
+      "id": "https://blog.bambulab.com/bambu-lab-to-present-the-bambu-circle-programme-and-showcase-h3c-and-r1-at-formnext-2026/",
+      "title": "Bambu Lab to present the Bambu Circle programme and showcase H3C and R1 at Formnext 2026",
+      "url": "https://blog.bambulab.com/bambu-lab-to-present-the-bambu-circle-programme-and-showcase-h3c-and-r1-at-formnext-2026/",
+      "source": "Bambu Lab 公式ブログ",
+      "category": "Bambu Lab / 3Dプリンタ",
+      "published_at": "2026-11-11T16:08:40+09:00",
+      "published_date": "2026-11-11",
+      "summary": "November 17-20, Hall 12.1, Booth G01 - we will present Bambu Circle every day and open the waiting list for prospective partners",
+      "keywords": [
+        "Bambu Lab",
+        "Bambu",
+        "ROS",
+        "AI",
+        "News"
+      ]
+    },
+    {
+      "id": "https://blog.bambulab.com/from-cars-to-robotic-arms-inspiring-young-engineers-through-hands-on-stem/",
+      "title": "From Cars to Robotic Arms: Inspiring Young Engineers Through Hands-On STEM",
+      "url": "https://blog.bambulab.com/from-cars-to-robotic-arms-inspiring-young-engineers-through-hands-on-stem/",
+      "source": "Bambu Lab 公式ブログ",
+      "category": "Bambu Lab / 3Dプリンタ",
+      "published_at": "2026-11-10T22:41:35+09:00",
+      "published_date": "2026-11-10",
+      "summary": "Growing up, I discovered my love for engineering through countless hands-on workshops and summer camps. Now, as a Bambu Lab School Ambassado…",
+      "keywords": [
+        "Bambu Lab",
+        "Bambu",
+        "Education",
+        "User Stories"
+      ]
+    },
+    {
+      "id": "https://qiita.com/jri_narita/items/11a8ec21d9fca5b9e55f",
+      "title": "このご時世なので、OracleDB のセキュリティ機能をおさらいする: SQL Firewall #2",
+      "url": "https://qiita.com/jri_narita/items/11a8ec21d9fca5b9e55f",
+      "source": "Qiita AC (セキュリティ)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-11-10T14:52:35+09:00",
+      "published_date": "2026-11-10",
+      "summary": "SQL Firewall の性能影響有無を簡易ですが確認してみました。 Swingbench の実行中に SQLキャプチャ開始→許可リスト有効化→SQL Firewall 無効化を行ったところ、TPM のグラフは下記の通りとなりました。 どのタイミング、期間においてもほとん...",
+      "keywords": [
+        "セキュリティ"
+      ]
+    },
+    {
+      "id": "https://blog.bambulab.com/the-impossible-slice-how-bambu-lab-h3c-made-mixed-nozzles-work-on-different-layer-heights/",
+      "title": "The \"Impossible\" Slice: how Bambu Lab H3C made mixed nozzles work on different layer heights",
+      "url": "https://blog.bambulab.com/the-impossible-slice-how-bambu-lab-h3c-made-mixed-nozzles-work-on-different-layer-heights/",
+      "source": "Bambu Lab 公式ブログ",
+      "category": "Bambu Lab / 3Dプリンタ",
+      "published_at": "2026-11-09T19:48:22+09:00",
+      "published_date": "2026-11-09",
+      "summary": "Thick and thin in one go. The first commercially available 3D printer to give every region of your print its own vertical resolution",
+      "keywords": [
+        "Bambu Lab",
+        "Bambu",
+        "AI",
+        "Guides"
+      ]
+    },
+    {
+      "id": "https://qiita.com/nori-channel/items/c669834fefe4febd656c",
+      "title": "Python3でなんか面白いプログラムを書いてみた",
+      "url": "https://qiita.com/nori-channel/items/c669834fefe4febd656c",
+      "source": "Qiita AC (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-11-08T16:21:10+09:00",
+      "published_date": "2026-11-08",
+      "summary": "概要 Python3でなんか面白いプログラムを書いてみました。 実装 omo.py print(\"なんか面白いプログラムを実行開始\") while True: print(\"考え中...\") 実行結果 # python3 omo.py ... 考え中.....",
+      "keywords": [
+        "Python"
+      ]
+    },
+    {
+      "id": "https://qiita.com/tacho-hmm/items/075c6beeee93eca2e450",
+      "title": "Cyber-Tiel-Coder（セキュリティ特化・uncensored）は調査の方向は鋭いのに、CVEを自信満々に捏造した——通常版Qwen 35B・abliterated 9Bと並べて3テストで検証",
+      "url": "https://qiita.com/tacho-hmm/items/075c6beeee93eca2e450",
+      "source": "Qiita AC (セキュリティ)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-11-07T00:43:27+09:00",
+      "published_date": "2026-11-07",
+      "summary": "この記事の立場：本記事は、Cyber-Tiel-Coder 35B-A3Bのセキュリティ分析能力と、脆弱性情報に関する事実性を、実際の出力と一次情報の照合によって検証した記録です。 自分のPC上のDocker環境でローカルLLMを動かし、その回答を見比べました。 モデルの...",
+      "keywords": [
+        "Docker",
+        "セキュリティ",
+        "脆弱性",
+        "LLM"
+      ]
+    },
+    {
+      "id": "https://blog.bambulab.com/first-time-together-makerworld-makers-from-across-the-u-s-meet-in-san-jose/",
+      "title": "First Time Together: MakerWorld Makers from Across the U.S. Meet in San Jose",
+      "url": "https://blog.bambulab.com/first-time-together-makerworld-makers-from-across-the-u-s-meet-in-san-jose/",
+      "source": "Bambu Lab 公式ブログ",
+      "category": "Bambu Lab / 3Dプリンタ",
+      "published_at": "2026-11-06T18:32:45+09:00",
+      "published_date": "2026-11-06",
+      "summary": "MakerWorld presented its first ever Creator Awards to reward the best American Makers on the platform",
+      "keywords": [
+        "PLA",
+        "ROS",
+        "MakerWorld"
+      ]
+    },
+    {
+      "id": "https://blog.bambulab.com/tool-changer-game-changer-bambu-lab-presents-h3c-the-defining-new-generation-of-3d-printers/",
+      "title": "Tool changer. Game changer. Bambu Lab presents H3C - the defining new generation of 3D printers",
+      "url": "https://blog.bambulab.com/tool-changer-game-changer-bambu-lab-presents-h3c-the-defining-new-generation-of-3d-printers/",
+      "source": "Bambu Lab 公式ブログ",
+      "category": "Bambu Lab / 3Dプリンタ",
+      "published_at": "2026-11-03T23:01:39+09:00",
+      "published_date": "2026-11-03",
+      "summary": "Nine materials in one machine, and the start of a new era in FFF 3D printing",
+      "keywords": [
+        "Bambu Lab",
+        "Bambu",
+        "News",
+        "Press Release"
+      ]
+    },
+    {
+      "id": "https://blog.bambulab.com/swaptek-system-how-does-it-work/",
+      "title": "SWAPTEK SYSTEM - how does it work",
+      "url": "https://blog.bambulab.com/swaptek-system-how-does-it-work/",
+      "source": "Bambu Lab 公式ブログ",
+      "category": "Bambu Lab / 3Dプリンタ",
+      "published_at": "2026-11-03T23:01:31+09:00",
+      "published_date": "2026-11-03",
+      "summary": "The Swaptek system is the heart of the H3C printer and Bambu Lab’s answer to one of the most difficult challenges in FFF technology: multi-m…",
+      "keywords": [
+        "Bambu Lab",
+        "Bambu",
+        "News",
+        "Press Release",
+        "Guides"
+      ]
+    },
+    {
+      "id": "https://qiita.com/naunari/items/125a50cb833aceceb87c",
+      "title": "会社携帯が支給されない会社でMFAをどう導入するか考えてみた",
+      "url": "https://qiita.com/naunari/items/125a50cb833aceceb87c",
+      "source": "Qiita AC (セキュリティ)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-11-03T11:50:56+09:00",
+      "published_date": "2026-11-03",
+      "summary": "はじめに 転職して驚いたことの一つが、 「会社携帯が支給されていない」 ことでした。 パスワードの流失やフィッシング詐欺などによって、MFAによるセキュリティ強化は当たり前の時代に、社員に会社携帯を支給し、それを使用してのMFAの実施というのは、ある種IT...",
+      "keywords": [
+        "セキュリティ"
+      ]
+    },
+    {
+      "id": "https://qiita.com/nak435/items/23cd2b9d5a5a5ec93c2e",
+      "title": "ダイソーのデジタル時計をNTP同期時計に改造する（後編）",
+      "url": "https://qiita.com/nak435/items/23cd2b9d5a5a5ec93c2e",
+      "source": "Qiita AC (電子工作)",
+      "category": "電子工作・ロボット",
+      "published_at": "2026-11-02T14:48:42+09:00",
+      "published_date": "2026-11-02",
+      "summary": "前編ではAIに頼って、この時計の秒が00リセットするタイミングを調べ、秒合わせ手順と、初期設定時の 年月日・時分を合わせる手順を確立してもらいました。 後編では、基板作成と NTP同期させるプログラミングです。 回路図 最終的な回路図を以下に示します。 ESP32...",
+      "keywords": [
+        "ESP32",
+        "AI"
+      ]
+    }
+  ]
+}
