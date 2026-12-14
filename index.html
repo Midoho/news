@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Tech & 3D Printing Radar</title>
+  <style>
+    :root {
+      --bg: #f6f8fa;
+      --surface: #ffffff;
+      --surface-alt: #f0f3f6;
+      --text: #1f2328;
+      --muted: #59636e;
+      --border: #d0d7de;
+      --accent: #0969da;
+      --accent-soft: #ddf4ff;
+      --star: #d4a72c;
+      --c-bambu: #1a7f37;
+      --c-hw: #bf8700;
+      --c-py: #0969da;
+      --c-sec: #8250df;
+      --radius: 12px;
+    }
+    [data-theme="dark"] {
+      --bg: #0d1117;
+      --surface: #161b22;
+      --surface-alt: #21262d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --border: #30363d;
+      --accent: #58a6ff;
+      --accent-soft: #1f334a;
+      --c-bambu: #3fb950;
+      --c-hw: #d29922;
+      --c-py: #58a6ff;
+      --c-sec: #a371f7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", "Noto Sans JP", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 20px 16px 60px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.45rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .meta {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+    .btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      padding: 7px 12px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: 0.15s;
+    }
+    .btn:hover { border-color: var(--accent); color: var(--accent); }
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    .btn-primary:hover { opacity: 0.9; color: #fff; }
+
+    /* 上部可視化パネル */
+    .viz-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+    }
+    .panel h2 {
+      margin: 0 0 12px;
+      font-size: 0.95rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .bar-row {
+      display: grid;
+      grid-template-columns: 155px 1fr 34px;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+      cursor: pointer;
+      padding: 3px 6px;
+      border-radius: 6px;
+    }
+    .bar-row:hover { background: var(--surface-alt); }
+    .bar-row.active { background: var(--accent-soft); font-weight: 600; }
+    .bar-label { font-size: 0.84rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .bar-track {
+      height: 10px;
+      background: var(--surface-alt);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .bar-fill { height: 100%; border-radius: 999px; transition: width 0.3s ease; }
+    .bar-count { font-size: 0.82rem; color: var(--muted); text-align: right; }
+
+    .keyword-cloud {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+    .chip {
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 0.8rem;
+      cursor: pointer;
+    }
+    .chip:hover, .chip.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    /* コントロールバー */
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+    .search-input {
+      flex: 1 1 240px;
+      padding: 9px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.9rem;
+    }
+    .tab-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .tab {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      padding: 7px 12px;
+      border-radius: 999px;
+      font-size: 0.83rem;
+      cursor: pointer;
+    }
+    .tab.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .toggle-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.85rem;
+      color: var(--muted);
+      cursor: pointer;
+      user-select: none;
+    }
+
+    /* 記事カード */
+    .status-bar {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 12px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 14px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      transition: transform 0.12s, border-color 0.15s;
+    }
+    .card:hover { border-color: var(--accent); }
+    .card.is-read { opacity: 0.62; }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+    }
+    .badge {
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-weight: 600;
+      color: #fff;
+      font-size: 0.73rem;
+    }
+    .date { color: var(--muted); }
+    .card-title {
+      margin: 0;
+      font-size: 1rem;
+      line-height: 1.4;
+    }
+    .card-title a {
+      color: var(--text);
+      text-decoration: none;
+    }
+    .card-title a:hover { color: var(--accent); text-decoration: underline; }
+    .card-summary {
+      margin: 0;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .card-source {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+    .card-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+    .mini-tag {
+      font-size: 0.72rem;
+      background: var(--surface-alt);
+      color: var(--muted);
+      padding: 2px 7px;
+      border-radius: 6px;
+    }
+    .card-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+    }
+    .action-left { display: flex; gap: 6px; }
+    .icon-btn {
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--muted);
+      border-radius: 7px;
+      padding: 5px 9px;
+      font-size: 0.8rem;
+      cursor: pointer;
+    }
+    .icon-btn.starred { color: var(--star); border-color: var(--star); font-weight: 600; }
+    .icon-btn.read-on { color: var(--accent); border-color: var(--accent); }
+
+    /* クイックリンク集 */
+    .quick-links {
+      margin-top: 32px;
+    }
+    .link-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .empty-box {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 36px 16px;
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>Tech &amp; 3D Printing Radar</h1>
+        <div class="meta" id="updated-meta">データを読み込み中...</div>
+      </div>
+      <div style="display:flex; gap:8px;">
+        <button class="btn" id="reset-filters-btn">絞り込み解除</button>
+        <button class="btn" id="theme-toggle">ダークモード</button>
+      </div>
+    </header>
+
+    <section class="viz-grid">
+      <div class="panel">
+        <h2>カテゴリ別件数（クリックで絞り込み）</h2>
+        <div id="category-bars"></div>
+      </div>
+      <div class="panel">
+        <h2>直近の注目キーワード</h2>
+        <div class="keyword-cloud" id="keyword-cloud"></div>
+      </div>
+    </section>
+
+    <section class="controls">
+      <input
+        type="search"
+        id="search-input"
+        class="search-input"
+        placeholder="タイトル・要約・情報源で検索..."
+      />
+      <div class="tab-group" id="view-tabs">
+        <button class="tab active" data-view="all">すべて</button>
+        <button class="tab" data-view="starred">★ あとで読む</button>
+      </div>
+      <label class="toggle-label">
+        <input type="checkbox" id="unread-only" />
+        未読のみ表示
+      </label>
+    </section>
+
+    <div class="status-bar">
+      <span id="result-count">0件</span>
+      <span id="active-filter-label"></span>
+    </div>
+
+    <main class="cards" id="cards"></main>
+
+    <section class="panel quick-links">
+      <h2>巡回用クイックリンク集</h2>
+      <div class="link-grid">
+        <a class="btn" href="https://qiita.com/advent-calendar/2026" target="_blank" rel="noopener noreferrer">Qiita AC 2026 ↗</a>
+        <a class="btn" href="https://qiita.com/advent-calendar/2026/categories/iot" target="_blank" rel="noopener noreferrer">Qiita IoT・ロボット ↗</a>
+        <a class="btn" href="https://adventar.org/" target="_blank" rel="noopener noreferrer">Adventar ↗</a>
+        <a class="btn" href="https://zenn.dev/" target="_blank" rel="noopener noreferrer">Zenn ↗</a>
+        <a class="btn" href="https://blog.bambulab.com/" target="_blank" rel="noopener noreferrer">Bambu Lab Blog ↗</a>
+        <a class="btn" href="https://www.reddit.com/r/BambuLab/" target="_blank" rel="noopener noreferrer">r/BambuLab ↗</a>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    const STORAGE_READ = "tech_radar_read_v1";
+    const STORAGE_STAR = "tech_radar_star_v1";
+    const STORAGE_THEME = "tech_radar_theme_v1";
+
+    const CATEGORY_COLORS = {
+      "Bambu Lab / 3Dプリンタ": "var(--c-bambu)",
+      "電子工作・ロボット": "var(--c-hw)",
+      "Python・開発": "var(--c-py)",
+      "セキュリティ・OSS": "var(--c-sec)",
+    };
+
+    const state = {
+      articles: [],
+      category: null,
+      keyword: null,
+      query: "",
+      view: "all",
+      unreadOnly: false,
+      readSet: new Set(JSON.parse(localStorage.getItem(STORAGE_READ) || "[]")),
+      starSet: new Set(JSON.parse(localStorage.getItem(STORAGE_STAR) || "[]")),
+    };
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function safeUrl(url) {
+      try {
+        const u = new URL(url);
+        return (u.protocol === "http:" || u.protocol === "https:") ? u.href : "#";
+      } catch {
+        return "#";
+      }
+    }
+
+    function saveSets() {
+      localStorage.setItem(STORAGE_READ, JSON.stringify([...state.readSet]));
+      localStorage.setItem(STORAGE_STAR, JSON.stringify([...state.starSet]));
+    }
+
+    function renderBars() {
+      const counts = {};
+      for (const a of state.articles) {
+        counts[a.category] = (counts[a.category] || 0) + 1;
+      }
+      const entries = Object.entries(counts).sort((a, b) => b[1] - a[1]);
+      const max = Math.max(1, ...entries.map((e) => e[1]));
+
+      const container = document.getElementById("category-bars");
+      container.innerHTML = entries.map(([cat, count]) => {
+        const pct = Math.round((count / max) * 100);
+        const color = CATEGORY_COLORS[cat] || "var(--accent)";
+        const active = state.category === cat ? "active" : "";
+        return `
+          <div class="bar-row ${active}" data-cat="${escapeHtml(cat)}">
+            <div class="bar-label" title="${escapeHtml(cat)}">${escapeHtml(cat)}</div>
+            <div class="bar-track">
+              <div class="bar-fill" style="width:${pct}%; background:${color};"></div>
+            </div>
+            <div class="bar-count">${count}</div>
+          </div>
+        `;
+      }).join("");
+
+      container.querySelectorAll(".bar-row").forEach((row) => {
+        row.addEventListener("click", () => {
+          const cat = row.dataset.cat;
+          state.category = state.category === cat ? null : cat;
+          renderAll();
+        });
+      });
+    }
+
+    function renderKeywords() {
+      const freq = {};
+      for (const a of state.articles) {
+        for (const kw of (a.keywords || [])) {
+          freq[kw] = (freq[kw] || 0) + 1;
+        }
+      }
+      const top = Object.entries(freq).sort((a, b) => b[1] - a[1]).slice(0, 16);
+      const container = document.getElementById("keyword-cloud");
+
+      container.innerHTML = top.map(([kw, count]) => {
+        const active = state.keyword === kw ? "active" : "";
+        return `<button class="chip ${active}" data-kw="${escapeHtml(kw)}"># ${escapeHtml(kw)} (${count})</button>`;
+      }).join("");
+
+      container.querySelectorAll(".chip").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const kw = btn.dataset.kw;
+          state.keyword = state.keyword === kw ? null : kw;
+          renderAll();
+        });
+      });
+    }
+
+    function getFiltered() {
+      const q = state.query.trim().toLowerCase();
+      return state.articles.filter((a) => {
+        if (state.view === "starred" && !state.starSet.has(a.id)) return false;
+        if (state.unreadOnly && state.readSet.has(a.id)) return false;
+        if (state.category && a.category !== state.category) return false;
+        if (state.keyword && !(a.keywords || []).includes(state.keyword)) return false;
+        if (q) {
+          const hay = `${a.title} ${a.summary} ${a.source} ${(a.keywords || []).join(" ")}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+    }
+
+    function renderCards() {
+      const filtered = getFiltered();
+      document.getElementById("result-count").textContent =
+        `${filtered.length}件表示（全${state.articles.length}件中）`;
+
+      const filters = [];
+      if (state.category) filters.push(`カテゴリ: ${state.category}`);
+      if (state.keyword) filters.push(`キーワード: #${state.keyword}`);
+      if (state.view === "starred") filters.push("★あとで読む");
+      if (state.unreadOnly) filters.push("未読のみ");
+      document.getElementById("active-filter-label").textContent = filters.join(" / ");
+
+      const container = document.getElementById("cards");
+      if (filtered.length === 0) {
+        container.innerHTML = `<div class="empty-box">条件に一致する記事がありません。</div>`;
+        return;
+      }
+
+      container.innerHTML = filtered.map((a) => {
+        const isRead = state.readSet.has(a.id);
+        const isStar = state.starSet.has(a.id);
+        const color = CATEGORY_COLORS[a.category] || "var(--accent)";
+        const href = safeUrl(a.url);
+        const tags = (a.keywords || []).map((k) => `<span class="mini-tag">#${escapeHtml(k)}</span>`).join("");
+
+        return `
+          <article class="card ${isRead ? "is-read" : ""}" data-id="${escapeHtml(a.id)}">
+            <div>
+              <div class="card-top">
+                <span class="badge" style="background:${color};">${escapeHtml(a.category)}</span>
+                <span class="date">${escapeHtml(a.published_date)}</span>
+              </div>
+              <h3 class="card-title" style="margin-top:8px;">
+                <a href="${href}" target="_blank" rel="noopener noreferrer" class="open-link">${escapeHtml(a.title)}</a>
+              </h3>
+              <div class="card-source" style="margin-top:4px;">${escapeHtml(a.source)}</div>
+              ${a.summary ? `<p class="card-summary" style="margin-top:8px;">${escapeHtml(a.summary)}</p>` : ""}
+              ${tags ? `<div class="card-tags" style="margin-top:8px;">${tags}</div>` : ""}
+            </div>
+            <div class="card-actions">
+              <div class="action-left">
+                <button class="icon-btn ${isRead ? "read-on" : ""}" data-action="read">
+                  ${isRead ? "✓ 既読" : "未読"}
+                </button>
+                <button class="icon-btn ${isStar ? "starred" : ""}" data-action="star">
+                  ${isStar ? "★ 保存済" : "☆"}
+                </button>
+              </div>
+              <a class="btn btn-primary open-link" href="${href}" target="_blank" rel="noopener noreferrer">記事を開く ↗</a>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      container.querySelectorAll(".card").forEach((card) => {
+        const id = card.dataset.id;
+
+        card.querySelector('[data-action="read"]').addEventListener("click", () => {
+          if (state.readSet.has(id)) state.readSet.delete(id);
+          else state.readSet.add(id);
+          saveSets();
+          renderCards();
+        });
+
+        card.querySelector('[data-action="star"]').addEventListener("click", () => {
+          if (state.starSet.has(id)) state.starSet.delete(id);
+          else state.starSet.add(id);
+          saveSets();
+          renderCards();
+        });
+
+        // 記事リンクを開いたら自動で既読にする
+        card.querySelectorAll(".open-link").forEach((a) => {
+          a.addEventListener("click", () => {
+            state.readSet.add(id);
+            saveSets();
+            renderCards();
+          });
+        });
+      });
+    }
+
+    function renderAll() {
+      renderBars();
+      renderKeywords();
+      renderCards();
+    }
+
+    function initTheme() {
+      const saved = localStorage.getItem(STORAGE_THEME) || "light";
+      document.documentElement.dataset.theme = saved;
+      const btn = document.getElementById("theme-toggle");
+      btn.textContent = saved === "dark" ? "ライトモード" : "ダークモード";
+      btn.addEventListener("click", () => {
+        const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+        document.documentElement.dataset.theme = next;
+        localStorage.setItem(STORAGE_THEME, next);
+        btn.textContent = next === "dark" ? "ライトモード" : "ダークモード";
+      });
+    }
+
+    async function loadData() {
+      const metaEl = document.getElementById("updated-meta");
+      try {
+        // キャッシュを避けて最新JSONを取得
+        const res = await fetch(`./data/articles.json?t=${Date.now()}`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        state.articles = data.articles || [];
+        metaEl.textContent = `最終更新: ${data.updated_at || "不明"} / 収集記事数: ${state.articles.length}件`;
+        renderAll();
+      } catch (err) {
+        metaEl.textContent = "data/articles.json がまだ生成されていません。";
+        document.getElementById("cards").innerHTML = `
+          <div class="empty-box">
+            <strong>まだ記事データがありません</strong><br><br>
+            GitHubリポジトリの「Actions」タブから <code>Update Tech News Feed</code> を手動実行（Run workflow）するか、<br>
+            ローカルで <code>python scripts/fetch_news.py</code> を実行してから再読み込みしてください。
+          </div>
+        `;
+      }
+    }
+
+    // イベント初期化
+    document.getElementById("search-input").addEventListener("input", (e) => {
+      state.query = e.target.value;
+      renderCards();
+    });
+    document.getElementById("unread-only").addEventListener("change", (e) => {
+      state.unreadOnly = e.target.checked;
+      renderCards();
+    });
+    document.querySelectorAll("#view-tabs .tab").forEach((tab) => {
+      tab.addEventListener("click", () => {
+        document.querySelectorAll("#view-tabs .tab").forEach((t) => t.classList.remove("active"));
+        tab.classList.add("active");
+        state.view = tab.dataset.view;
+        renderCards();
+      });
+    });
+    document.getElementById("reset-filters-btn").addEventListener("click", () => {
+      state.category = null;
+      state.keyword = null;
+      state.query = "";
+      state.view = "all";
+      state.unreadOnly = false;
+      document.getElementById("search-input").value = "";
+      document.getElementById("unread-only").checked = false;
+      document.querySelectorAll("#view-tabs .tab").forEach((t) =>
+        t.classList.toggle("active", t.dataset.view === "all")
+      );
+      renderAll();
+    });
+
+    initTheme();
+    loadData();
+  </script>
+</body>
+</html>
