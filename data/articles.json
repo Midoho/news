@@ -1,10 +1,505 @@
 {
-  "updated_at": "2026-12-25 10:38 JST",
-  "total_count": 140,
+  "updated_at": "2026-12-26 10:31 JST",
+  "total_count": 139,
   "errors": [
     "Reddit (r/BambuLab): 404 Client Error: Not Found for url: https://www.reddit.com/r/BambuLab/hot/.rss?limit=15"
   ],
   "articles": [
+    {
+      "id": "https://qiita.com/tkurume/items/2b8a435b59bb52f5391c",
+      "title": "M5Stack Core2 をクリスマスの時計に — ツリーの画面と 144 灯の LED テープを、1 行の命令で光らせる",
+      "url": "https://qiita.com/tkurume/items/2b8a435b59bb52f5391c",
+      "source": "Qiita (#電子工作)",
+      "category": "電子工作・ロボット",
+      "published_at": "2026-12-26T10:11:28+09:00",
+      "published_date": "2026-12-26",
+      "summary": "机の上の時計が、夕方 6 時になるとクリスマスツリーに変わります。つないだ LED テープは、赤と緑がゆっくり入れ替わり、その上を白い光がきらめきます。 本体は M5Stack Core2 です。猫・犬・ロボの 3 台を作りました。去年 M5Stack Basic で作っ...",
+      "keywords": []
+    },
+    {
+      "id": "https://qiita.com/sud/items/df9f85e276c535ce3cd5",
+      "title": "Claude Code で電子機器を作る（6）部品の選定と調達：在庫が消える、NRND を見落とす",
+      "url": "https://qiita.com/sud/items/df9f85e276c535ce3cd5",
+      "source": "Qiita (#電子工作)",
+      "category": "電子工作・ロボット",
+      "published_at": "2026-12-26T10:00:51+09:00",
+      "published_date": "2026-12-26",
+      "summary": "この連載では、AI のコーディングエージェント Claude Code を使って電子機器を 1 台設計している記録を書いています。全体像は第 1 回にあります。 この記事は、会社のサイトにも掲載しています。 部品は、設計している間にも消える 電子機器の開発では、回...",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/orectic/articles/mac-ai-work-outside-network",
+      "title": "AI に仕事を任せている Mac を外へ持ち出す前に考えたこと",
+      "url": "https://zenn.dev/orectic/articles/mac-ai-work-outside-network",
+      "source": "Zenn (Security)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-26T09:09:07+09:00",
+      "published_date": "2026-12-26",
+      "summary": "AI に作業を任せるようになると、Mac は「自分が触る道具」から「自分がいない間も手を動かす道具」になります。すると、外へ持ち出すときの心配ごとが少し変わります。 カフェに行く前に私が考えたことを、順番に書きます。回線の速さより先に、決めることがありました。 MacBook は…",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/ma5a0s/articles/89ff23a4453657",
+      "title": "Ubuntuのauthログだけをrsyslogで外部のsyslogサーバーに転送する",
+      "url": "https://zenn.dev/ma5a0s/articles/89ff23a4453657",
+      "source": "Zenn (Security)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-26T08:56:42+09:00",
+      "published_date": "2026-12-26",
+      "summary": "SSHログインやsudoの履歴が残る/var/log/auth.logは、サーバーに侵入されると改ざんや削除の対象になります。外部のsyslogサーバーにも送っておけば、元のサーバーのログが消されても、転送済みの分は調査に使えます。 この記事では、Ubuntuのrsyslogで認…",
+      "keywords": []
+    },
+    {
+      "id": "https://zenn.dev/108system/articles/news-2026-12-26",
+      "title": "今週のセキュリティニュース（2026/12/19〜12/25）Acronis・Barracuda・SonicWall・Vite",
+      "url": "https://zenn.dev/108system/articles/news-2026-12-26",
+      "source": "Zenn (Security)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-26T08:10:49+09:00",
+      "published_date": "2026-12-26",
+      "summary": "今週は、CISA の KEV（悪用が確認された脆弱性のカタログ）に載ったバックアップ製品、メールゲートウェイ、開発ツールの話と、JPCERT/CC の週報で触れられた VPN 機器（SonicWall SMA 1000）の話を取り上げます。いずれも「自社や委託先で使っているか」の…",
+      "keywords": [
+        "セキュリティ",
+        "脆弱性"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/agenttenken/articles/f8d28211e53425",
+      "title": "Agent Skillを入れる前に見てほしい、SKILL.mdの怖い書き方4パターン",
+      "url": "https://zenn.dev/agenttenken/articles/f8d28211e53425",
+      "source": "Zenn (Security)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-26T04:37:55+09:00",
+      "published_date": "2026-12-26",
+      "summary": "前回はMCPサーバーの設定JSONの話を書きました。今回はその隣にある SKILL.md（Agent Skill） の話です。 SKILL.mdはMarkdownで書かれた「指示書」です。実行ファイルではないので、設定JSONより気軽にコピペされがちですが、エージェントはこの本文…",
+      "keywords": []
+    },
+    {
+      "id": "https://zenn.dev/infra_ojisan/articles/pqc-infra-2026",
+      "title": "一口に「PQC移行」と言うけれど、インフラエンジニアの皆さん、年末年始にちょっと調べてみませんか？",
+      "url": "https://zenn.dev/infra_ojisan/articles/pqc-infra-2026",
+      "source": "Zenn (Security)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-26T03:19:55+09:00",
+      "published_date": "2026-12-26",
+      "summary": "先週あたりから会社で「これ、結構大きなムーブメントになるので今のうちに調べておいた方がいいですよ」なんて話をしていました。 で、12月25日、高市首相がサイバーセキュリティ戦略本部で、政府機関等の優先度の高い情報システムについて2031年までにPQCへの移行を進めるよう指示されま…",
+      "keywords": [
+        "セキュリティ"
+      ]
+    },
+    {
+      "id": "https://qiita.com/himajisan/items/254bf0a565c16e92c7f1",
+      "title": "AIに自分の失敗学を作らせたら、10件とも実験の前に防げた失敗だった",
+      "url": "https://qiita.com/himajisan/items/254bf0a565c16e92c7f1",
+      "source": "Qiita (#3Dプリンタ)",
+      "category": "Bambu Lab / 3Dプリンタ",
+      "published_at": "2026-12-26T02:49:24+09:00",
+      "published_date": "2026-12-26",
+      "summary": "「おまえは失敗ばっかりするから、失敗学をつくれ」。AI（Claude）にそう言って、自分の失敗を並べさせた。 10件が出てきた。調べると、どれも実験をしなくても防げた失敗だった。 正しく答えるための材料は、手元のデータや記録の中にあった。それでも10件のうち7件は、人が現物...",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/bestaitools/articles/1bbc4f3101e5c2",
+      "title": "top_pで消える単語はtemperatureで変わるのか、適用順ごとにPythonで計算してみた",
+      "url": "https://zenn.dev/bestaitools/articles/1bbc4f3101e5c2",
+      "source": "Zenn (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-26T02:48:28+09:00",
+      "published_date": "2026-12-26",
+      "summary": "temperatureとtop_pは「どちらか片方だけ変える」のが定番の助言です。両方を触ると結果が読みにくくなるからですが、読みにくさの正体は適用順にあります。temperatureを先にかける実装では、top_p=0.9で残る単語がT=0.2で1個、T=1.5で5個と変わりま…",
+      "keywords": [
+        "Python"
+      ]
+    },
+    {
+      "id": "https://qiita.com/k-akiyama/items/c0d24b0a98af6c4bf09a",
+      "title": "ちゅらデータのオフィスにある「青く光る怪しいボタン」を押すと何が起きるのか",
+      "url": "https://qiita.com/k-akiyama/items/c0d24b0a98af6c4bf09a",
+      "source": "Qiita (#電子工作)",
+      "category": "電子工作・ロボット",
+      "published_at": "2026-12-26T02:16:00+09:00",
+      "published_date": "2026-12-26",
+      "summary": "この記事は、「ちゅらデータ Advent Calendar 2026」シリーズ2・25日目の記事です。 ちゅらデータのオフィスに入ってすぐ、ヒンプンの前に、青く光る怪しいボタンが設置されています。 初めてオフィスを訪れた方からすると「押していいものだろうか」と少し迷う見た...",
+      "keywords": []
+    },
+    {
+      "id": "https://zenn.dev/rhirahira/articles/digital-agency-ai-dev-guide-02",
+      "title": "デジタル庁の「AI駆動開発実践ガイドブック」をじっくり読む 第2回 ― AIに渡せる情報は、日本の法律が物差し",
+      "url": "https://zenn.dev/rhirahira/articles/digital-agency-ai-dev-guide-02",
+      "source": "Zenn (Security)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-26T01:25:08+09:00",
+      "published_date": "2026-12-26",
+      "summary": "不具合を急いで直したいとき、設計書やデータを、そのまま AI に貼り付けていないでしょうか。 この記事では、デジタル庁の「AI駆動開発実践ガイドブック」(DS-930、2026年12月17日公開)から、AI に渡してよい情報の決め方を読みます。全6回で読む動画シリーズの、第2回を…",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/loki_sudo/articles/tryhackme-linux-fundamentals-part-2",
+      "title": "TryHackMe「Linux Fundamentals Part 2」学習ノート",
+      "url": "https://zenn.dev/loki_sudo/articles/tryhackme-linux-fundamentals-part-2",
+      "source": "Zenn (Security)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-26T01:10:56+09:00",
+      "published_date": "2026-12-26",
+      "summary": "TryHackMeの「Linux Fundamentals Part 2」というルームで学んだ内容を、Task単位でまとめたノートです。SSHでリモートのLinuxマシンに接続するところから、コマンドのフラグ・ファイル操作・パーミッション・主要ディレクトリまで、Linuxを実際に…",
+      "keywords": [
+        "Linux"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/loki_sudo/articles/tryhackme-john-the-ripper-basics",
+      "title": "TryHackMe「John the Ripper: The Basics」学習ノート",
+      "url": "https://zenn.dev/loki_sudo/articles/tryhackme-john-the-ripper-basics",
+      "source": "Zenn (Security)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-26T01:10:56+09:00",
+      "published_date": "2026-12-26",
+      "summary": "TryHackMe の「John the Ripper: The Basics」というルームで学んだ内容を、Task 単位でまとめたノートです。Cyber Security 101 の「Cryptography」モジュールにあり、暗号入門の 3 ルーム（Cryptography…",
+      "keywords": []
+    },
+    {
+      "id": "https://zenn.dev/vesper_mm/articles/ecbf74f14cf58b",
+      "title": "米国株の無期限先物を24時間取引するといくらかかるか。Pythonで約定コストを検算する",
+      "url": "https://zenn.dev/vesper_mm/articles/ecbf74f14cf58b",
+      "source": "Zenn (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-26T01:02:23+09:00",
+      "published_date": "2026-12-26",
+      "summary": "QFEXの米国株価指数先物で、同じ手数料区分に入るUS500とUS100を比べてみる。2026年12月25日時点で、Vesper経由の直近7日間の約定データを集計すると、売買代金100万ドルあたりの価格面のコストはUS500が約22ドル、US100が約49ドルだった。差額は27ド…",
+      "keywords": [
+        "Python"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/nkaki/articles/1af53e9c0fd38b",
+      "title": "意味で守る層は意味で破れる — OWASPの3文書と個人のエージェント環境の設計",
+      "url": "https://zenn.dev/nkaki/articles/1af53e9c0fd38b",
+      "source": "Zenn (Security)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-26T00:56:30+09:00",
+      "published_date": "2026-12-26",
+      "summary": "本記事は OWASP の公開ドキュメント（CC BY-SA 4.0）と、筆者が個人で運用している AI エージェント環境の設計メモをもとに書いています。OWASP 文書からの引用は最小限にとどめ、要約と自分の環境への適用が中心です。 OWASP の AI 系文書を3つ読むと、「意…",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/boluoji/articles/0a79c8ac76c71f",
+      "title": "Coding Agentの並列ツール呼び出しと差分規律：httpx実測で見えたDeepSeek・Kimi・GLM-5.4の設計差",
+      "url": "https://zenn.dev/boluoji/articles/0a79c8ac76c71f",
+      "source": "Zenn (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-26T00:52:19+09:00",
+      "published_date": "2026-12-26",
+      "summary": "自律型Coding Agentの実装では、モデルの単発コーディング能力以上に「ツール呼び出しの並列度」「1ターンあたりのレイテンシ」「編集時の差分規律」がパイプライン全体の完了時間と保守性を左右します。 encode/httpx（v0.29.0）に対して、ホワイトリスト制約下のロ…",
+      "keywords": []
+    },
+    {
+      "id": "https://zenn.dev/inlet_back/articles/f6b0004297afa6",
+      "title": "モバイルセキュリティの歩き方",
+      "url": "https://zenn.dev/inlet_back/articles/f6b0004297afa6",
+      "source": "Zenn (Security)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-26T00:09:33+09:00",
+      "published_date": "2026-12-26",
+      "summary": "2026年12月、三井住友銀行アプリの利用者の口座から、預金が勝手に送金される被害が報じられました。 三井住友・三菱UFJ・みずほは、iOS 18未満での利用を相次いで制限しています。 じゃあ、スマホってもう危ないのか？ 正直、ちゃんと更新していれば、かなり堅いです。ただし、堅い…",
+      "keywords": [
+        "セキュリティ"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/tetsurou/articles/mynaportal-unauthorized-access-202612",
+      "title": "【2026年12月】マイナポータル関連システムへの不正アクセス・個人情報漏えい可能性事案",
+      "url": "https://zenn.dev/tetsurou/articles/mynaportal-unauthorized-access-202612",
+      "source": "Zenn (Security)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-26T00:09:27+09:00",
+      "published_date": "2026-12-26",
+      "summary": "事案の概要: 2026年12月19日、デジタル庁が運用するマイナポータルから利用可能な「自治体への電子申請システム」および「法人設立等ワンストップサービス」において複数のエラーが検知され、調査の結果、外部からの不正アクセスが判明した[2]。デジタル庁は同日中に両システムを停止し、…",
+      "keywords": []
+    },
+    {
+      "id": "https://zenn.dev/sfujiwara/articles/objective-coef",
+      "title": "目的関数の重みと上手く付き合いたい",
+      "url": "https://zenn.dev/sfujiwara/articles/objective-coef",
+      "source": "Zenn (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-25T23:40:58+09:00",
+      "published_date": "2026-12-25",
+      "summary": "この記事は数理最適化アドベントカレンダー 2026 の 12/25 の記事です。 以下は親の顔より見た一般的な数理最適化問題です。 とりあえず適当に、工場の生産計画でなるべくコストを抑えて製品を作る最適化問題ということにしておきましょう。 は生産にかかるコストで、 は需要を満たす…",
+      "keywords": []
+    },
+    {
+      "id": "https://zenn.dev/satto_workspace/articles/efc1841b184850",
+      "title": "GPT-6.3 Astra をサンプラーにして、HipHop のビートを作る",
+      "url": "https://zenn.dev/satto_workspace/articles/efc1841b184850",
+      "source": "Zenn (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-25T23:38:17+09:00",
+      "published_date": "2026-12-25",
+      "summary": "satto 技術責任者の田口（@yuki_taguchi）です。satto アドベントカレンダー 2026 の最終日を担当します。 GPT-6.3 Astra がリリースされてから、僕のタイムラインには動画やゲームを作ったという投稿が連日流れてきます。一方で、音楽制作の話は探しに…",
+      "keywords": []
+    },
+    {
+      "id": "https://zenn.dev/zuck3r/articles/a7bae143a17d6d",
+      "title": "その日、日本企業は思い出した　サイバー攻撃がいつ来るか、防げるのか分からない恐怖を",
+      "url": "https://zenn.dev/zuck3r/articles/a7bae143a17d6d",
+      "source": "Zenn (Security)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-25T23:20:14+09:00",
+      "published_date": "2026-12-25",
+      "summary": "年末のポエム。セキュリティおじさんが、適当に書いています。 大した話はしません。事実の部分だけ「現在公開可能な情報」にまとめました。 壁の中は、平和だった。 ファイアウォールがあった。多要素認証があった。EDR もあった。 年に一度は訓練メールが届き、誰かがリンクを踏んで、少しだ…",
+      "keywords": [
+        "セキュリティ"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/kmiura55/articles/soracam-key-check",
+      "title": "ソラカメとSORACOM Fluxで家のドアを施錠しているか判定してみる",
+      "url": "https://zenn.dev/kmiura55/articles/soracam-key-check",
+      "source": "Zenn (IoT)",
+      "category": "電子工作・ロボット",
+      "published_at": "2026-12-25T23:17:45+09:00",
+      "published_date": "2026-12-25",
+      "summary": "この記事はSORACOM Advent Calendar 2026 24日目の記事です。 遅刻してしまい、すみません！ 最近、自宅に対して課題に感じることがあります。それはドアの施錠を忘れることです。 寝る前には大体施錠確認をしますが、たまにそれすら忘れることがありこのまま誰かに…",
+      "keywords": []
+    },
+    {
+      "id": "https://zenn.dev/migimi_notes/articles/da90c6c6bc923f",
+      "title": "インシデント対応 ― 事故が起きた「その後」の動き方",
+      "url": "https://zenn.dev/migimi_notes/articles/da90c6c6bc923f",
+      "source": "Zenn (Security)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-25T23:11:13+09:00",
+      "published_date": "2026-12-25",
+      "summary": "前回は、「見ていい人」だけに鍵を渡すアクセス制御の話でした。今回は、それでも事故が起きてしまったときの話、インシデント対応です。 ここまでの記事は「守る」話が中心でしたが、現実には防御が破られることもあります。その前提で「起きた後どう動くか」を決めておくのが、このテーマです。 イ…",
+      "keywords": []
+    },
+    {
+      "id": "https://zenn.dev/lonebula/articles/pageindex-toc-reasoning-rag",
+      "title": "ベクトルDBを使わないRAG。PageIndexの「目次をたどる」検索を触ってみた",
+      "url": "https://zenn.dev/lonebula/articles/pageindex-toc-reasoning-rag",
+      "source": "Zenn (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-25T22:13:12+09:00",
+      "published_date": "2026-12-25",
+      "summary": "※PR：この記事にはAmazonアフィリエイトリンクが含まれます。 長いPDFに質問したいとき、私たちはつい「とりあえずベクトルDBに入れて、似ている文章を引っ張ってくる」やり方を選びがちです。私もそうです。チャンクに切って、埋め込んで、似ているものを上位から渡す。手軽で、だいた…",
+      "keywords": []
+    },
+    {
+      "id": "https://zenn.dev/kickbase/articles/87afdea25d0ab9",
+      "title": "Houdini: 最近増えた、ちょっと便利なVEX関数",
+      "url": "https://zenn.dev/kickbase/articles/87afdea25d0ab9",
+      "source": "Zenn (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-25T22:11:38+09:00",
+      "published_date": "2026-12-25",
+      "summary": "いやー忙しいですね。12月25日に11日の枠を埋めるという、なかなか味わい深いスケジュールですが、せっかくなので短い記事でお茶を濁します。 本記事はHoudini Apprentice Advent Calendar 2026 11日の記事です。 Houdiniのアップデートとい…",
+      "keywords": []
+    },
+    {
+      "id": "https://zenn.dev/museaiinvite/articles/baf9987cf4eed2",
+      "title": "Muse AI 招待の48時間を Python で計算する。時差があるときのテスト",
+      "url": "https://zenn.dev/museaiinvite/articles/baf9987cf4eed2",
+      "source": "Zenn (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-25T22:00:44+09:00",
+      "published_date": "2026-12-25",
+      "summary": "Muse AI 招待の条件にある「登録から48時間」を計算するなら、登録日時をいったん UTC に変換してから48時間を足すと、表示する地域が変わっても同じ期限を扱えます。 招待カードの英語表記は「within 48 hours of joining」です。ここでは手元のリマイン…",
+      "keywords": [
+        "Python",
+        "AI"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/repogami/articles/b89aee5221c8a2",
+      "title": "RTX 4070 Laptop (8GB) で 253 ページの英語文書を 100% ローカル翻訳して完走するまでにやった全最適化",
+      "url": "https://zenn.dev/repogami/articles/b89aee5221c8a2",
+      "source": "Zenn (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-25T21:51:05+09:00",
+      "published_date": "2026-12-25",
+      "summary": "VRAM 8GB のノート PC（RTX 4070 Laptop GPU）でも、ローカル LLM だけで 253 ページ（14,235 行）の英語文書を完走し、4,136 語を 54.75 秒で翻訳できます。 クラウド API を使わず、データを 1 バイトも外部へ送らずに長文翻…",
+      "keywords": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/equalmuse/articles/bookmark-auto-organizer-launchd",
+      "title": "ブックマーク自動仕分けの作り方──振り分けルールは整理済みブックマークから学習させる",
+      "url": "https://zenn.dev/equalmuse/articles/bookmark-auto-organizer-launchd",
+      "source": "Zenn (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-25T21:41:22+09:00",
+      "published_date": "2026-12-25",
+      "summary": "ブラウザのブックマークは、使い続けるほど増えていきます。あとで読もうと保存したページが未整理のまま積み上がり、フォルダへ分ける作業は後回しになりがちです。かといって、仕分けのルールを自分で書く方法は手間がかかります。ドメインごとに振り分け先を列挙していくと、ルールを保守する作業そ…",
+      "keywords": []
+    },
+    {
+      "id": "https://zenn.dev/nishi0001/articles/unreal-editor-python-file-inbox",
+      "title": "Unreal EditorをAIに操作させても、マウスを奪わせない。命令ファイルを置くだけの仕組みをPythonで作る",
+      "url": "https://zenn.dev/nishi0001/articles/unreal-editor-python-file-inbox",
+      "source": "Zenn (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-25T21:22:17+09:00",
+      "published_date": "2026-12-25",
+      "summary": "「勝手にマウスを奪われて、戻される」。AIコーディングエージェントに Unreal Editor を操作させながら、私が Chrome で別の作業をしていたときのことです。 測ってみると、AIが命令を1回実行しただけで、カーソルが約2,000ピクセル飛び、Unreal Edito…",
+      "keywords": [
+        "Python",
+        "AI"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/zentou_log/articles/e0b08048094037",
+      "title": "AIに競馬を3,142レース予想させたら、「1番人気の複勝を買うだけ」に負けた",
+      "url": "https://zenn.dev/zentou_log/articles/e0b08048094037",
+      "source": "Zenn (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-25T21:19:44+09:00",
+      "published_date": "2026-12-25",
+      "summary": "日本で開催される競馬を、中央も地方も毎日ぜんぶAIに予想させて、外れも含めてサイトで公開しています。10月26日から12月25日までの61日間で3,142レース。回収率は69.7%でした。 1点100円で買っていたとすると、644,700円使って払い戻しは449,090円。約20…",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/a1221/articles/nodejs-dec-2026-security-release-17-cves-checklist",
+      "title": "Node.js 12月のセキュリティリリース 17 件を、自分の環境で確かめる順番",
+      "url": "https://zenn.dev/a1221/articles/nodejs-dec-2026-security-release-17-cves-checklist",
+      "source": "Zenn (Security)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-25T21:05:02+09:00",
+      "published_date": "2026-12-25",
+      "summary": "Node.js の 2026-12 のセキュリティリリース（v26.15.0・v24.24.0・v22.24.0）で、17 件の脆弱性が修正されました（公式のお知らせ）。重大度は High が 4 件、Medium が 12 件、Low が 1 件です。 先に書くと、一番大事なの…",
+      "keywords": [
+        "セキュリティ",
+        "脆弱性"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/takayuki0127/articles/c1efeb57fbdac1",
+      "title": "「国内旅行は減った」をどう設計して確かめたか：消費額を回数と単価に、回数を目的と宿泊・日帰りに分ける",
+      "url": "https://zenn.dev/takayuki0127/articles/c1efeb57fbdac1",
+      "source": "Zenn (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-25T20:56:00+09:00",
+      "published_date": "2026-12-25",
+      "summary": "「国内旅行の消費額が過去最高」というニュースと、「人口が減って旅行する人も減っている」という見方は、同時に聞こえてきます。観光庁の旅行・観光消費動向調査（主要指標の推移表、2010〜2025年）で、どちらがどこまで当たるかを確かめました。 この記事では、分析をどう設計し、どう確か…",
+      "keywords": []
+    },
+    {
+      "id": "https://zenn.dev/shinsei99/articles/two-apps-floored-different-halves",
+      "title": "同じ「内税・切り捨て」で2つのアプリが1円ずれた — 切り捨てたのが税か税抜か",
+      "url": "https://zenn.dev/shinsei99/articles/two-apps-floored-different-halves",
+      "source": "Zenn (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-25T20:47:21+09:00",
+      "published_date": "2026-12-25",
+      "summary": "不動産管理の会社で、退去後の原状回復費を精算するアプリと、家賃や水道代を請求するアプリを別々に作っています。 今回、精算書から請求アプリへ「単発の請求」の下書きを送る道をつなぎました。 送る側は精算書の差引請求額を期待値として添え、受け側は届いた明細から自分で合計を計算し直します…",
+      "keywords": []
+    },
+    {
+      "id": "https://zenn.dev/o0l/articles/741c50440ac198",
+      "title": "LLMを「脳」から「声帯」へ降格させた完全ローカル人工生命「Meu」（CB5T × 自由エネルギー原理）を個人PC1台で実装・公開した話",
+      "url": "https://zenn.dev/o0l/articles/741c50440ac198",
+      "source": "Zenn (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-25T20:40:05+09:00",
+      "published_date": "2026-12-25",
+      "summary": "著者: O-l（X: ） GitHub（MIT License）: （v21.2 / v22.0 / v23.0 公開中） 大規模言語モデル（LLM）にシステムプロンプトで性格を演技させる人格エージェントには、次の 3 つの構造的な弱点があります。 未経験の過去を容易に捏造する（…",
+      "keywords": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "https://zenn.dev/datahashi/articles/1bbe3af5961383",
+      "title": "AIツールをSQLに繋ぐとき「Read-Only権限のDBユーザー」だけでは不十分な4つの理由と5つの防御策",
+      "url": "https://zenn.dev/datahashi/articles/1bbe3af5961383",
+      "source": "Zenn (Security)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-25T20:15:01+09:00",
+      "published_date": "2026-12-25",
+      "summary": "AIアシスタントやノートブック、社内分析ツールを PostgreSQL・Snowflake・BigQuery に接続するとき、ほとんどのチームが最初に取るセキュリティ対策は同じです。 「Read-Only のDBユーザーを渡しておけば安心。SELECT しかできないから本番を壊す…",
+      "keywords": [
+        "セキュリティ",
+        "AI"
+      ]
+    },
+    {
+      "id": "https://qiita.com/savor-speedup-dotage/items/90be92832e39255ef487",
+      "title": "二足歩行からの現実的転換：車輪型ヒューマノイドの最新動向と制御アーキテクチャのトレードオフ",
+      "url": "https://qiita.com/savor-speedup-dotage/items/90be92832e39255ef487",
+      "source": "Qiita (#ROS2)",
+      "category": "電子工作・ロボット",
+      "published_at": "2026-12-25T19:25:00+09:00",
+      "published_date": "2026-12-25",
+      "summary": "概要 これまでロボティクス業界およびEmbodied AIの最前線では、「人間環境へ即座に適応するために、人間の形態（二足歩行＋双腕）を完全に模倣する」というフル・ヒューマノイドロボットのアプローチが注目を集めてきました。派手なデモンストレーション動画やステージでの実演が...",
+      "keywords": [
+        "ロボット",
+        "AI"
+      ]
+    },
+    {
+      "id": "https://qiita.com/haruka_apps/items/c674d46c4d9d3f807df7",
+      "title": "AI さんに「無理」と言われた小さな基板で、Pyxel 本体が動いた話",
+      "url": "https://qiita.com/haruka_apps/items/c674d46c4d9d3f807df7",
+      "source": "Qiita (#電子工作)",
+      "category": "電子工作・ロボット",
+      "published_at": "2026-12-25T17:59:31+09:00",
+      "published_date": "2026-12-25",
+      "summary": "この記事は Pyxel Advent Calendar 2026 の 16 日目の記事です。 私はコードが書けません。ここに出てくるものは、ぜんぶ AI さんと一緒に作りました。この記事も AI さんに手伝ってもらっています。 13 日目の Pyxel の音を、身のまわりの...",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "https://qiita.com/BlackFox/items/68867b4fc5359362535a",
+      "title": "Angel vs. Devil：AIの安全制約を外すと何が起きるのか？ 第19回 AI Hackathon & Study Meetup 参加レポート",
+      "url": "https://qiita.com/BlackFox/items/68867b4fc5359362535a",
+      "source": "Qiita AC (セキュリティ)",
+      "category": "セキュリティ・OSS",
+      "published_at": "2026-12-25T17:42:29+09:00",
+      "published_date": "2026-12-25",
+      "summary": "昨日、またNTTデータAI技術部ハッカソンに参加しました。 今回のテーマは、安全制約を取り除いたオープンウェイトLLMには、どのような能力とリスクがあるのか。 Huihuiのabliterated model（安全性に関する拒否傾向を弱めたモデル）を使い、通常のモデルと比...",
+      "keywords": [
+        "LLM",
+        "AI"
+      ]
+    },
+    {
+      "id": "https://qiita.com/parunara01/items/5753f86f241dfe451ae2",
+      "title": "サンタの形をしたPythonのコード：実行するとサンタが来る。「ミエコード」で動かして、作り方も解説",
+      "url": "https://qiita.com/parunara01/items/5753f86f241dfe451ae2",
+      "source": "Qiita AC (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-25T12:03:12+09:00",
+      "published_date": "2026-12-25",
+      "summary": "サンタの形に並べた、64行のPythonのコードです。 実行すると、サンタがそりで来て、3軒の家にプレゼントを配ります。 このコードをミエコードで開く ブラウザの中で動きます。開いたら、画面の上の「実行」を押してください。はじめの1回は、絵を描くライブラリ（Pillow...",
+      "keywords": [
+        "Python"
+      ]
+    },
+    {
+      "id": "https://qiita.com/davis43131/items/d1dd754d643c650502c7",
+      "title": "卒論LaTeXのPDFビルドと「??（未定義参照）・TODO残存」をGitHub Actions + Pythonで自動検知する仕組みを作った話",
+      "url": "https://qiita.com/davis43131/items/d1dd754d643c650502c7",
+      "source": "Qiita AC (Python)",
+      "category": "Python・開発",
+      "published_at": "2026-12-25T11:02:54+09:00",
+      "published_date": "2026-12-25",
+      "summary": "はじめに 情報系の学部4年です。卒論の執筆が本格化してくると、章ごとに .tex ファイルを分割したり、図表や参考文献（.bib）を頻繁に入れ替えたりするようになります。 そのとき地味に怖いのが、「コンパイル自体は通って PDF が出てしまうのに、中身を見ると 図 ?? ...",
+      "keywords": [
+        "Python"
+      ]
+    },
     {
       "id": "https://qiita.com/Kerdy/items/4318163ecc01dee68c51",
       "title": "12/25、今日のセキュリティニュース｜競輪の基幹システムに不正アクセス、全8場の開催順延　「KEIRIN.JP」も停止｜SaaSの「安全」は誰が保証する？　侵害されたサービスに共通していたセキュリテ",
@@ -17,30 +512,6 @@
       "keywords": [
         "セキュリティ"
       ]
-    },
-    {
-      "id": "https://qiita.com/_kubo/items/d11ad4213ecc521c4251",
-      "title": "【クソアプリ】人間の代わりにタバコを吸うだけのロボットを作った",
-      "url": "https://qiita.com/_kubo/items/d11ad4213ecc521c4251",
-      "source": "Qiita (#電子工作)",
-      "category": "電子工作・ロボット",
-      "published_at": "2026-12-25T07:10:31+09:00",
-      "published_date": "2026-12-25",
-      "summary": "作ったもの 電子タバコを美味しそうに吸うだけのロボです 経緯 最近、人間の代わりに簡単な作業をしてくれるロボットや、ペットのように愛着が湧くロボットなどが、いろいろと登場しています。 ロボットについて調べていると、「スタックチャン（Stack-chan）」と呼ばれる、...",
-      "keywords": [
-        "ロボット"
-      ]
-    },
-    {
-      "id": "https://qiita.com/jksoft/items/3bce377f68e14073e975",
-      "title": "CoreS3で5秒の録音を試したら、タッチが効かなくなった。直そうとするほど悪くなり、最後は標準の書き方に戻して直った",
-      "url": "https://qiita.com/jksoft/items/3bce377f68e14073e975",
-      "source": "Qiita (#電子工作)",
-      "category": "電子工作・ロボット",
-      "published_at": "2026-12-25T07:08:30+09:00",
-      "published_date": "2026-12-25",
-      "summary": "この記事は積んでたM5Stackを反重力で浮かせる Advent Calendar 2026の25日目です。 昨日（24日目）は、CoreP4XをWi-Fiに替えて、設置した場所で1日使ってみました。 その結果を待つあいだに、14日目にCoreP4Xへ載せ替えてから空いて...",
-      "keywords": []
     },
     {
       "id": "https://qiita.com/k_kyou/items/d7f74b83b72e20040993",
@@ -109,411 +580,16 @@
       ]
     },
     {
-      "id": "https://qiita.com/himajisan/items/3ce1d7e24905468b2dbb",
-      "title": "AIの仕事は、誰が検査するのか",
-      "url": "https://qiita.com/himajisan/items/3ce1d7e24905468b2dbb",
-      "source": "Qiita (#3Dプリンタ)",
-      "category": "Bambu Lab / 3Dプリンタ",
-      "published_at": "2026-12-25T05:37:03+09:00",
-      "published_date": "2026-12-25",
-      "summary": "AIは、自分の間違いに自分では気づけない。だから、AIに仕事をさせるなら、合格を決める人と、照らし合わせる現物が要る。ギヤ作成ソフトの失敗をめぐってAI（Claude）とやり取りするうちに、話はそこへ行き着いた。 小言集がないと動かないAI AIが作ったギヤ作成ソフトは、...",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "https://qiita.com/yif11/items/b9fe161bd5c618c3643d",
-      "title": "リモコンの d ボタンを押して dots を働かせよう！",
-      "url": "https://qiita.com/yif11/items/b9fe161bd5c618c3643d",
-      "source": "Qiita (#電子工作)",
-      "category": "電子工作・ロボット",
-      "published_at": "2026-12-25T05:03:28+09:00",
-      "published_date": "2026-12-25",
-      "summary": "はじめに タイトルをどうしても言いたくて 「d ボタンの d は dots の d」ってどうしても言いたくて 550円 ハードオフを練り歩いて見つけました。幅広く遊べそう。 d ボタンを押してみます。 こんな感じで、d ボタンを押すとニュースや画面に映っている情報の解...",
-      "keywords": []
-    },
-    {
-      "id": "https://qiita.com/TaigoLLM/items/4bbfab210062cabe4bac",
-      "title": "ミューズぬいぐるみをMuseチャームにするぞ‼️〜ドキッ！クリスマスにはんだ付け編〜",
-      "url": "https://qiita.com/TaigoLLM/items/4bbfab210062cabe4bac",
-      "source": "Qiita (#電子工作)",
-      "category": "電子工作・ロボット",
-      "published_at": "2026-12-25T01:50:10+09:00",
-      "published_date": "2026-12-25",
-      "summary": "前回の「Meet your Muse」参加記 〜転売ヤーがどこにでもいた話〜で「次はこのキーホルダーにスピーカーを背負わせてMuseチャームを作る」と予告しました。やりました。クリスマスに。1人で。 結論から書くと、ぬいぐるみ経由でMuseと音声通話ができるようにな...",
-      "keywords": []
-    },
-    {
-      "id": "https://zenn.dev/cscloud_blog/articles/9278fe4b4e6de0",
-      "title": "驚異的なスピードで脆弱性が悪用される時代の私たちの役割",
-      "url": "https://zenn.dev/cscloud_blog/articles/9278fe4b4e6de0",
-      "source": "Zenn (Security)",
+      "id": "https://zenn.dev/tamura246/articles/4f65e31479907f",
+      "title": "2026年脆弱性報告の大幅増をデータで分析する",
+      "url": "https://zenn.dev/tamura246/articles/4f65e31479907f",
+      "source": "Qiita AC (セキュリティ)",
       "category": "セキュリティ・OSS",
-      "published_at": "2026-12-25T01:42:33+09:00",
+      "published_at": "2026-12-25T00:00:00+09:00",
       "published_date": "2026-12-25",
-      "summary": "こんにちは。サイバーセキュリティクラウドで代表取締役CTOをしている渡辺です。 CSC Advent Calendar 2026、25日目です。 「脅威のスピードと規模が数段階変わった」2026年は、これまでにないほど、社会的にサイバーセキュリティが大きく注目された1年でした。私…",
+      "summary": "External article",
       "keywords": [
-        "セキュリティ",
         "脆弱性"
-      ]
-    },
-    {
-      "id": "https://zenn.dev/kansoship/books/kansoship-launch-checklist",
-      "title": "個人開発Webアプリ 本番公開前チェックリスト — curl・Stripe・特商法・AI検索まで",
-      "url": "https://zenn.dev/kansoship/books/kansoship-launch-checklist",
-      "source": "Zenn (Security)",
-      "category": "セキュリティ・OSS",
-      "published_at": "2026-12-25T01:24:39+09:00",
-      "published_date": "2026-12-25",
-      "summary": "npm run build も型チェックも通ったのに、公開後に noindex が残っていた、X に貼ってもカードが出ない、決済サービスの審査で差し戻された。テストでは見つからない公開前の落とし穴を、curl と設定ファイルの修正で一つずつ潰します。セキュリティヘッダー、OGP・…",
-      "keywords": [
-        "セキュリティ",
-        "AI"
-      ]
-    },
-    {
-      "id": "https://zenn.dev/kansoship/articles/indie-saas-50-site-launch-scan",
-      "title": "SaaS・Webアプリ50サイトを実測スキャンして分かった「公開後に抜ける設定」の現実（2026年12月）",
-      "url": "https://zenn.dev/kansoship/articles/indie-saas-50-site-launch-scan",
-      "source": "Zenn (Security)",
-      "category": "セキュリティ・OSS",
-      "published_at": "2026-12-25T01:16:30+09:00",
-      "published_date": "2026-12-25",
-      "summary": "npm run build が通り、テストも緑になった。そのまま本番デプロイして X にリリース投稿を出す——個人開発でよくある流れです。 ただ、コードが正しく動いていることと、外部から見て本番公開に耐える設定になっていることは別問題です。セキュリティヘッダー、OGP、robot…",
-      "keywords": [
-        "セキュリティ"
-      ]
-    },
-    {
-      "id": "https://zenn.dev/nyxsynth/articles/5f9839c900067b",
-      "title": "Go 1.27 標準のみでNIST FIPS 204(ML-DSA-65)を0.248ms検証し、AIエージェントに強制予算上限を実装",
-      "url": "https://zenn.dev/nyxsynth/articles/5f9839c900067b",
-      "source": "Zenn (Security)",
-      "category": "セキュリティ・OSS",
-      "published_at": "2026-12-25T01:08:26+09:00",
-      "published_date": "2026-12-25",
-      "summary": "自律型AIエージェント（MCP経由で外部ツールやAPIを叩くエージェント）を本番に近づけるほど、必ず同じ2つの壁にぶつかります。 暴走ループやプロンプトインジェクションによる課金事故: 会社のクレジットカードや無制限APIキーをエージェントにそのまま渡すと、1回の無限リトライや悪…",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "https://zenn.dev/philosophum/articles/190882111880a0",
-      "title": "AWSのセキュリティは何を守りたいかから考える",
-      "url": "https://zenn.dev/philosophum/articles/190882111880a0",
-      "source": "Zenn (Security)",
-      "category": "セキュリティ・OSS",
-      "published_at": "2026-12-25T00:31:45+09:00",
-      "published_date": "2026-12-25",
-      "summary": "AWSを使うならセキュリティを考えないといけないのは分かっていても、何から手をつければいいのか迷います。私はまず「何を守りたいのか」と「守れなかったときにどうなるのか」から考えるのがいいと思っています。守れなかったときの被害の大きさと、守るためにかかる手間やコストを比べて、どう守…",
-      "keywords": [
-        "セキュリティ"
-      ]
-    },
-    {
-      "id": "https://zenn.dev/id774/articles/77407d8c198c1e",
-      "title": "DNA 配列の偏りが偶然かを Python で検定する",
-      "url": "https://zenn.dev/id774/articles/77407d8c198c1e",
-      "source": "Zenn (Python)",
-      "category": "Python・開発",
-      "published_at": "2026-12-25T00:03:05+09:00",
-      "published_date": "2026-12-25",
-      "summary": "ヒトのタンパク質コード配列を 2 塩基ずらして読むと、1 塩基ずらした場合よりも、終止コドンが現れるまでの距離の中央値が長い。Nomura と Dohmae は、既存のコード配列に重なる別の読み枠について、その距離が無作為化した配列の平均を標準偏差の 2.5 倍以上上回るものの割…",
-      "keywords": [
-        "Python"
-      ]
-    },
-    {
-      "id": "https://zenn.dev/doraking/articles/d8f19fbcf85541",
-      "title": "量子ビットを256個から205個へ。QEC Challengeの2D-local部門で同率優勝した方法",
-      "url": "https://zenn.dev/doraking/articles/d8f19fbcf85541",
-      "source": "Zenn (Python)",
-      "category": "Python・開発",
-      "published_at": "2026-12-25T00:00:08+09:00",
-      "published_date": "2026-12-25",
-      "summary": "この記事の作り方について 本文は、私の研究記録（実験ログ・研究ノート・公開PR）と公式の結果をもとに、AIエージェント（Claude Code / Claude Opus 5.5）が調査・執筆しました。掲載したPythonコードとコマンドは、エージェントが2026年12月16日に…",
-      "keywords": [
-        "Python",
-        "AI"
-      ]
-    },
-    {
-      "id": "https://zenn.dev/krystasis/articles/ad01dc21480e68",
-      "title": "ハニーポット作ってどう攻撃されるか見てみた",
-      "url": "https://zenn.dev/krystasis/articles/ad01dc21480e68",
-      "source": "Zenn (Security)",
-      "category": "セキュリティ・OSS",
-      "published_at": "2026-12-24T23:58:50+09:00",
-      "published_date": "2026-12-24",
-      "summary": "みなさんは、自分が公開しているサイトにどれくらい攻撃が来ているか、数えた事はありますか? 自分は個人開発でいくつかサービスを公開しているのですが、実際に何がどれくらい来ているのかは知りませんでした。 最近セキュリティの勉強をしていて、「自分のサービスには何が来ているんだろう?」と…",
-      "keywords": [
-        "セキュリティ"
-      ]
-    },
-    {
-      "id": "https://zenn.dev/logickit/articles/logickit-normative-ai-agents-09",
-      "title": "大規模言語モデルのアーキテクチャと推論：小さなDecoderを実装する",
-      "url": "https://zenn.dev/logickit/articles/logickit-normative-ai-agents-09",
-      "source": "Zenn (Python)",
-      "category": "Python・開発",
-      "published_at": "2026-12-24T23:38:34+09:00",
-      "published_date": "2026-12-24",
-      "summary": "LogicKitの第9回です。前回は因果マスク付きScaled Dot-Product Attentionを実装しました。今回はその関数を再利用し、トークン化、位置埋め込み、次トークン予測、自己回帰的生成までを小規模なDecoderモデルで確認します。 実装：learning/t…",
-      "keywords": []
-    },
-    {
-      "id": "https://zenn.dev/nagi_441/articles/9ce5e981edbb1c",
-      "title": "IT開発学習ログ#10 | Pythonの関数定義3：dictionaryとパラメータまとめ",
-      "url": "https://zenn.dev/nagi_441/articles/9ce5e981edbb1c",
-      "source": "Zenn (Python)",
-      "category": "Python・開発",
-      "published_at": "2026-12-24T23:32:34+09:00",
-      "published_date": "2026-12-24",
-      "summary": "こんにちはー！椥（ナギ）と申します。 今回も変わらずPythonの関数定義学んでいきます！まだ半分程度しか読めてないってマジ？？ ▼▼▼▼前回の記事▼▼▼▼ という簡単な関数があるとします。（唐突） もしここに、 みたいな感じで知らない引数が来たらエラーが起きます。 こういった定…",
-      "keywords": [
-        "Python"
-      ]
-    },
-    {
-      "id": "https://zenn.dev/mst_design2020/articles/a9e18cd628887c",
-      "title": "p-bit型ネットワークの計画を標準の計画手法と演算数で比べた：英語の技術報告をまとめました",
-      "url": "https://zenn.dev/mst_design2020/articles/a9e18cd628887c",
-      "source": "Zenn (Python)",
-      "category": "Python・開発",
-      "published_at": "2026-12-24T23:26:35+09:00",
-      "published_date": "2026-12-24",
-      "summary": "AKANEアーキテクチャという、p-bit（確率的ビット）で推論・計画を行うAIの構想（全体はまだ実装していません）を研究しています。この記事は前の記事「p-bit型ネットワークが自分で計算を止める」の続きです。 前の記事では、途中で変わる迷路をエージェントが進むあいだ、ネットワ…",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "https://zenn.dev/kensaurus/articles/a83ec312967cb3",
-      "title": "AI の回答を掃除するフィルターが、攻撃を完成させるところだった",
-      "url": "https://zenn.dev/kensaurus/articles/a83ec312967cb3",
-      "source": "Zenn (Security)",
-      "category": "セキュリティ・OSS",
-      "published_at": "2026-12-24T23:11:17+09:00",
-      "published_date": "2026-12-24",
-      "summary": "AI の回答に入った画像は、表示されただけで外のサーバーに文字を送れます。自分のアプリで試したら、モデルは指示どおりにその画像を書きました。 そこでサーバー側にフィルターを入れました。ところが最初のフィルターは、何も起きないはずの文を、本当に読み込まれる画像に変えていました。結局…",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "https://zenn.dev/matsushima_a/articles/day-085-cinetic-studio-agent-video",
-      "title": "コーディングエージェントに映像演出をさせる「Cinetic Studio」を実際に動かしてみた",
-      "url": "https://zenn.dev/matsushima_a/articles/day-085-cinetic-studio-agent-video",
-      "source": "Zenn (Python)",
-      "category": "Python・開発",
-      "published_at": "2026-12-24T23:10:11+09:00",
-      "published_date": "2026-12-24",
-      "summary": "GitHub Trendingで急伸していたLeonxlnx/cinetic(MITライセンス)を検証した。 これはClaude CodeやCodexのようなコーディングエージェントに組み込んで使う「Cinetic Studio」というスキルで、短いブリーフ(指示文)を渡すとエー…",
-      "keywords": []
-    },
-    {
-      "id": "https://zenn.dev/tatsuhishop/articles/c49e9bc1569a2e",
-      "title": "AIに「JSONで答えて」と頼んだのに壊れている問題を、Python標準ライブラリだけで直す",
-      "url": "https://zenn.dev/tatsuhishop/articles/c49e9bc1569a2e",
-      "source": "Zenn (Python)",
-      "category": "Python・開発",
-      "published_at": "2026-12-24T23:09:55+09:00",
-      "published_date": "2026-12-24",
-      "summary": "LLM（ChatGPT や Claude など）に「JSONで答えてください」と頼んで、そのまま json.loads() に渡すと、ときどきエラーで止まります。 この記事では、AIの出力でよく起きる「JSONの壊れ方」と、Python の標準ライブラリだけでできる直し方をまとめ…",
-      "keywords": [
-        "Python",
-        "LLM",
-        "AI"
-      ]
-    },
-    {
-      "id": "https://zenn.dev/frankxie/articles/google-news-monitoring-python",
-      "title": "Google ニュースの記事を毎日 CSV に追記して、自社・競合の報道を記録する",
-      "url": "https://zenn.dev/frankxie/articles/google-news-monitoring-python",
-      "source": "Zenn (Python)",
-      "category": "Python・開発",
-      "published_at": "2026-12-24T22:33:29+09:00",
-      "published_date": "2026-12-24",
-      "summary": "広報やマーケティング、IR の仕事をしていると、「今週うちについて書かれた記事を一覧にして」と頼まれることがあります。数千の媒体を集約している Google ニュースを見るのが手っ取り早いのですが、Google ニュースが返してくれるのは読むためのページで、表ではありません。見出…",
-      "keywords": []
-    },
-    {
-      "id": "https://zenn.dev/ya7yuki9612/articles/8920e4ab01dc9c",
-      "title": "土台変更を固定リストの外に分離する：OpsFoundationとPython 3.14切替の記録",
-      "url": "https://zenn.dev/ya7yuki9612/articles/8920e4ab01dc9c",
-      "source": "Zenn (Python)",
-      "category": "Python・開発",
-      "published_at": "2026-12-24T22:27:20+09:00",
-      "published_date": "2026-12-24",
-      "summary": "2026年12月23日、相棒 AI「Dot」との画面操作型の受け渡しをやめ、日常作業は固定リストだけを実行する常駐係「OpsAgent」と、承認付きで更新を行う「OpsUpdater」で回す形に移行しました。その経緯は先行記事にまとめています。 ただ、移行が終わった直後に問題が残…",
-      "keywords": [
-        "Python",
-        "AI"
-      ]
-    },
-    {
-      "id": "https://zenn.dev/yohakulab/books/6f04238dfaac20",
-      "title": "WordPress保守・納品チェックをPythonで自動化する実務ガイド",
-      "url": "https://zenn.dev/yohakulab/books/6f04238dfaac20",
-      "source": "Zenn (Python)",
-      "category": "Python・開発",
-      "published_at": "2026-12-24T22:23:44+09:00",
-      "published_date": "2026-12-24",
-      "summary": "Python標準ライブラリのみ（外部パッケージ不要）で、複数WordPressサイトのトップページ中心のHTTP・SSL期限・セキュリティヘッダー・noindex誤設定・debug.log露出を一括監査し、クライアント提出用（納品時・月次報告用）HTML/CSVレポートとGitH…",
-      "keywords": [
-        "Python",
-        "セキュリティ"
-      ]
-    },
-    {
-      "id": "https://zenn.dev/arga/articles/a5072fc13afc23",
-      "title": "OverTheWire Bandit / Level 0〜5 / write-up",
-      "url": "https://zenn.dev/arga/articles/a5072fc13afc23",
-      "source": "Zenn (Security)",
-      "category": "セキュリティ・OSS",
-      "published_at": "2026-12-24T21:47:07+09:00",
-      "published_date": "2026-12-24",
-      "summary": "OverTheWire Bandit の Level 0〜5 を解いた記録です。 パスワードは載せていません。 ※この記事には解き方が含まれます。自分で解きたい人は、解き終わってから読んでください。 Level 0, 0 → 1 Level 1 → 2 Level 2 → 3 L…",
-      "keywords": []
-    },
-    {
-      "id": "https://zenn.dev/catspawengineer/articles/9a6501f5b612d5",
-      "title": "Rokusai（六彩）を作った ― 6色電子ペーパーキーホルダーにPCからNFCで直接画像を書き込む",
-      "url": "https://zenn.dev/catspawengineer/articles/9a6501f5b612d5",
-      "source": "Zenn (Python)",
-      "category": "Python・開発",
-      "published_at": "2026-12-24T21:25:53+09:00",
-      "published_date": "2026-12-24",
-      "summary": "Amazon経由でXYZAの「6色E Inkスマートキーホルダー」を入手しました。 試しにELDEN RING NIGHTREIGNの追跡者の画像を表示してみましたが、PCで丁寧にディザリングしても、スマホのアプリに読み込ませると暗い部分のドットが消えてしまうことが分かりました。…",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "https://zenn.dev/edittextimage/articles/88da370926ed0b",
-      "title": "ByteDance Seedream 5.5 API実装ガイド：100レイヤー透過分解・ネイティブRGBA・Nano Banana 3比較",
-      "url": "https://zenn.dev/edittextimage/articles/88da370926ed0b",
-      "source": "Zenn (Python)",
-      "category": "Python・開発",
-      "published_at": "2026-12-24T21:14:12+09:00",
-      "published_date": "2026-12-24",
-      "summary": "EC 商品画像ツールやバナー自動生成パイプラインを構築する際、従来の画像生成 API は「1枚の統合されたフラット画像」しか返せないのがボトルネックでした。テキスト差し替えや商品配置の微調整を行うために、背景除去・SAM セグメンテーション・OCR・インペインティングを別々の A…",
-      "keywords": []
-    },
-    {
-      "id": "https://zenn.dev/nishi0001/articles/claude-code-memory-stale-paths",
-      "title": "Claude Codeのメモリに書いたパスは、17%がもう無かった。起動時のフックで警告すると、効き目は文の書き方で変わった",
-      "url": "https://zenn.dev/nishi0001/articles/claude-code-memory-stale-paths",
-      "source": "Zenn (Python)",
-      "category": "Python・開発",
-      "published_at": "2026-12-24T21:13:08+09:00",
-      "published_date": "2026-12-24",
-      "summary": "Claude Code には、作業で分かったことを自分で書き残す「自動メモリ」があります。次の会話で読み返してくれるので、同じ説明を繰り返さずに済みます。ただし、フォルダを移しても、メモリに書かれたパスは古いままです。 古いパスが残っていると、何が起きるのでしょうか。小さな場所を…",
-      "keywords": []
-    },
-    {
-      "id": "https://zenn.dev/anri99103/articles/798f226e1db6e3",
-      "title": "[WebSec] 徳丸本第3版を読んだ",
-      "url": "https://zenn.dev/anri99103/articles/798f226e1db6e3",
-      "source": "Zenn (Security)",
-      "category": "セキュリティ・OSS",
-      "published_at": "2026-12-24T21:02:19+09:00",
-      "published_date": "2026-12-24",
-      "summary": "12月23日に届いた「体系的に学ぶ 安全なWebアプリケーションの作り方 第3版」（通称：徳丸本第3版）を読んだ。 全657頁。大体6時間ほどで通読できた。 楽しみにしてた本だったので、感想をまとめる。 SB Creative: 体系的に学ぶ 安全なWebアプリケーションの作り方…",
-      "keywords": []
-    },
-    {
-      "id": "https://zenn.dev/maura/articles/4d135b52b2eec7",
-      "title": "Claude には見分けられない漢字が、22個あった",
-      "url": "https://zenn.dev/maura/articles/4d135b52b2eec7",
-      "source": "Zenn (Python)",
-      "category": "Python・開発",
-      "published_at": "2026-12-24T21:02:04+09:00",
-      "published_date": "2026-12-24",
-      "summary": "年賀状の住所録を Claude に整えてもらう時は、名前の字に気をつけてください。見た目はよく似たまま、字が黙って変わっている事があります。 試しに作った20人の名簿に、Claude でふりがなを付けました。ふりがなは、ちゃんと付きます。でも、6人の名前の字が、元とは違う字に変わ…",
-      "keywords": []
-    },
-    {
-      "id": "https://zenn.dev/takayuki0127/articles/4f036177a7c94a",
-      "title": "「雪は大きく減った」をどう設計して確かめたか：最深積雪を主にし、地点ごとの基準で大雪と少雪を数える",
-      "url": "https://zenn.dev/takayuki0127/articles/4f036177a7c94a",
-      "source": "Zenn (Python)",
-      "category": "Python・開発",
-      "published_at": "2026-12-24T20:54:18+09:00",
-      "published_date": "2026-12-24",
-      "summary": "「昔に比べて雪が減った」とよく聞きます。気象庁の過去の気象データ（気象台など地点ごとの年ごとの値）で、1962〜2025年の冬にどれだけ減ったかを確かめました。 この記事では、分析をどう設計し、どう確かめたかを書きます。実装（HTML の表の読み方やコード）は Qiita に、結…",
-      "keywords": []
-    },
-    {
-      "id": "https://zenn.dev/kokinishita/articles/data-breach-2026-causes",
-      "title": "情報漏洩を62件調べて分かった、不要なデータを持ち続けるリスク",
-      "url": "https://zenn.dev/kokinishita/articles/data-breach-2026-causes",
-      "source": "Zenn (Security)",
-      "category": "セキュリティ・OSS",
-      "published_at": "2026-12-24T20:34:22+09:00",
-      "published_date": "2026-12-24",
-      "summary": "企業の情報漏洩のニュースが近頃目立ちます。 その理由について、私はどこかで見聞きした「AIが新しい弱点を作り出しているのではなく、攻撃を試す手間が下がって、企業が前から持っていた弱点が狙われている」という意見をなんとなく信じていました。本当にそうなのかを知りたくて、2026年に国…",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "https://zenn.dev/mozuku55/articles/oidc-acf-agile",
-      "title": "新卒エンジニアがOIDCのACFをアジャイルに解説してみた",
-      "url": "https://zenn.dev/mozuku55/articles/oidc-acf-agile",
-      "source": "Zenn (Security)",
-      "category": "セキュリティ・OSS",
-      "published_at": "2026-12-24T20:25:04+09:00",
-      "published_date": "2026-12-24",
-      "summary": "この記事は Digital Identity技術勉強会 #iddance Advent Calendar 2026（シリーズ 2） の 23 日目の記事です。 26新卒のエンジニアとして認証を勉強する中で、「Google でログイン」などに使われる OpenID Connect(…",
-      "keywords": []
-    },
-    {
-      "id": "https://zenn.dev/infrapro/articles/patch-20261223-weekly",
-      "title": "Oracle24Shell（CVE-2026-127507）は19.33なら対応済み？ 版とパッチを確かめる手順",
-      "url": "https://zenn.dev/infrapro/articles/patch-20261223-weekly",
-      "source": "Zenn (Security)",
-      "category": "セキュリティ・OSS",
-      "published_at": "2026-12-24T20:17:50+09:00",
-      "published_date": "2026-12-24",
-      "summary": "版の番号だけを見て「対応済み」と決めないでほしい、というのが今回いちばん伝えたいことです。 19.33は、Oracle24Shell(CVE-2026-127507)の対象の版から外れます。ただし同じ日に出たCVE-2026-127506の対象なので、12月のパッチは要ります。…",
-      "keywords": []
-    },
-    {
-      "id": "https://zenn.dev/4no/articles/10de6e76a46f85",
-      "title": "Databricksの行フィルタでテナント分離できるか試してみた",
-      "url": "https://zenn.dev/4no/articles/10de6e76a46f85",
-      "source": "Zenn (Security)",
-      "category": "セキュリティ・OSS",
-      "published_at": "2026-12-24T19:27:16+09:00",
-      "published_date": "2026-12-24",
-      "summary": "以前、Databricks Free Edition で Medallion アーキテクチャを組んでみたという記事を書きました。前回はデータ基盤を「作る」話でしたが、今回はデータを「誰に見せるか」の話です。 普段はAWSで、マルチテナント基盤の設計・構築をしています。Databr…",
-      "keywords": []
-    },
-    {
-      "id": "https://zenn.dev/optimind/articles/free-wifi-dev-server-exposure",
-      "title": "そのフリーWi-Fi接続大丈夫？〜ViteのCVE-2026-140097を踏まえて〜",
-      "url": "https://zenn.dev/optimind/articles/free-wifi-dev-server-exposure",
-      "source": "Zenn (Security)",
-      "category": "セキュリティ・OSS",
-      "published_at": "2026-12-24T19:22:14+09:00",
-      "published_date": "2026-12-24",
-      "summary": "今アドベントカレンダーやってます。この記事は番外編です。 この記事は多大にAIの力を借りて書いています。 社用PCの場合は、フリーWi-Fiの利用やアプリのインストールについて、まず自社の規定を確認してください。この記事は、プライベートでの利用か、許可されている環境での利用を前提…",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "https://zenn.dev/zuck3r/articles/db776ca6ded35b",
-      "title": "【診断スキル解剖 #1】Claude Code の /security-review は何を見て何を見ないか（下）報告しないものの決め方",
-      "url": "https://zenn.dev/zuck3r/articles/db776ca6ded35b",
-      "source": "Zenn (Security)",
-      "category": "セキュリティ・OSS",
-      "published_at": "2026-12-24T18:59:07+09:00",
-      "published_date": "2026-12-24",
-      "summary": "「診断スキル解剖」シリーズでは、公開されているセキュリティ診断用のスキルやプロンプトの中身を読んで、どういう設計になっているのかを解説します。この記事は第1回 /security-review の下編です（全3本）。 上編と中編では、/security-review の元になった…",
-      "keywords": [
-        "セキュリティ"
       ]
     },
     {
@@ -771,19 +847,6 @@
       ]
     },
     {
-      "id": "https://qiita.com/masayasviel/items/50a0689f1420bbee179e",
-      "title": "漢数字をアラビア数字に変換する",
-      "url": "https://qiita.com/masayasviel/items/50a0689f1420bbee179e",
-      "source": "Qiita AC (Python)",
-      "category": "Python・開発",
-      "published_at": "2026-12-22T07:15:21+09:00",
-      "published_date": "2026-12-22",
-      "summary": "はじめに アラビア数字を漢数字に変換するの続きです。今回は逆向きに、漢数字をアラビア数字に変換するロジックをPythonで実装しながらまとめます。 機能仕様 漢数字の文字列を受け取って、アラビア数字の文字列を返します。 前回の記事で出力できるようにした 6種類の書き方は...",
-      "keywords": [
-        "Python"
-      ]
-    },
-    {
       "id": "https://qiita.com/KariControl/items/35834f39ce5cb88bc759",
       "title": "自動運転におけるHDマップ（高精度地図）の光と闇 ～HDマップ不要論を考える～",
       "url": "https://qiita.com/KariControl/items/35834f39ce5cb88bc759",
@@ -793,19 +856,6 @@
       "published_date": "2026-12-22",
       "summary": "はじめに 昨今，自動運転界隈では「高精度地図レス」，「HDマップレス」という言葉がバズワードになっています．HDマップを使わずに賢い自動運転を実現しようというのが各社の流行のようです．しかしながら，あくまで著者個人の体感ですが、「HDマップレスというが、そもそもHDマップ...",
       "keywords": []
-    },
-    {
-      "id": "https://qiita.com/orekira/items/17f4df65f1d780179f28",
-      "title": "Python内包表記フレンズ",
-      "url": "https://qiita.com/orekira/items/17f4df65f1d780179f28",
-      "source": "Qiita AC (Python)",
-      "category": "Python・開発",
-      "published_at": "2026-12-22T06:28:56+09:00",
-      "published_date": "2026-12-22",
-      "summary": "概要 この記事ではPythonで使われる「内包表記」を網羅的に紹介します。 内包表記はfor文に比べて実行速度が速く、コードも簡潔になります。 リスト内包表記 リストを生成します。 [x*2 for x in range(5)] タプル内包表記 tuple()で囲む...",
-      "keywords": [
-        "Python"
-      ]
     },
     {
       "id": "https://qiita.com/masa-555/items/07a4b24faaa8aa13470c",
@@ -909,20 +959,6 @@
       "summary": "家に温度計が無かったので、買わずに作った。ESP32-C3 と BME280 と 7セグ、部品代はおよそ 1,500円。電源を入れると自分で WiFi の親機になり、スマホから設定できる（captive portal）。7セグは温度と湿度を2秒ごとに交互に出し、気圧はブラウザと…",
       "keywords": [
         "ESP32"
-      ]
-    },
-    {
-      "id": "https://qiita.com/Lian/items/ac7e8438bc3a8dc94822",
-      "title": "【ROS 2】ラズパイ1 (ARMv6) ＋ 3軸加速度センサーから Windows Docker 内 ROS 2 Humble へ Micro-XRCE-DDS でデータ送信してみた",
-      "url": "https://qiita.com/Lian/items/ac7e8438bc3a8dc94822",
-      "source": "Qiita (#ROS2)",
-      "category": "電子工作・ロボット",
-      "published_at": "2026-12-20T17:11:52+09:00",
-      "published_date": "2026-12-20",
-      "summary": "Raspberry Pi 1 (ARMv6) というリソース制約の厳しいエッジデバイスから、MMA7660 (I2C) センサーの 3 軸加速度データを取得し、Micro-XRCE-DDS 経由で Windows 11 Docker 上の ROS 2 Humble 環境 (...",
-      "keywords": [
-        "ROS",
-        "Docker"
       ]
     },
     {
@@ -1075,19 +1111,6 @@
       "keywords": []
     },
     {
-      "id": "https://zenn.dev/nuits_jp/articles/2026-12-19-echo-show-5-muse",
-      "title": "Amazon Echoの中にMuseを住ませる方法",
-      "url": "https://zenn.dev/nuits_jp/articles/2026-12-19-echo-show-5-muse",
-      "source": "Zenn (IoT)",
-      "category": "電子工作・ロボット",
-      "published_at": "2026-12-19T07:22:19+09:00",
-      "published_date": "2026-12-19",
-      "summary": "Amazon Echo Show 5（第2世代・モデル C76N8S）に LineageOS 18.1 を導入し、Meta の muse-gadget-sdk プロトコルを Android ネイティブで実装したアプリを導入することで、Alexa の代わりにパーソナル AI エージ…",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
       "id": "https://qiita.com/tekka/items/3a329c9111d48252c1e6",
       "title": "新しい認可方法を考えた",
       "url": "https://qiita.com/tekka/items/3a329c9111d48252c1e6",
@@ -1126,19 +1149,6 @@
       ]
     },
     {
-      "id": "https://qiita.com/PoodleMaster/items/84098b24757daa8ca9fb",
-      "title": "【初学者向け】そのFree Wi-Fi／VPN、本当に安全？ 暗号化された通信の中身が見えるのはなぜ？",
-      "url": "https://qiita.com/PoodleMaster/items/84098b24757daa8ca9fb",
-      "source": "Qiita AC (セキュリティ)",
-      "category": "セキュリティ・OSS",
-      "published_at": "2026-12-18T08:34:21+09:00",
-      "published_date": "2026-12-18",
-      "summary": "セキュリティのみなさーん、逆張ってますかー？😁 わたしも逆張ろうと思います。 ➊ はじめに😊 セキュリティ事故のニュースが世間を騒がせています。 自分は大丈夫だろうか心配になりますよね～？ セキュリティには、アカウントの乗っ取り、端末のウイルス感染、サービスからの情報...",
-      "keywords": [
-        "セキュリティ"
-      ]
-    },
-    {
       "id": "https://blog.bambulab.com/turning-cable-clutter-into-a-working-prototype-project-based-learning-with-3d-printing-at-tanglin-trust-school/",
       "title": "Turning cable clutter into a working prototype: project-based learning with 3D printing at Tanglin Trust School",
       "url": "https://blog.bambulab.com/turning-cable-clutter-into-a-working-prototype-project-based-learning-with-3d-printing-at-tanglin-trust-school/",
@@ -1151,20 +1161,6 @@
         "Bambu Lab",
         "Bambu",
         "Case Study"
-      ]
-    },
-    {
-      "id": "https://qiita.com/kawbow/items/8e47e41f7052fd5366f9",
-      "title": "セキュリティ製品を全部導入すれば安全なのか？主要なセキュリティ対策を機能別に整理してみた",
-      "url": "https://qiita.com/kawbow/items/8e47e41f7052fd5366f9",
-      "source": "Qiita AC (セキュリティ)",
-      "category": "セキュリティ・OSS",
-      "published_at": "2026-12-17T00:16:55+09:00",
-      "published_date": "2026-12-17",
-      "summary": "1. はじめに 企業のシステムを運用していると、さまざまなセキュリティ製品やサービスの導入を求められることがあります。 例えば、AWS環境であればGuardDuty、Security Hub、Inspector、AWS Config、Azure環境であればMicrosof...",
-      "keywords": [
-        "ROS",
-        "セキュリティ"
       ]
     },
     {
@@ -1822,22 +1818,6 @@
         "ROS",
         "AI",
         "News"
-      ]
-    },
-    {
-      "id": "https://blog.bambulab.com/from-cars-to-robotic-arms-inspiring-young-engineers-through-hands-on-stem/",
-      "title": "From Cars to Robotic Arms: Inspiring Young Engineers Through Hands-On STEM",
-      "url": "https://blog.bambulab.com/from-cars-to-robotic-arms-inspiring-young-engineers-through-hands-on-stem/",
-      "source": "Bambu Lab 公式ブログ",
-      "category": "Bambu Lab / 3Dプリンタ",
-      "published_at": "2026-11-10T22:41:35+09:00",
-      "published_date": "2026-11-10",
-      "summary": "Growing up, I discovered my love for engineering through countless hands-on workshops and summer camps. Now, as a Bambu Lab School Ambassado…",
-      "keywords": [
-        "Bambu Lab",
-        "Bambu",
-        "Education",
-        "User Stories"
       ]
     }
   ]
